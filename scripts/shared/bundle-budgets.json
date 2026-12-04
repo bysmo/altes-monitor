@@ -7,11 +7,11 @@
   "totalTolerancePct": 0.25,
   "totalToleranceBytes": 16384,
   "total": {
-    "raw": 428890
+    "raw": 430238
   },
   "chunks": {
     "analytics": {
-      "raw": 58772,
+      "raw": 60511,
       "files": 1
     },
     "auth-state": {
@@ -51,7 +51,7 @@
       "files": 1
     },
     "main": {
-      "raw": 151700,
+      "raw": 151304,
       "files": 1
     },
     "map-layer-definitions": {
@@ -67,7 +67,7 @@
       "files": 1
     },
     "safe-storage": {
-      "raw": 1275,
+      "raw": 1280,
       "files": 1
     },
     "sensitive-url-params": {
@@ -97,11 +97,11 @@
   },
   "deferred": {
     "total": {
-      "raw": 1623698
+      "raw": 1628918
     },
     "chunks": {
       "App": {
-        "raw": 918716,
+        "raw": 922830,
         "files": 1
       },
       "ai-flow-settings": {
@@ -125,19 +125,15 @@
         "files": 1
       },
       "checkout": {
-        "raw": 17539,
-        "files": 1
-      },
-      "cloud-prefs-events": {
-        "raw": 163,
+        "raw": 17711,
         "files": 1
       },
       "cloud-prefs-sync": {
-        "raw": 7726,
+        "raw": 7682,
         "files": 1
       },
       "corroboration": {
-        "raw": 46595,
+        "raw": 46703,
         "files": 1
       },
       "cross-domain-storage": {
@@ -153,7 +149,7 @@
         "files": 1
       },
       "feeds": {
-        "raw": 191035,
+        "raw": 191756,
         "files": 1
       },
       "index": {
@@ -209,11 +205,11 @@
         "files": 1
       },
       "settings-persistence": {
-        "raw": 8617,
+        "raw": 8638,
         "files": 1
       },
       "source-provenance": {
-        "raw": 190897,
+        "raw": 191188,
         "files": 1
       },
       "storage-quota": {
