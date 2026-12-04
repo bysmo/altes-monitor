@@ -315,7 +315,28 @@ export function variantSwitcherHref(
   currentVariant: string,
   isLocal: boolean,
 ): string {
-  return isLocal || currentVariant === targetVariant ? '#' : VARIANT_SWITCHER_DASHBOARD_URLS[targetVariant];
+  if (isLocal || currentVariant === targetVariant) return '#';
+  return selfHostedVariantUrl(targetVariant) ?? VARIANT_SWITCHER_DASHBOARD_URLS[targetVariant];
+}
+
+// ALTES: on a self-hosted install (any host outside worldmonitor.app), keep the
+// variant switcher on our own domain. SITE_VARIANT is detected from the
+// hostname prefix (tech., finance., ...), so tech.<base> serves the Tech
+// variant from the same container: veille.example.com -> tech.veille.example.com.
+const VARIANT_HOST_PREFIXES = ['tech', 'finance', 'happy', 'commodity', 'energy'] as const;
+export function selfHostedVariantUrl(
+  targetVariant: keyof typeof VARIANT_SWITCHER_DASHBOARD_URLS,
+  loc: Pick<Location, 'hostname' | 'protocol' | 'port'> | undefined = typeof window !== 'undefined' ? window.location : undefined,
+): string | null {
+  if (!loc?.hostname) return null;
+  const host = loc.hostname;
+  if (host === 'worldmonitor.app' || host.endsWith('.worldmonitor.app')) return null;
+  if (host === 'localhost' || host === '127.0.0.1') return null;
+  const prefix = VARIANT_HOST_PREFIXES.find((v) => host.startsWith(`${v}.`));
+  const base = prefix ? host.slice(prefix.length + 1) : host;
+  const targetHost = targetVariant === 'full' ? base : `${targetVariant}.${base}`;
+  const port = loc.port ? `:${loc.port}` : '';
+  return `${loc.protocol}//${targetHost}${port}/`;
 }
 
 const DEFERRED_PANEL_RETRY_DELAY_MS = 1_000;
@@ -1717,7 +1738,7 @@ export class PanelLayoutManager implements AppModule {
               <span class="variant-label">Good News</span>
             </a>`;
       })()}</div>
-          <span class="logo">MONITOR</span><span class="logo-mobile">World Monitor</span><span class="version">v${__APP_VERSION__}</span>${BETA_MODE ? '<span class="beta-badge">BETA</span>' : ''}
+          <span class="logo"><img class="altes-logo-img" src="/altes/altes-icon.png" alt="" width="20" height="20"><span>ALTES</span><span class="altes-logo-word">MONITOR</span></span><span class="logo-mobile"><img class="altes-logo-img" src="/altes/altes-icon.png" alt="" width="20" height="20">ALTES Monitor</span><span class="version">v${__APP_VERSION__}</span>${BETA_MODE ? '<span class="beta-badge">BETA</span>' : ''}
           <a href="https://x.com/eliehabib" target="_blank" rel="noopener" class="credit-link">
             <svg class="x-logo" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             <span class="credit-text">@eliehabib</span>
@@ -1767,7 +1788,7 @@ export class PanelLayoutManager implements AppModule {
       <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
       <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
         <div class="mobile-menu-header">
-          <span class="mobile-menu-title">WORLD MONITOR</span>
+          <span class="mobile-menu-title">ALTES MONITOR</span>
           <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
           </button>
@@ -1902,10 +1923,10 @@ export class PanelLayoutManager implements AppModule {
           <span class="mobile-tab-icon" aria-hidden="true">•••</span><span>More</span>
         </button>
       </nav>
-      <footer class="site-footer" aria-label="World Monitor status">
+      <footer class="site-footer" aria-label="ALTES Monitor status">
         <span class="site-footer-meta">
           <span class="site-footer-version">v${__APP_VERSION__}</span>
-          <span class="site-footer-copy">&copy; ${new Date().getFullYear()} World Monitor</span>
+          <span class="site-footer-copy">&copy; ${new Date().getFullYear()} ALTES</span><span class="site-footer-copy altes-attribution">Basé sur <a href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener">World Monitor</a> (AGPL-3.0) · <a href="https://github.com/bysmo/altes-monitor" target="_blank" rel="noopener">code source</a></span>
           ${this.ctx.isDesktopApp ? '' : `<span id="footerDownloadMount"></span>`}
         </span>
       </footer>

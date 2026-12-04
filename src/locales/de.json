@@ -760,7 +760,7 @@
         "configured": "Desktop-Einstellungen konfiguriert",
         "needsKeys": "Konfigurieren Sie API-Schlüssel, um Funktionen freizuschalten",
         "some": "Für einige Funktionen sind API-Schlüssel erforderlich",
-        "pro": "World Monitor Pro ist aktiv"
+        "pro": "ALTES Monitor Pro ist aktiv"
       },
       "summary": {
         "desktop": "Desktop-Modus",
@@ -790,9 +790,9 @@
         "OLLAMA_API_URL": "z. B. http://127.0.0.1:11434 (Ollama) oder http://127.0.0.1:1234/v1 (LM Studio) – OpenAI-kompatibler Endpunkt.",
         "OLLAMA_MODEL": "z. B. llama3.1:8b – Modell-Tag, das für die Zusammenfassung verwendet wird."
       },
-      "proCloud": "Funktionen ohne lokalen API-Schlüssel nutzen World Monitor Cloud-Daten.",
-      "skipSetupPro": "Setup überspringen: Melden Sie sich mit World Monitor Pro an, um Cloud-Daten statt Ihrer eigenen API-Schlüssel zu nutzen.",
-      "getPro": "World Monitor Pro erwerben"
+      "proCloud": "Funktionen ohne lokalen API-Schlüssel nutzen ALTES Monitor Cloud-Daten.",
+      "skipSetupPro": "Setup überspringen: Melden Sie sich mit ALTES Monitor Pro an, um Cloud-Daten statt Ihrer eigenen API-Schlüssel zu nutzen.",
+      "getPro": "ALTES Monitor Pro erwerben"
     },
     "countryIntel": {
       "identifying": "Land wird identifiziert...",
@@ -900,7 +900,7 @@
           "description": "Pro funktioniert hier, sobald du dich im Hauptfenster anmeldest. Kein Schlüssel erforderlich."
         }
       },
-      "shellTitle": "World Monitor – Einstellungen",
+      "shellTitle": "ALTES Monitor – Einstellungen",
       "shellSearchPlaceholder": "Einstellungen durchsuchen…",
       "shellCancel": "Abbrechen",
       "shellSaveClose": "Speichern & Schließen",
@@ -1553,7 +1553,7 @@
       "info": "INFO"
     },
     "pizzint": {
-      "indexSource": "Index: World Monitor",
+      "indexSource": "Index: ALTES Monitor",
       "venueSource": "Standortdaten:",
       "statusNormal": "NORMAL",
       "statusNoData": "KEINE DATEN",
@@ -1561,7 +1561,7 @@
       "vsUsual": "gegenüber üblich",
       "title": "Pentagon-Pizza-Index",
       "tensionsTitle": "Geopolitische Spannungen",
-      "tensionsSource": "Spannungen: World Monitor anhand von GDELT-Ereignissen",
+      "tensionsSource": "Spannungen: ALTES Monitor anhand von GDELT-Ereignissen",
       "insufficientData": "Unzureichende Daten",
       "evidenceStrikes": "Gemeldete Angriffe in 3 Tagen ({{countries}}): {{value}}",
       "evidenceAirports": "Gestörte Flughäfen: {{value}}",
@@ -2505,7 +2505,7 @@
       "infoTooltip": "<strong>Wirtschaftskalender</strong> Geplante makroökonomische Veröffentlichungen: Verbraucherpreisindex, Nonfarm-Beschäftigung, Bruttoinlandsprodukt, Einkaufsmanagerindex und Zentralbankentscheidungen. Zeigt Prognose vs. Ist vs. Vorher. Hochauswirkende Ereignisse sind hervorgehoben. Quelle: Wirtschaftsdatendienstleister."
     },
     "fsi": {
-      "infoTooltip": "<strong>Finanzstressindikator</strong> World Monitor-Verhältnis von High-Yield-Kredit zu Long Treasuries, angepasst für Aktienvolatilität und High-Yield-Spread: (HYG / TLT) / (VIX × High-Yield-Spread / 100). Dies ist nicht der Kansas City Fed Financial Stress Index. Ein Wert von 1,5 oder höher ist niedriger Stress; unter 0,3 ist hoher Stress.",
+      "infoTooltip": "<strong>Finanzstressindikator</strong> ALTES Monitor-Verhältnis von High-Yield-Kredit zu Long Treasuries, angepasst für Aktienvolatilität und High-Yield-Spread: (HYG / TLT) / (VIX × High-Yield-Spread / 100). Dies ist nicht der Kansas City Fed Financial Stress Index. Ein Wert von 1,5 oder höher ist niedriger Stress; unter 0,3 ist hoher Stress.",
       "title": "Finanzstress-Indikator",
       "usFsiValue": "US Financial Stress Indicator-Wert",
       "asOf": "Stand: {{date}}",
@@ -2919,7 +2919,7 @@
           }
         },
         "about": {
-          "heading": "Eine letzte Sache: Wofür wirst du World Monitor nutzen?",
+          "heading": "Eine letzte Sache: Wofür wirst du ALTES Monitor nutzen?",
           "body": "Drei kurze Antworten helfen uns, die richtigen Tools für dich zu entwickeln. Du kannst gerne überspringen, was du möchtest.",
           "confirmCta": "Antworten speichern",
           "confirming": "Speichern…",
@@ -3336,7 +3336,7 @@
       "global": "Globaler monatlicher FAO-Index"
     },
     "aboutYou": {
-      "title": "Hilf uns, World Monitor für dich zu entwickeln",
+      "title": "Hilf uns, ALTES Monitor für dich zu entwickeln",
       "ariaLabel": "Über dich",
       "progress": "{{current}} von {{total}}",
       "skip": "Überspringen",
@@ -3348,7 +3348,7 @@
       "thanks": "Danke. Das hilft uns zu entscheiden, was wir als Nächstes entwickeln.",
       "questions": {
         "primaryUse": {
-          "label": "Wofür nutzt du World Monitor hauptsächlich?",
+          "label": "Wofür nutzt du ALTES Monitor hauptsächlich?",
           "options": {
             "news": "Nachrichten und Weltereignisse",
             "markets": "Märkte und Trading",
@@ -3390,13 +3390,13 @@
           }
         },
         "alternative": {
-          "label": "Was würdest du nutzen, wenn es World Monitor nicht gäbe?",
+          "label": "Was würdest du nutzen, wenn es ALTES Monitor nicht gäbe?",
           "placeholder": "Freiwillige Angabe"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Gefällt dir World Monitor?",
+      "title": "Gefällt dir ALTES Monitor?",
       "body": "Ein Stern auf GitHub hilft anderen, es zu finden.",
       "star": "Auf GitHub mit Stern versehen",
       "dismiss": "Verwerfen und nicht mehr fragen"
@@ -3720,7 +3720,7 @@
         "copied": "Kopiert.",
         "copyFailed": "Kopieren fehlgeschlagen. Markieren Sie den Text zum Kopieren."
       },
-      "firstSeenNote": "Dies ist das früheste verfügbare Indikatordatum aus Feeds oder World Monitor Beobachtungen; es kann vom Datum der aufgeführten Quelle abweichen."
+      "firstSeenNote": "Dies ist das früheste verfügbare Indikatordatum aus Feeds oder ALTES Monitor Beobachtungen; es kann vom Datum der aufgeführten Quelle abweichen."
     },
     "nuclear": {
       "types": {
@@ -4827,7 +4827,7 @@
     "selfHostKey": {
       "heading": "Desktop-Schlüssel",
       "description": "Entsperren Sie Pro auf diesem Dashboard mit Ihrem eigenen Desktop-Schlüssel. Erstellen Sie einen auf worldmonitor.app unter Einstellungen → API-Schlüssel → Desktop-Schlüssel erstellen.",
-      "relay": "Der Schlüssel wird an den Server dieser Installation gesendet, die Ihre Pro-Anfragen an World Monitor weitergeleitet. Die Nutzung wird auf das Desktop-Schlüssel-Kontingent Ihres Kontos angerechnet, genauso wie in der Desktop-App.",
+      "relay": "Der Schlüssel wird an den Server dieser Installation gesendet, die Ihre Pro-Anfragen an ALTES Monitor weitergeleitet. Die Nutzung wird auf das Desktop-Schlüssel-Kontingent Ihres Kontos angerechnet, genauso wie in der Desktop-App.",
       "trust": "Wenn jemand anderes diese Installation ausführt, erstellen Sie einen separaten Desktop-Schlüssel dafür. Sie können ihn jederzeit auf worldmonitor.app widerrufen.",
       "inputLabel": "Desktop-Schlüssel",
       "placeholder": "wm_…",
@@ -4843,7 +4843,7 @@
       "insecure": "Diese Seite verwendet kein HTTPS, daher wird Ihr Schlüssel unverschlüsselt übertragen.",
       "insecureConfirm": "Diese Seite verwendet kein HTTPS, daher wird Ihr Schlüssel unverschlüsselt übertragen. Senden Sie ihn nur über ein Netzwerk, dem Sie vertrauen.",
       "insecureConfirmButton": "Schlüssel senden",
-      "staleNote": "Die letzte Überprüfung konnte World Monitor nicht erreichen.",
+      "staleNote": "Die letzte Überprüfung konnte ALTES Monitor nicht erreichen.",
       "disabled": "Der Betreiber dieser Installation hat Desktop-Schlüssel deaktiviert.",
       "state": {
         "none": "Kein Schlüssel",
@@ -4862,7 +4862,7 @@
         "not_desktop_key": "Dies ist ein API-Schlüssel. Verwenden Sie stattdessen einen Desktop-Schlüssel.",
         "over_cap": "Das Konto hat mehr Desktop-Schlüssel als sein Plan zulässt. Widerrufen Sie einen auf worldmonitor.app.",
         "lapsed": "Der Pro-Plan des Kontos ist nicht aktiv.",
-        "unavailable": "Konnte World Monitor nicht erreichen, um diesen Schlüssel zu überprüfen. Versuchen Sie es später erneut."
+        "unavailable": "Konnte ALTES Monitor nicht erreichen, um diesen Schlüssel zu überprüfen. Versuchen Sie es später erneut."
       }
     }
   },
@@ -4873,10 +4873,10 @@
     "imageryEvidenceHere": "Bildbelege hier"
   },
   "shell": {
-    "documentTitle": "World Monitor — Dashboard für globale Echtzeitinformationen",
+    "documentTitle": "ALTES Monitor — Dashboard für globale Echtzeitinformationen",
     "metaDescription": "Echtzeit-Plattform für globale Intelligence. Featured in WIRED. Von 2M+ Menschen in 190 Ländern genutzt. Konflikte, Märkte, Militär und Open-Source-Intelligence auf einen Blick.",
     "offlineTitle": "Sie sind offline",
-    "offlineMessage": "World Monitor benötigt eine Internetverbindung für Echtzeit-Aufklärungsdaten.",
+    "offlineMessage": "ALTES Monitor benötigt eine Internetverbindung für Echtzeit-Aufklärungsdaten.",
     "offlineRetry": "Erneut versuchen"
   },
   "widgets": {
@@ -4948,7 +4948,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Erfordert einen World Monitor Lizenzschlüssel",
+    "lockedDesc": "Erfordert einen ALTES Monitor Lizenzschlüssel",
     "signInToUnlock": "Melden Sie sich an, um Premium-Funktionen freizuschalten",
     "signIn": "Anmelden zum Freischalten",
     "upgradeDesc": "Upgrade auf Pro für vollständigen Zugriff auf Premium-Analysen",
@@ -5405,9 +5405,9 @@
     "title": "App installieren",
     "share": "Tippen Sie in Safari auf Teilen (das Quadrat mit dem Pfeil nach oben). Öffnen Sie bei Bedarf zuerst das Menü Mehr.",
     "add": "Wählen Sie Zum Home-Bildschirm.",
-    "confirm": "Tippen Sie auf Hinzufügen und öffnen Sie World Monitor über den Home-Bildschirm.",
+    "confirm": "Tippen Sie auf Hinzufügen und öffnen Sie ALTES Monitor über den Home-Bildschirm.",
     "close": "Schließen",
-    "alertsHint": "Installieren Sie World Monitor auf dem Home-Bildschirm, um auf diesem iPhone oder iPad Warnungen zu erhalten.",
+    "alertsHint": "Installieren Sie ALTES Monitor auf dem Home-Bildschirm, um auf diesem iPhone oder iPad Warnungen zu erhalten.",
     "how": "Installationsanleitung"
   },
   "teamDashboards": {
@@ -5972,7 +5972,7 @@
       "map": "Anbieter, Design und Globus",
       "ai": "Modelle, Speicher und Frameworks",
       "video": "Qualität und automatische Wiedergabe",
-      "apiKeys": "Schlüssel für die World Monitor API",
+      "apiKeys": "Schlüssel für die ALTES Monitor API",
       "embeds": "Widgets für deine Website",
       "aiAgents": "Verbundene MCP-Clients",
       "about": "Website-Links, Bedingungen und Datenschutz"
@@ -6018,7 +6018,7 @@
       },
       "deletion": {
         "heading": "Konto löschen",
-        "desc": "Löschen Sie dieses World Monitor-Konto dauerhaft. Abos werden sofort gekündigt, ohne Rückerstattung der verbleibenden vorausbezahlten Laufzeit. API-Schlüssel, Embed-Schlüssel und MCP-Tokens funktionieren nicht mehr. Abrechnungsunterlagen, die für Buchhaltung, Streitfälle und gesetzlich zulässige Anfragen erforderlich sind, werden mit den darin enthaltenen Kundenkontaktdaten aufbewahrt; sie nennen Ihr Login-Konto nicht mehr, Webhook-Protokolle des Zahlungsanbieters, die vor der Löschung geschrieben wurden, behalten jedoch die Kennungen, mit denen sie zugestellt wurden. Dashboard-Einstellungen und Geheimnisse der Desktop-App im Schlüsselbund dieses Geräts werden nicht aus der Ferne gelöscht.",
+        "desc": "Löschen Sie dieses ALTES Monitor-Konto dauerhaft. Abos werden sofort gekündigt, ohne Rückerstattung der verbleibenden vorausbezahlten Laufzeit. API-Schlüssel, Embed-Schlüssel und MCP-Tokens funktionieren nicht mehr. Abrechnungsunterlagen, die für Buchhaltung, Streitfälle und gesetzlich zulässige Anfragen erforderlich sind, werden mit den darin enthaltenen Kundenkontaktdaten aufbewahrt; sie nennen Ihr Login-Konto nicht mehr, Webhook-Protokolle des Zahlungsanbieters, die vor der Löschung geschrieben wurden, behalten jedoch die Kennungen, mit denen sie zugestellt wurden. Dashboard-Einstellungen und Geheimnisse der Desktop-App im Schlüsselbund dieses Geräts werden nicht aus der Ferne gelöscht.",
         "dialogTitle": "Dieses Konto löschen?",
         "dialogCopy": "Dies kann nicht rückgängig gemacht werden. Abos werden gekündigt, Schlüssel funktionieren sofort nicht mehr, und Abrechnungsunterlagen werden für Buchhaltung, Streitigkeiten und gesetzliche Anfragen aufbewahrt – einschließlich der Kontaktdetails, die sie enthalten. Melden Sie sich auf anderen Geräten ab und löschen Sie danach die Website-Daten dieses Geräts – diese sind außerhalb der Reichweite des Servers.",
         "phraseLabel": "Geben Sie {{phrase}} ein, um zu bestätigen",
@@ -6099,7 +6099,7 @@
           "statusOff": "Deaktiviert",
           "turnOn": "Aktivieren",
           "turnOff": "Deaktivieren",
-          "description": "Mit Enterprise Managed Auth verbinden Mitglieder Ihrer Claude-Organisation World Monitor in Claude ohne separate Anmeldung. Nur von Claude ausgestellte Anmeldungen; Mitglieder erhalten nur Lesezugriff.",
+          "description": "Mit Enterprise Managed Auth verbinden Mitglieder Ihrer Claude-Organisation ALTES Monitor in Claude ohne separate Anmeldung. Nur von Claude ausgestellte Anmeldungen; Mitglieder erhalten nur Lesezugriff.",
           "setupGuide": "Einrichtungsanleitung",
           "tenantId": "Tenant-ID",
           "copy": "Kopieren",
@@ -6115,7 +6115,7 @@
           "confirmTurnOff": "Anmeldung über Claude deaktivieren? Mitglieder, die sich bereits angemeldet haben, behalten bis zu eine Stunde lang Zugriff.",
           "errors": {
             "invalid": "Geben Sie eine Claude-Aussteller-URL im Format https://identity.anthropic.com/issuers/<issuer-id> ein.",
-            "inUse": "Ein anderes World Monitor-Konto vertraut diesem Aussteller bereits. Kontaktieren Sie den Support.",
+            "inUse": "Ein anderes ALTES Monitor-Konto vertraut diesem Aussteller bereits. Kontaktieren Sie den Support.",
             "limit": "Dieses Konto vertraut bereits dem Maximum von 10 Ausstellern. Entfernen Sie zuerst einen.",
             "failed": "Anmeldung über Claude konnte nicht aktualisiert werden. Versuchen Sie es erneut.",
             "loadFailed": "Einstellungen für Anmeldung über Claude konnten nicht geladen werden."

@@ -766,7 +766,7 @@
         "configured": "Nastavení desktopu nakonfigurováno",
         "needsKeys": "Pro odemknutí funkcí nakonfigurujte klíče API",
         "some": "Některé funkce vyžadují klíče API",
-        "pro": "World Monitor Pro je aktivní"
+        "pro": "ALTES Monitor Pro je aktivní"
       },
       "summary": {
         "desktop": "Desktopový režim",
@@ -796,9 +796,9 @@
         "OLLAMA_API_URL": "např. http://127.0.0.1:11434 (Ollama) nebo http://127.0.0.1:1234/v1 (LM Studio) — koncový bod kompatibilní s OpenAI.",
         "OLLAMA_MODEL": "např. llama3.1:8b — značka modelu k použití pro sumarizaci."
       },
-      "proCloud": "Funkce bez místního API klíče používají data z cloudu World Monitor.",
-      "skipSetupPro": "Přeskočit nastavení: přihlaste se k World Monitor Pro a používejte cloudová data místo vlastních API klíčů.",
-      "getPro": "Získat World Monitor Pro"
+      "proCloud": "Funkce bez místního API klíče používají data z cloudu ALTES Monitor.",
+      "skipSetupPro": "Přeskočit nastavení: přihlaste se k ALTES Monitor Pro a používejte cloudová data místo vlastních API klíčů.",
+      "getPro": "Získat ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "Ověřování klíčů API...",
@@ -836,7 +836,7 @@
         "status": "Stav",
         "duration": "Trvání"
       },
-      "shellTitle": "Nastavení World Monitor",
+      "shellTitle": "Nastavení ALTES Monitor",
       "shellSearchPlaceholder": "Hledání v nastavení...",
       "shellCancel": "Zrušit",
       "shellSaveClose": "Uložit a zavřít",
@@ -1143,7 +1143,7 @@
       "storageUnavailable": "Přehrávání není dostupné, protože tento prohlížeč blokuje ukládání dat na webu. Povolte ukládání dat na webu pro tuto stránku a začněte ukládat snímky."
     },
     "pizzint": {
-      "indexSource": "Index: World Monitor",
+      "indexSource": "Index: ALTES Monitor",
       "venueSource": "data podniků:",
       "statusNormal": "NORMÁLNÍ",
       "statusNoData": "BEZ DAT",
@@ -1153,7 +1153,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Aktualizováno před {{timeAgo}}",
       "tensionsTitle": "Geopolitické napětí",
-      "tensionsSource": "Napětí: World Monitor na základě událostí GDELT",
+      "tensionsSource": "Napětí: ALTES Monitor na základě událostí GDELT",
       "insufficientData": "Nedostatek dat",
       "evidenceStrikes": "Hlášené údery za 3 dny ({{countries}}): {{value}}",
       "evidenceAirports": "Narušená letiště: {{value}}",
@@ -2541,7 +2541,7 @@
       "infoTooltip": "<strong>Economic Calendar</strong> Naplánované makroekonomické uvolňování dat: index spotřebitelských cen, nezaměstnanost mimo zemědělství, hrubý domácí produkt, index nákupních manažerů a rozhodnutí centrální banky. Ukazuje prognózu versus skutečnost versus předchozí. Vysoce dopadové události jsou zvýrazněny. Zdroj: poskytovatelé ekonomických dat."
     },
     "fsi": {
-      "infoTooltip": "<strong>Financial Stress Indicator</strong> World Monitor poměr vysokovýnosových kreditů k dlouhodobým dluhopisům, upraven o volatilitu akcií a vysokovýnosový spread: (HYG / TLT) / (VIX × High-yield spread / 100). Toto není Kansas City Fed Financial Stress Index. Hodnota 1,5 nebo vyšší značí nízkou zátěž; pod 0,3 vysokou zátěž.",
+      "infoTooltip": "<strong>Financial Stress Indicator</strong> ALTES Monitor poměr vysokovýnosových kreditů k dlouhodobým dluhopisům, upraven o volatilitu akcií a vysokovýnosový spread: (HYG / TLT) / (VIX × High-yield spread / 100). Toto není Kansas City Fed Financial Stress Index. Hodnota 1,5 nebo vyšší značí nízkou zátěž; pod 0,3 vysokou zátěž.",
       "title": "Indikátor finanční stability",
       "usFsiValue": "Hodnota US Financial Stress Indicator",
       "asOf": "k {{date}}",
@@ -2957,7 +2957,7 @@
           }
         },
         "about": {
-          "heading": "Poslední věc: k čemu budete World Monitor používat?",
+          "heading": "Poslední věc: k čemu budete ALTES Monitor používat?",
           "body": "Tři rychlé odpovědi nám pomohou vytvořit správné nástroje pro vás. Přeskočte jakékoliv, které chcete.",
           "confirmCta": "Uložit moje odpovědi",
           "confirming": "Ukládám…",
@@ -3394,7 +3394,7 @@
       "global": "Globální měsíční index FAO"
     },
     "aboutYou": {
-      "title": "Pomozte nám vytvořit World Monitor pro vás",
+      "title": "Pomozte nám vytvořit ALTES Monitor pro vás",
       "ariaLabel": "O vás",
       "progress": "{{current}} z {{total}}",
       "skip": "Přeskočit",
@@ -3406,7 +3406,7 @@
       "thanks": "Děkujeme. Pomáhá nám to rozhodovat se, co budeme vyvíjet dál.",
       "questions": {
         "primaryUse": {
-          "label": "K čemu World Monitor především používáte?",
+          "label": "K čemu ALTES Monitor především používáte?",
           "options": {
             "news": "Zprávy a světové události",
             "markets": "Trhy a obchodování",
@@ -3448,13 +3448,13 @@
           }
         },
         "alternative": {
-          "label": "Co byste používali, kdyby World Monitor neexistoval?",
+          "label": "Co byste používali, kdyby ALTES Monitor neexistoval?",
           "placeholder": "Volitelné"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Máte rádi World Monitor?",
+      "title": "Máte rádi ALTES Monitor?",
       "body": "Hvězda na GitHubu pomůže ostatním lidi ji najít.",
       "star": "Dát hvězdu na GitHubu",
       "dismiss": "Skrýt a neptat se znovu"
@@ -3779,7 +3779,7 @@
         "copied": "Zkopírováno.",
         "copyFailed": "Kopírování se nezdařilo. Vyberte text, abyste ho mohli zkopírovat."
       },
-      "firstSeenNote": "Toto je nejstarší dostupné datum indikátoru napříč zprávami nebo pozorováními World Monitor; může se lišit od data uvedeného zdroje."
+      "firstSeenNote": "Toto je nejstarší dostupné datum indikátoru napříč zprávami nebo pozorováními ALTES Monitor; může se lišit od data uvedeného zdroje."
     },
     "nuclear": {
       "types": {
@@ -4887,7 +4887,7 @@
     "selfHostKey": {
       "heading": "Klíč pro desktop",
       "description": "Odemkněte Pro na tomto dashboard vlastním klíčem pro desktop. Vytvořte jej na worldmonitor.app v sekci Nastavení → API klíče → Vytvořit klíč pro desktop.",
-      "relay": "Klíč jde na server této instalace, která předává vaše Pro požadavky do World Monitor. Používání se počítá do limitu vašeho účtu pro klíč pro desktop, stejně jako v desktopové aplikaci.",
+      "relay": "Klíč jde na server této instalace, která předává vaše Pro požadavky do ALTES Monitor. Používání se počítá do limitu vašeho účtu pro klíč pro desktop, stejně jako v desktopové aplikaci.",
       "trust": "Pokud tuto instalaci spouští někdo jiný, vytvořte pro ni samostatný klíč pro desktop. Kdykoliv jej můžete zrušit na worldmonitor.app.",
       "inputLabel": "Klíč pro desktop",
       "placeholder": "wm_…",
@@ -4903,7 +4903,7 @@
       "insecure": "Tato stránka nepoužívá HTTPS, takže váš klíč bude v síti přenášen nešifrovaně.",
       "insecureConfirm": "Tato stránka nepoužívá HTTPS, takže váš klíč bude v síti přenášen nešifrovaně. Pošlete jej pouze v síti, které důvěřujete.",
       "insecureConfirmButton": "Poslat klíč",
-      "staleNote": "Poslední ověření se nemohlo připojit k World Monitor.",
+      "staleNote": "Poslední ověření se nemohlo připojit k ALTES Monitor.",
       "disabled": "Operátor této instalace vypnul klíče pro desktop.",
       "state": {
         "none": "Žádný klíč",
@@ -4922,7 +4922,7 @@
         "not_desktop_key": "Toto je API klíč. Místo toho použijte klíč pro desktop.",
         "over_cap": "Účet má více klíčů pro desktop, než jeho plán umožňuje. Zrušte jeden na worldmonitor.app.",
         "lapsed": "Plán Pro pro tento účet není aktivní.",
-        "unavailable": "Nepodařilo se připojit k World Monitor pro ověření tohoto klíče. Zkuste později."
+        "unavailable": "Nepodařilo se připojit k ALTES Monitor pro ověření tohoto klíče. Zkuste později."
       }
     }
   },
@@ -4933,10 +4933,10 @@
     "imageryEvidenceHere": "Důkazy ze snímků zde"
   },
   "shell": {
-    "documentTitle": "World Monitor — Přehled reálných globálních informací",
+    "documentTitle": "ALTES Monitor — Přehled reálných globálních informací",
     "metaDescription": "Platforma globální operační analýzy v reálném čase. Publikováno ve WIRED. Používáno 2M+ lidmi ve 190 zemích. Konflikty, trhy, vojenství a veřejné informace na jednom místě.",
     "offlineTitle": "Jste offline",
-    "offlineMessage": "World Monitor vyžaduje internetové připojení pro data zpravodajství v reálném čase.",
+    "offlineMessage": "ALTES Monitor vyžaduje internetové připojení pro data zpravodajství v reálném čase.",
     "offlineRetry": "Zkusit znovu"
   },
   "widgets": {
@@ -5008,7 +5008,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Vyžaduje licenční klíč World Monitor",
+    "lockedDesc": "Vyžaduje licenční klíč ALTES Monitor",
     "signInToUnlock": "Přihlaste se a odemkněte prémiové funkce",
     "signIn": "Přihlášení pro odemčení",
     "upgradeDesc": "Upgradujte na Pro a získejte plný přístup k prémiové analýze",
@@ -5465,9 +5465,9 @@
     "title": "Nainstalovat aplikaci",
     "share": "V Safari klepněte na Sdílet (čtverec se šipkou nahoru). Možná budete muset nejprve otevřít nabídku Více.",
     "add": "Vyberte Přidat na plochu.",
-    "confirm": "Klepněte na Přidat a otevřete World Monitor z plochy.",
+    "confirm": "Klepněte na Přidat a otevřete ALTES Monitor z plochy.",
     "close": "Zavřít",
-    "alertsHint": "Nainstalujte World Monitor na plochu, abyste na tomto iPhonu nebo iPadu dostávali upozornění.",
+    "alertsHint": "Nainstalujte ALTES Monitor na plochu, abyste na tomto iPhonu nebo iPadu dostávali upozornění.",
     "how": "Jak nainstalovat"
   },
   "teamDashboards": {
@@ -6060,7 +6060,7 @@
       "map": "Poskytovatel, vzhled a glóbus",
       "ai": "Modely, paměť a rámce",
       "video": "Kvalita a automatické přehrávání",
-      "apiKeys": "Klíče pro World Monitor API",
+      "apiKeys": "Klíče pro ALTES Monitor API",
       "embeds": "Widgety pro tvůj web",
       "aiAgents": "Připojení MCP klienti",
       "about": "Odkazy webu, podmínky a ochrana soukromí"
@@ -6106,7 +6106,7 @@
       },
       "deletion": {
         "heading": "Smazat účet",
-        "desc": "Trvale smaže tento účet World Monitor. Předplatné se okamžitě zruší bez vrácení peněz za zbývající předplacené období. Klíče API, klíče pro vkládání a tokeny MCP přestanou fungovat. Fakturační záznamy potřebné pro účetnictví, spory a zákonné požadavky se uchovávají spolu s kontaktními údaji zákazníka, které obsahují; přestanou však uvádět váš přihlašovací účet, ačkoli protokoly webhooků poskytovatele plateb zapsané před smazáním si ponechají identifikátory, se kterými byly doručeny. Předvolby dashboardu a tajné údaje desktopové aplikace v systémové klíčence (Keychain) na tomto zařízení se na dálku nevymažou.",
+        "desc": "Trvale smaže tento účet ALTES Monitor. Předplatné se okamžitě zruší bez vrácení peněz za zbývající předplacené období. Klíče API, klíče pro vkládání a tokeny MCP přestanou fungovat. Fakturační záznamy potřebné pro účetnictví, spory a zákonné požadavky se uchovávají spolu s kontaktními údaji zákazníka, které obsahují; přestanou však uvádět váš přihlašovací účet, ačkoli protokoly webhooků poskytovatele plateb zapsané před smazáním si ponechají identifikátory, se kterými byly doručeny. Předvolby dashboardu a tajné údaje desktopové aplikace v systémové klíčence (Keychain) na tomto zařízení se na dálku nevymažou.",
         "dialogTitle": "Smazat tento účet?",
         "dialogCopy": "Tuto akci nelze vrátit zpět. Předplatné se zruší, klíče okamžitě přestanou fungovat a fakturační záznamy se uchovají pro účetnictví, spory a zákonné požadavky — včetně kontaktních údajů, které obsahují. Poté se odhlaste na ostatních zařízeních a vymažte data webu na tomto zařízení — k nim server nemá přístup.",
         "phraseLabel": "Zadejte {{phrase}} pro potvrzení",
@@ -6187,7 +6187,7 @@
           "statusOff": "Vypnuto",
           "turnOn": "Zapnout",
           "turnOff": "Vypnout",
-          "description": "S Enterprise Managed Auth se členové vaší organizace Claude připojují k World Monitor v Claude bez samostatného přihlášení. Pouze přihlášení vydaná Claude; členové získají přístup jen pro čtení.",
+          "description": "S Enterprise Managed Auth se členové vaší organizace Claude připojují k ALTES Monitor v Claude bez samostatného přihlášení. Pouze přihlášení vydaná Claude; členové získají přístup jen pro čtení.",
           "setupGuide": "Průvodce nastavením",
           "tenantId": "ID tenanta",
           "copy": "Kopírovat",
@@ -6203,7 +6203,7 @@
           "confirmTurnOff": "Vypnout přihlášení z Claude? Členové, kteří se již přihlásili, si ponechají přístup až jednu hodinu.",
           "errors": {
             "invalid": "Zadejte URL vydavatele Claude ve formátu https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Jiný účet World Monitor již důvěřuje tomuto vydavateli. Kontaktujte podporu.",
+            "inUse": "Jiný účet ALTES Monitor již důvěřuje tomuto vydavateli. Kontaktujte podporu.",
             "limit": "Tento účet již důvěřuje maximálnímu počtu 10 vydavatelů. Nejdřív jednoho odeberte.",
             "failed": "Nepodařilo se aktualizovat přihlášení z Claude. Zkuste to znovu.",
             "loadFailed": "Nepodařilo se načíst nastavení přihlášení z Claude."

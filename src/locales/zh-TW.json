@@ -757,7 +757,7 @@
         "configured": "桌面端設定已配置",
         "needsKeys": "配置API金鑰以解鎖功能",
         "some": "部分功能需要API金鑰",
-        "pro": "World Monitor Pro 已啟用"
+        "pro": "ALTES Monitor Pro 已啟用"
       },
       "summary": {
         "desktop": "桌面模式",
@@ -787,9 +787,9 @@
         "OLLAMA_API_URL": "例如 http://127.0.0.1:11434 (Ollama) 或 http://127.0.0.1:1234/v1 (LM Studio) — OpenAI 相容端點。",
         "OLLAMA_MODEL": "例如 llama3.1:8b — 用於摘要的模型標籤。"
       },
-      "proCloud": "沒有本地 API 金鑰的功能使用 World Monitor 雲資料。",
-      "skipSetupPro": "跳過設定：使用 World Monitor Pro 登入以使用雲資料，而不是您自己的 API 金鑰。",
-      "getPro": "獲取 World Monitor Pro"
+      "proCloud": "沒有本地 API 金鑰的功能使用 ALTES Monitor 雲資料。",
+      "skipSetupPro": "跳過設定：使用 ALTES Monitor Pro 登入以使用雲資料，而不是您自己的 API 金鑰。",
+      "getPro": "獲取 ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "正在驗證API金鑰...",
@@ -827,7 +827,7 @@
         "status": "狀態",
         "duration": "耗時"
       },
-      "shellTitle": "World Monitor 設定",
+      "shellTitle": "ALTES Monitor 設定",
       "shellSearchPlaceholder": "搜尋設定...",
       "shellCancel": "取消",
       "shellSaveClose": "儲存並關閉",
@@ -1143,7 +1143,7 @@
       "storageUnavailable": "回放功能不可用，因為瀏覽器正在阻止網站儲存。請允許此網站的網站資料以開始儲存快照。"
     },
     "pizzint": {
-      "indexSource": "指數：World Monitor",
+      "indexSource": "指數：ALTES Monitor",
       "venueSource": "場所資料：",
       "statusNormal": "正常",
       "statusNoData": "無資料",
@@ -1153,7 +1153,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "更新於{{timeAgo}}",
       "tensionsTitle": "地緣政治緊張局勢",
-      "tensionsSource": "緊張局勢：World Monitor 根據 GDELT 事件計算",
+      "tensionsSource": "緊張局勢：ALTES Monitor 根據 GDELT 事件計算",
       "insufficientData": "資料不足",
       "evidenceStrikes": "3天內報告的打擊（{{countries}}）：{{value}}",
       "evidenceAirports": "受影響機場：{{value}}",
@@ -2487,7 +2487,7 @@
       "infoTooltip": "<strong>經濟日曆</strong>定期宏觀經濟資料釋出：消費者價格指數、非農就業人數、國內生產總值、採購經理指數和央行決議。顯示預期值與實際值與前值。高影響事件突出顯示。資料來源：經濟資料供應商。"
     },
     "fsi": {
-      "infoTooltip": "<strong>金融壓力指標</strong>World Monitor高收益債券與長期國債比率，根據股票波動率和高收益利差調整：（HYG / TLT）/（VIX × 高收益利差 / 100）。這不是堪薩斯城聯儲金融壓力指數。1.5或更高的讀數表示低壓力；低於0.3表示高壓力。",
+      "infoTooltip": "<strong>金融壓力指標</strong>ALTES Monitor高收益債券與長期國債比率，根據股票波動率和高收益利差調整：（HYG / TLT）/（VIX × 高收益利差 / 100）。這不是堪薩斯城聯儲金融壓力指數。1.5或更高的讀數表示低壓力；低於0.3表示高壓力。",
       "title": "金融壓力指標",
       "usFsiValue": "美國金融壓力指標值",
       "asOf": "截至 {{date}}",
@@ -2900,7 +2900,7 @@
           }
         },
         "about": {
-          "heading": "最後一件事：您將使用 World Monitor 做什麼？",
+          "heading": "最後一件事：您將使用 ALTES Monitor 做什麼？",
           "body": "三個快速問題能幫助我們為你打造合適的工具。你可以跳過任何問題。",
           "confirmCta": "儲存我的答案",
           "confirming": "儲存中…",
@@ -3307,7 +3307,7 @@
       "global": "糧農組織全球月度指數"
     },
     "aboutYou": {
-      "title": "幫助我們為您打造 World Monitor",
+      "title": "幫助我們為您打造 ALTES Monitor",
       "ariaLabel": "關於您",
       "progress": "第 {{current}} / {{total}}",
       "skip": "跳過",
@@ -3319,7 +3319,7 @@
       "thanks": "感謝。這有助於我們決定下一步要開發什麼。",
       "questions": {
         "primaryUse": {
-          "label": "您主要用 World Monitor 做什麼？",
+          "label": "您主要用 ALTES Monitor 做什麼？",
           "options": {
             "news": "新聞和世界事件",
             "markets": "市場和交易",
@@ -3361,13 +3361,13 @@
           }
         },
         "alternative": {
-          "label": "如果 World Monitor 不存在，您會使用什麼？",
+          "label": "如果 ALTES Monitor 不存在，您會使用什麼？",
           "placeholder": "可選"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "喜歡 World Monitor 嗎？",
+      "title": "喜歡 ALTES Monitor 嗎？",
       "body": "在 GitHub 上標星可以幫助其他人發現它。",
       "star": "在 GitHub 上標星",
       "dismiss": "關閉，不再提示"
@@ -3700,7 +3700,7 @@
         "copied": "已複製。",
         "copyFailed": "複製失敗。請選中文字後複製。"
       },
-      "firstSeenNote": "這是跨源和 World Monitor 觀察中最早可用的指標日期；可能與列出的源的日期不同。"
+      "firstSeenNote": "這是跨源和 ALTES Monitor 觀察中最早可用的指標日期；可能與列出的源的日期不同。"
     },
     "nuclear": {
       "types": {
@@ -4797,7 +4797,7 @@
     "selfHostKey": {
       "heading": "桌面金鑰",
       "description": "使用您自己的桌面金鑰在此 dashboard 上解鎖 Pro。在 worldmonitor.app 的設定 → API 金鑰 → 建立桌面金鑰中建立一個。",
-      "relay": "該金鑰傳送到此部署的伺服器，伺服器將您的 Pro 請求轉發到 World Monitor。使用情況計入您帳戶的桌面金鑰額度，與桌面應用相同。",
+      "relay": "該金鑰傳送到此部署的伺服器，伺服器將您的 Pro 請求轉發到 ALTES Monitor。使用情況計入您帳戶的桌面金鑰額度，與桌面應用相同。",
       "trust": "如果其他人執行此部署，請為其建立單獨的桌面金鑰。您可以隨時在 worldmonitor.app 撤銷它。",
       "inputLabel": "桌面金鑰",
       "placeholder": "wm_…",
@@ -4813,7 +4813,7 @@
       "insecure": "此頁面未使用 HTTPS，您的金鑰將以未加密方式透過網路傳輸。",
       "insecureConfirm": "此頁面未使用 HTTPS，您的金鑰將以未加密方式透過網路傳輸。僅在您信任的網路上傳送。",
       "insecureConfirmButton": "傳送金鑰",
-      "staleNote": "最後一次檢查無法連線到 World Monitor。",
+      "staleNote": "最後一次檢查無法連線到 ALTES Monitor。",
       "disabled": "此部署的運營者已禁用桌面金鑰。",
       "state": {
         "none": "無金鑰",
@@ -4832,7 +4832,7 @@
         "not_desktop_key": "這是 API 金鑰。請改用桌面金鑰。",
         "over_cap": "帳戶的桌面金鑰數量超過了其計劃允許的數量。在 worldmonitor.app 上撤銷一個。",
         "lapsed": "帳戶的 Pro 計劃未啟用。",
-        "unavailable": "無法連線到 World Monitor 來檢查此金鑰。請稍後重試。"
+        "unavailable": "無法連線到 ALTES Monitor 來檢查此金鑰。請稍後重試。"
       }
     }
   },
@@ -4843,10 +4843,10 @@
     "imageryEvidenceHere": "此處的影像證據"
   },
   "shell": {
-    "documentTitle": "World Monitor — 即時全球情報儀表板",
-    "metaDescription": "使用 World Monitor 即時儀表盤瀏覽全球態勢，結合互動式地圖與資料面板檢視新聞、地緣政治、軍事、金融、能源和基礎設施資訊。按所選產品檢視探索相關圖層、地區與事件，比較資料來源、觀測時間和可用訊號，跟蹤變化並開啟詳情核查背景，為日常監測與研究提供可追溯的資訊入口，同時關注來源覆蓋及更新狀態。",
+    "documentTitle": "ALTES Monitor — 即時全球情報儀表板",
+    "metaDescription": "使用 ALTES Monitor 即時儀表盤瀏覽全球態勢，結合互動式地圖與資料面板檢視新聞、地緣政治、軍事、金融、能源和基礎設施資訊。按所選產品檢視探索相關圖層、地區與事件，比較資料來源、觀測時間和可用訊號，跟蹤變化並開啟詳情核查背景，為日常監測與研究提供可追溯的資訊入口，同時關注來源覆蓋及更新狀態。",
     "offlineTitle": "您已離線",
-    "offlineMessage": "World Monitor 需要網際網路連線來獲取即時情報資料。",
+    "offlineMessage": "ALTES Monitor 需要網際網路連線來獲取即時情報資料。",
     "offlineRetry": "重試"
   },
   "widgets": {
@@ -4918,7 +4918,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "需要 World Monitor 許可證金鑰",
+    "lockedDesc": "需要 ALTES Monitor 許可證金鑰",
     "signInToUnlock": "登入以解鎖進階功能",
     "signIn": "登入以解鎖",
     "upgradeDesc": "升級到 Pro 以獲得完整的進階分析存取權限",
@@ -5375,9 +5375,9 @@
     "title": "安裝應用",
     "share": "在 Safari 中輕點分享（帶向上箭頭的方框）。你可能需要先開啟更多選單。",
     "add": "選擇新增到主螢幕。",
-    "confirm": "輕點新增，然後從主螢幕開啟 World Monitor。",
+    "confirm": "輕點新增，然後從主螢幕開啟 ALTES Monitor。",
     "close": "關閉",
-    "alertsHint": "將 World Monitor 安裝到主螢幕，以便在此 iPhone 或 iPad 上接收提醒。",
+    "alertsHint": "將 ALTES Monitor 安裝到主螢幕，以便在此 iPhone 或 iPad 上接收提醒。",
     "how": "如何安裝"
   },
   "teamDashboards": {
@@ -5928,7 +5928,7 @@
       "map": "提供商、主題和地球儀",
       "ai": "模型、記憶和框架",
       "video": "質量和自動播放",
-      "apiKeys": "World Monitor API 金鑰",
+      "apiKeys": "ALTES Monitor API 金鑰",
       "embeds": "用於您網站的 widget",
       "aiAgents": "已連線的 MCP 客戶端",
       "about": "網站連結、條款和隱私"
@@ -5974,7 +5974,7 @@
       },
       "deletion": {
         "heading": "刪除帳戶",
-        "desc": "永久刪除此 World Monitor 帳戶。訂閱立即取消，剩餘預付時長不予退款。API 金鑰、嵌入金鑰和 MCP 令牌將停止工作。會計、糾紛處理和依法請求所需的計費記錄將連同其中的客戶聯絡方式一併保留；這些記錄將不再關聯您的登入帳戶，但支付服務商在刪除前寫入的 webhook 日誌仍保留投遞時附帶的識別符號。此裝置上的儀表板偏好設定和桌面金鑰鏈（系統憑據儲存）中的機密資訊不會被遠端清除。",
+        "desc": "永久刪除此 ALTES Monitor 帳戶。訂閱立即取消，剩餘預付時長不予退款。API 金鑰、嵌入金鑰和 MCP 令牌將停止工作。會計、糾紛處理和依法請求所需的計費記錄將連同其中的客戶聯絡方式一併保留；這些記錄將不再關聯您的登入帳戶，但支付服務商在刪除前寫入的 webhook 日誌仍保留投遞時附帶的識別符號。此裝置上的儀表板偏好設定和桌面金鑰鏈（系統憑據儲存）中的機密資訊不會被遠端清除。",
         "dialogTitle": "刪除此帳戶?",
         "dialogCopy": "此操作無法撤銷。訂閱將取消，金鑰立即停止工作，計費記錄將為會計、糾紛處理和依法請求而保留——包括其中的聯絡方式。之後請在其他裝置上登出，並清除此裝置的網站資料——伺服器無法代為執行這些操作。",
         "phraseLabel": "輸入 {{phrase}} 以確認",
@@ -6055,7 +6055,7 @@
           "statusOff": "已禁用",
           "turnOn": "啟用",
           "turnOff": "禁用",
-          "description": "藉助 Enterprise Managed Auth，您的 Claude 組織成員無需單獨登入即可在 Claude 中連線 World Monitor。僅支援 Claude 頒發的登入；成員獲得只讀存取權限。",
+          "description": "藉助 Enterprise Managed Auth，您的 Claude 組織成員無需單獨登入即可在 Claude 中連線 ALTES Monitor。僅支援 Claude 頒發的登入；成員獲得只讀存取權限。",
           "setupGuide": "設定指南",
           "tenantId": "租戶 ID",
           "copy": "複製",
@@ -6071,7 +6071,7 @@
           "confirmTurnOff": "禁用從 Claude 登入？已登入的成員可保持存取權限長達一小時。",
           "errors": {
             "invalid": "請輸入格式為 https://identity.anthropic.com/issuers/<issuer-id> 的 Claude 頒發者 URL。",
-            "inUse": "另一個 World Monitor 帳戶已信任此頒發者。請聯絡支援。",
+            "inUse": "另一個 ALTES Monitor 帳戶已信任此頒發者。請聯絡支援。",
             "limit": "此帳戶已信任最多 10 個頒發者。請先移除一個。",
             "failed": "無法更新“從 Claude 登入”設定。請重試。",
             "loadFailed": "無法載入“從 Claude 登入”設定。"

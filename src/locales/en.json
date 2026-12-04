@@ -22,10 +22,10 @@
     "unlock365": "Unlock 365 days with an API plan"
   },
   "shell": {
-    "documentTitle": "World Monitor — Real-Time Global Intelligence Dashboard",
+    "documentTitle": "ALTES Monitor — Real-Time Global Intelligence Dashboard",
     "metaDescription": "Real-time global intelligence platform. Featured in WIRED. Used by 2M+ people across 190 countries. Conflicts, markets, military, open-source intelligence in one view.",
     "offlineTitle": "You're Offline",
-    "offlineMessage": "World Monitor requires an internet connection for real-time intelligence data.",
+    "offlineMessage": "ALTES Monitor requires an internet connection for real-time intelligence data.",
     "offlineRetry": "Retry"
   },
   "widgets": {
@@ -875,11 +875,11 @@
         "configured": "Desktop settings configured",
         "needsKeys": "Configure API keys to unlock features",
         "some": "Some features need API keys",
-        "pro": "World Monitor Pro is active"
+        "pro": "ALTES Monitor Pro is active"
       },
-      "proCloud": "Features without a local API key use World Monitor cloud data.",
-      "skipSetupPro": "Skip the setup: sign in with World Monitor Pro to use cloud data instead of your own API keys.",
-      "getPro": "Get World Monitor Pro",
+      "proCloud": "Features without a local API key use ALTES Monitor cloud data.",
+      "skipSetupPro": "Skip the setup: sign in with ALTES Monitor Pro to use cloud data instead of your own API keys.",
+      "getPro": "Get ALTES Monitor Pro",
       "summary": {
         "desktop": "Desktop mode",
         "web": "Web mode (read-only, server-managed credentials)",
@@ -910,7 +910,7 @@
       }
     },
     "settingsWindow": {
-      "shellTitle": "World Monitor Settings",
+      "shellTitle": "ALTES Monitor Settings",
       "shellSearchPlaceholder": "Search settings...",
       "shellCancel": "Cancel",
       "shellSaveClose": "Save & Close",
@@ -1394,7 +1394,7 @@
       "storageUnavailable": "Playback is unavailable because this browser is blocking site storage. Allow site data for this site to start saving snapshots."
     },
     "pizzint": {
-      "indexSource": "Index: World Monitor",
+      "indexSource": "Index: ALTES Monitor",
       "venueSource": "venue data:",
       "statusNormal": "NORMAL",
       "statusNoData": "NO DATA",
@@ -1404,7 +1404,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Updated {{timeAgo}}",
       "tensionsTitle": "Geopolitical Tensions",
-      "tensionsSource": "Tensions: World Monitor from GDELT events",
+      "tensionsSource": "Tensions: ALTES Monitor from GDELT events",
       "insufficientData": "Insufficient data",
       "evidenceStrikes": "Reported strikes on {{countries}} in 3 days: {{value}}",
       "evidenceAirports": "Airports disrupted: {{value}}",
@@ -3086,7 +3086,7 @@
       "dismiss": "Dismiss"
     },
     "aboutYou": {
-      "title": "Help us build World Monitor for you",
+      "title": "Help us build ALTES Monitor for you",
       "ariaLabel": "About you",
       "progress": "{{current}} of {{total}}",
       "skip": "Skip",
@@ -3098,7 +3098,7 @@
       "thanks": "Thanks. This helps us decide what to build next.",
       "questions": {
         "primaryUse": {
-          "label": "What do you mainly use World Monitor for?",
+          "label": "What do you mainly use ALTES Monitor for?",
           "options": {
             "news": "News and world events",
             "markets": "Markets and trading",
@@ -3140,7 +3140,7 @@
           }
         },
         "alternative": {
-          "label": "What would you use if World Monitor didn't exist?",
+          "label": "What would you use if ALTES Monitor didn't exist?",
           "placeholder": "Optional"
         }
       }
@@ -3153,7 +3153,7 @@
       "signedInAs": "Signed in as {{email}}",
       "steps": {
         "about": {
-          "heading": "One last thing: what will you use World Monitor for?",
+          "heading": "One last thing: what will you use ALTES Monitor for?",
           "body": "Three quick answers help us build the right tools for you. Skip any you like.",
           "confirmCta": "Save my answers",
           "confirming": "Saving…",
@@ -3500,7 +3500,7 @@
       "sourceCbr": "Source: Bank of Russia"
     },
     "githubStarPrompt": {
-      "title": "Enjoying World Monitor?",
+      "title": "Enjoying ALTES Monitor?",
       "body": "A star on GitHub helps other people find it.",
       "star": "Star on GitHub",
       "dismiss": "Dismiss and don't ask again"
@@ -3844,7 +3844,7 @@
         "copied": "Copied.",
         "copyFailed": "Copy failed. Select the text to copy it."
       },
-      "firstSeenNote": "This is the earliest available indicator date across feeds or World Monitor observations; it may differ from the listed source's date."
+      "firstSeenNote": "This is the earliest available indicator date across feeds or ALTES Monitor observations; it may differ from the listed source's date."
     },
     "nuclear": {
       "types": {
@@ -4973,7 +4973,7 @@
     "selfHostKey": {
       "heading": "Desktop key",
       "description": "Unlock Pro on this dashboard with your own desktop key. Create one on worldmonitor.app under Settings → API Keys → Create desktop key.",
-      "relay": "The key goes to this install's server, which forwards your Pro requests to World Monitor. Usage counts toward your account's desktop key allowance, the same as the desktop app.",
+      "relay": "The key goes to this install's server, which forwards your Pro requests to ALTES Monitor. Usage counts toward your account's desktop key allowance, the same as the desktop app.",
       "trust": "If someone else runs this install, create a separate desktop key for it. You can revoke it on worldmonitor.app at any time.",
       "inputLabel": "Desktop key",
       "placeholder": "wm_…",
@@ -4989,7 +4989,7 @@
       "insecure": "This page is not using HTTPS, so your key will cross the network unencrypted.",
       "insecureConfirm": "This page is not using HTTPS, so your key will cross the network unencrypted. Send it only on a network you trust.",
       "insecureConfirmButton": "Send key",
-      "staleNote": "The last check could not reach World Monitor.",
+      "staleNote": "The last check could not reach ALTES Monitor.",
       "disabled": "The operator of this install has turned off desktop keys.",
       "state": {
         "none": "No key",
@@ -5008,13 +5008,13 @@
         "not_desktop_key": "This is an API key. Use a desktop key instead.",
         "over_cap": "The account has more desktop keys than its plan allows. Revoke one on worldmonitor.app.",
         "lapsed": "The account's Pro plan is not active.",
-        "unavailable": "Could not reach World Monitor to check this key. Try again later."
+        "unavailable": "Could not reach ALTES Monitor to check this key. Try again later."
       }
     }
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Requires a World Monitor license key",
+    "lockedDesc": "Requires a ALTES Monitor license key",
     "signInToUnlock": "Sign in to unlock premium features",
     "signIn": "Sign In to Unlock",
     "upgradeDesc": "Upgrade to Pro for full access to premium analytics",
@@ -5911,9 +5911,9 @@
     "title": "Install app",
     "share": "In Safari, tap Share (the square with an upward arrow). You may need to open the More menu first.",
     "add": "Choose Add to Home Screen.",
-    "confirm": "Tap Add, then open World Monitor from your Home Screen.",
+    "confirm": "Tap Add, then open ALTES Monitor from your Home Screen.",
     "close": "Close",
-    "alertsHint": "Install World Monitor to your Home Screen to get alerts on this iPhone or iPad.",
+    "alertsHint": "Install ALTES Monitor to your Home Screen to get alerts on this iPhone or iPad.",
     "how": "How to install"
   },
   "settings": {
@@ -5953,7 +5953,7 @@
       "map": "Provider, theme and globe",
       "ai": "Models, memory and frameworks",
       "video": "Quality and autoplay",
-      "apiKeys": "Keys for the World Monitor API",
+      "apiKeys": "Keys for the ALTES Monitor API",
       "embeds": "Widgets for your own site",
       "aiAgents": "Connected MCP clients",
       "about": "Site links, terms and privacy"
@@ -6027,7 +6027,7 @@
       },
       "deletion": {
         "heading": "Delete account",
-        "desc": "Permanently delete this World Monitor account. Subscriptions cancel immediately with no refund of remaining prepaid time. API keys, embed keys, and MCP tokens stop working. Billing records needed for accounting, disputes, and lawful requests are kept with the customer contact details they carry; they stop naming your login account, though payment-provider webhook logs written before deletion keep the identifiers they were delivered with. Dashboard preferences and desktop keychain secrets on this device are not wiped remotely.",
+        "desc": "Permanently delete this ALTES Monitor account. Subscriptions cancel immediately with no refund of remaining prepaid time. API keys, embed keys, and MCP tokens stop working. Billing records needed for accounting, disputes, and lawful requests are kept with the customer contact details they carry; they stop naming your login account, though payment-provider webhook logs written before deletion keep the identifiers they were delivered with. Dashboard preferences and desktop keychain secrets on this device are not wiped remotely.",
         "dialogTitle": "Delete this account?",
         "dialogCopy": "This cannot be undone. Subscriptions cancel, keys stop working immediately, and billing records are kept for accounting, disputes, and lawful requests — including the contact details they carry. Sign out on other devices and clear this device's site data afterwards — those are out of server reach.",
         "phraseLabel": "Type {{phrase}} to confirm",
@@ -6108,7 +6108,7 @@
           "statusOff": "Off",
           "turnOn": "Turn on",
           "turnOff": "Turn off",
-          "description": "With Enterprise Managed Auth, members of your Claude organization connect World Monitor in Claude without a separate sign-in. Claude-issued sign-ins only; members get read-only access.",
+          "description": "With Enterprise Managed Auth, members of your Claude organization connect ALTES Monitor in Claude without a separate sign-in. Claude-issued sign-ins only; members get read-only access.",
           "setupGuide": "Setup guide",
           "tenantId": "Tenant ID",
           "copy": "Copy",
@@ -6124,7 +6124,7 @@
           "confirmTurnOff": "Turn off sign-in from Claude? Members who already signed in keep access for up to an hour.",
           "errors": {
             "invalid": "Enter a Claude issuer URL in the form https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Another World Monitor account already trusts this issuer. Contact support.",
+            "inUse": "Another ALTES Monitor account already trusts this issuer. Contact support.",
             "limit": "This account already trusts the maximum of 10 issuers. Remove one first.",
             "failed": "Could not update sign-in from Claude. Try again.",
             "loadFailed": "Could not load the sign-in from Claude settings."

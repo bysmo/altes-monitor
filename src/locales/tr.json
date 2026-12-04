@@ -760,7 +760,7 @@
         "configured": "Masaüstü ayarları yapılandırıldı",
         "needsKeys": "Özellikleri etkinleştirmek için API anahtarlarını yapılandırınız",
         "some": "Bazı özellikler API anahtarı gerektiriyor",
-        "pro": "World Monitor Pro etkin"
+        "pro": "ALTES Monitor Pro etkin"
       },
       "summary": {
         "desktop": "Masaüstü modu",
@@ -790,9 +790,9 @@
         "OLLAMA_API_URL": "ör. http://127.0.0.1:11434 (Ollama) veya http://127.0.0.1:1234/v1 (LM Studio) — OpenAI uyumlu uç nokta.",
         "OLLAMA_MODEL": "ör. llama3.1:8b — özetleme için kullanılacak model etiketi."
       },
-      "proCloud": "Yerel API anahtarı olmayan özellikler World Monitor bulut verilerini kullanır.",
-      "skipSetupPro": "Kurulumu atlayın: Kendi API anahtarlarınız yerine bulut verilerini kullanmak için World Monitor Pro ile oturum açın.",
-      "getPro": "World Monitor Pro'yu edinin"
+      "proCloud": "Yerel API anahtarı olmayan özellikler ALTES Monitor bulut verilerini kullanır.",
+      "skipSetupPro": "Kurulumu atlayın: Kendi API anahtarlarınız yerine bulut verilerini kullanmak için ALTES Monitor Pro ile oturum açın.",
+      "getPro": "ALTES Monitor Pro'yu edinin"
     },
     "settingsWindow": {
       "validating": "API anahtarları doğrulanıyor...",
@@ -830,7 +830,7 @@
         "status": "Durum",
         "duration": "Süre"
       },
-      "shellTitle": "World Monitor Ayarları",
+      "shellTitle": "ALTES Monitor Ayarları",
       "shellSearchPlaceholder": "Ayarları ara...",
       "shellCancel": "İptal",
       "shellSaveClose": "Kaydet ve Kapat",
@@ -1147,7 +1147,7 @@
       "storageUnavailable": "Tarayıcı site depolamasını engellediği için oynatma kullanılamıyor. Anlık görüntüleri kaydetmeye başlamak için bu site için site verilerine izin verin."
     },
     "pizzint": {
-      "indexSource": "Endeks: World Monitor",
+      "indexSource": "Endeks: ALTES Monitor",
       "venueSource": "mekân verileri:",
       "statusNormal": "NORMAL",
       "statusNoData": "VERİ YOK",
@@ -1157,7 +1157,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "{{timeAgo}} güncellendi",
       "tensionsTitle": "Jeopolitik Gerilimler",
-      "tensionsSource": "Gerilimler: GDELT olaylarından World Monitor hesaplaması",
+      "tensionsSource": "Gerilimler: GDELT olaylarından ALTES Monitor hesaplaması",
       "insufficientData": "Yetersiz veri",
       "evidenceStrikes": "3 günde bildirilen saldırılar ({{countries}}): {{value}}",
       "evidenceAirports": "Aksayan havalimanları: {{value}}",
@@ -2919,7 +2919,7 @@
           }
         },
         "about": {
-          "heading": "Son bir şey: World Monitor'ü ne için kullanacaksınız?",
+          "heading": "Son bir şey: ALTES Monitor'ü ne için kullanacaksınız?",
           "body": "Üç hızlı cevap, sizin için doğru araçları geliştirmemize yardımcı olur. İstediğiniz soruları atlayabilirsiniz.",
           "confirmCta": "Cevaplarımı kaydet",
           "confirming": "Kaydediliyor…",
@@ -3336,7 +3336,7 @@
       "global": "FAO küresel aylık endeksi"
     },
     "aboutYou": {
-      "title": "World Monitor'ı sizin için geliştirmemize yardımcı olun",
+      "title": "ALTES Monitor'ı sizin için geliştirmemize yardımcı olun",
       "ariaLabel": "Sizin hakkınızda",
       "progress": "{{current}} / {{total}}",
       "skip": "Atla",
@@ -3348,7 +3348,7 @@
       "thanks": "Teşekkürler. Bu, neyi sonra geliştireceğimize karar vermemize yardımcı oluyor.",
       "questions": {
         "primaryUse": {
-          "label": "World Monitor'ı esas olarak ne için kullanıyorsunuz?",
+          "label": "ALTES Monitor'ı esas olarak ne için kullanıyorsunuz?",
           "options": {
             "news": "Haberler ve dünya olayları",
             "markets": "Piyasalar ve ticaret",
@@ -3390,13 +3390,13 @@
           }
         },
         "alternative": {
-          "label": "World Monitor olmasaydı ne kullanırdınız?",
+          "label": "ALTES Monitor olmasaydı ne kullanırdınız?",
           "placeholder": "İsteğe bağlı"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "World Monitor'ı beğeniyor musunuz?",
+      "title": "ALTES Monitor'ı beğeniyor musunuz?",
       "body": "GitHub'da bir yıldız, başkalarının onu bulmasına yardımcı olur.",
       "star": "GitHub'da Yıldız Ver",
       "dismiss": "Kapat ve bir daha sorma"
@@ -3729,7 +3729,7 @@
         "copied": "Kopyalandı.",
         "copyFailed": "Kopyalama başarısız oldu. Kopyalamak için metni seçin."
       },
-      "firstSeenNote": "Bu, akışlar veya World Monitor gözlemleri arasında kullanılabilir en erken gösterge tarihi olup; listelenmiş kaynağın tarihinden farklı olabilir."
+      "firstSeenNote": "Bu, akışlar veya ALTES Monitor gözlemleri arasında kullanılabilir en erken gösterge tarihi olup; listelenmiş kaynağın tarihinden farklı olabilir."
     },
     "nuclear": {
       "types": {
@@ -4827,7 +4827,7 @@
     "selfHostKey": {
       "heading": "Masaüstü anahtarı",
       "description": "Bu panelde Pro'yu kendi masaüstü anahtarınızla açın. worldmonitor.app'te Ayarlar → API Anahtarları → Masaüstü anahtarı oluştur kısmından bir tane oluşturun.",
-      "relay": "Anahtar bu kurulumun sunucusuna gider ve sunucu Pro isteklerinizi World Monitor'a iletir. Kullanım, masaüstü uygulamasıyla aynı şekilde hesabınızın masaüstü anahtarı kotasına sayılır.",
+      "relay": "Anahtar bu kurulumun sunucusuna gider ve sunucu Pro isteklerinizi ALTES Monitor'a iletir. Kullanım, masaüstü uygulamasıyla aynı şekilde hesabınızın masaüstü anahtarı kotasına sayılır.",
       "trust": "Bu kurulumu başka biri çalıştırıyorsa, bunun için ayrı bir masaüstü anahtarı oluşturun. worldmonitor.app'te istediğiniz zaman iptal edebilirsiniz.",
       "inputLabel": "Masaüstü anahtarı",
       "placeholder": "wm_…",
@@ -4843,7 +4843,7 @@
       "insecure": "Bu sayfa HTTPS kullanmadığından anahtarınız ağ üzerinden şifrelenmemiş şekilde iletilecektir.",
       "insecureConfirm": "Bu sayfa HTTPS kullanmadığından anahtarınız ağ üzerinden şifrelenmemiş şekilde iletilecektir. Bunu yalnızca güvendiğiniz bir ağda gönderin.",
       "insecureConfirmButton": "Anahtarı gönder",
-      "staleNote": "Son kontrol World Monitor'a ulaşamadı.",
+      "staleNote": "Son kontrol ALTES Monitor'a ulaşamadı.",
       "disabled": "Bu kurulumun operatörü masaüstü anahtarlarını kapatmıştır.",
       "state": {
         "none": "Anahtar yok",
@@ -4862,7 +4862,7 @@
         "not_desktop_key": "Bu bir API anahtarıdır. Bunun yerine masaüstü anahtarı kullanın.",
         "over_cap": "Hesap, planının izin verdiğinden daha fazla masaüstü anahtarına sahiptir. worldmonitor.app'te birini iptal edin.",
         "lapsed": "Hesabın Pro planı etkin değildir.",
-        "unavailable": "Bu anahtarı kontrol etmek için World Monitor'a ulaşılamadı. Daha sonra yeniden deneyin."
+        "unavailable": "Bu anahtarı kontrol etmek için ALTES Monitor'a ulaşılamadı. Daha sonra yeniden deneyin."
       }
     }
   },
@@ -4873,10 +4873,10 @@
     "imageryEvidenceHere": "Buradaki uydu görüntü kanıtı"
   },
   "shell": {
-    "documentTitle": "World Monitor — Gerçek Zamanlı Küresel İstihbarat Paneli",
+    "documentTitle": "ALTES Monitor — Gerçek Zamanlı Küresel İstihbarat Paneli",
     "metaDescription": "Gerçek zamanlı küresel istihbarat platformu. WIRED'da yer aldı. 190 ülkede 2 milyon+ kişi tarafından kullanılıyor. Çatışmalar, piyasalar, askeri, açık kaynak istihbaratı tek görünümde.",
     "offlineTitle": "Çevrimdışısınız",
-    "offlineMessage": "World Monitor, gerçek zamanlı istihbarat verileri için internet bağlantısı gerektirir.",
+    "offlineMessage": "ALTES Monitor, gerçek zamanlı istihbarat verileri için internet bağlantısı gerektirir.",
     "offlineRetry": "Yeniden Dene"
   },
   "widgets": {
@@ -4948,7 +4948,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "World Monitor lisans anahtarı gereklidir",
+    "lockedDesc": "ALTES Monitor lisans anahtarı gereklidir",
     "signInToUnlock": "Premium özelliklerin kilidini açmak için oturum açın",
     "signIn": "Kilidini Açmak İçin Oturum Aç",
     "upgradeDesc": "Premium analitiğe tam erişim için Pro'ya yükseltin",
@@ -5405,9 +5405,9 @@
     "title": "Uygulamayı yükle",
     "share": "Safari'de Paylaş'a (yukarı oklu kare) dokunun. Önce Daha Fazla menüsünü açmanız gerekebilir.",
     "add": "Ana Ekrana Ekle'yi seçin.",
-    "confirm": "Ekle'ye dokunun, ardından World Monitor'ı ana ekranınızdan açın.",
+    "confirm": "Ekle'ye dokunun, ardından ALTES Monitor'ı ana ekranınızdan açın.",
     "close": "Kapat",
-    "alertsHint": "Bu iPhone veya iPad'de uyarı almak için World Monitor'ı ana ekranınıza yükleyin.",
+    "alertsHint": "Bu iPhone veya iPad'de uyarı almak için ALTES Monitor'ı ana ekranınıza yükleyin.",
     "how": "Nasıl yüklenir"
   },
   "teamDashboards": {
@@ -5972,7 +5972,7 @@
       "map": "Sağlayıcı, tema ve küre",
       "ai": "Modeller, bellek ve çerçeveler",
       "video": "Kalite ve otomatik oynatma",
-      "apiKeys": "World Monitor API anahtarları",
+      "apiKeys": "ALTES Monitor API anahtarları",
       "embeds": "Kendi siteniz için widget'lar",
       "aiAgents": "Bağlı MCP istemcileri",
       "about": "Site bağlantıları, şartlar ve gizlilik"
@@ -6018,7 +6018,7 @@
       },
       "deletion": {
         "heading": "Hesabı sil",
-        "desc": "Bu World Monitor hesabını kalıcı olarak silin. Abonelikler hemen iptal edilir ve kalan ön ödemeli süre için iade yapılmaz. API anahtarları, gömme anahtarları ve MCP belirteçleri çalışmayı durdurur. Muhasebe, anlaşmazlıklar ve yasal talepler için gereken fatura kayıtları, içerdikleri müşteri iletişim bilgileriyle birlikte saklanır; bu kayıtlar artık giriş hesabınızı belirtmez, ancak silme işleminden önce yazılan ödeme sağlayıcısı webhook günlükleri teslim edildikleri tanımlayıcıları korur. Pano tercihleri ve masaüstü uygulamasının bu cihazdaki anahtar zincirinde saklanan gizli bilgileri uzaktan silinmez.",
+        "desc": "Bu ALTES Monitor hesabını kalıcı olarak silin. Abonelikler hemen iptal edilir ve kalan ön ödemeli süre için iade yapılmaz. API anahtarları, gömme anahtarları ve MCP belirteçleri çalışmayı durdurur. Muhasebe, anlaşmazlıklar ve yasal talepler için gereken fatura kayıtları, içerdikleri müşteri iletişim bilgileriyle birlikte saklanır; bu kayıtlar artık giriş hesabınızı belirtmez, ancak silme işleminden önce yazılan ödeme sağlayıcısı webhook günlükleri teslim edildikleri tanımlayıcıları korur. Pano tercihleri ve masaüstü uygulamasının bu cihazdaki anahtar zincirinde saklanan gizli bilgileri uzaktan silinmez.",
         "dialogTitle": "Bu hesap silinsin mi?",
         "dialogCopy": "Bu geri alınamaz. Abonelikler iptal olur, anahtarlar hemen çalışmayı durdurur ve fatura kayıtları muhasebe, anlaşmazlık ve yasal taleplere yönelik olarak tutulur — taşıdıkları iletişim bilgileri de dahil. Diğer cihazlarda oturumu kapatın ve sonrasında bu cihazın site verilerini temizleyin — bunlar sunucu erişiminin dışındadır.",
         "phraseLabel": "Onaylamak için {{phrase}} yazın",
@@ -6099,7 +6099,7 @@
           "statusOff": "Kapalı",
           "turnOn": "Aç",
           "turnOff": "Kapat",
-          "description": "Enterprise Managed Auth ile Claude kuruluşunuzun üyeleri, ayrı bir oturum açma işlemi olmadan Claude'da World Monitor'u bağlayabilir. Yalnızca Claude tarafından verilen oturum açmalar; üyeler salt okunur erişim alır.",
+          "description": "Enterprise Managed Auth ile Claude kuruluşunuzun üyeleri, ayrı bir oturum açma işlemi olmadan Claude'da ALTES Monitor'u bağlayabilir. Yalnızca Claude tarafından verilen oturum açmalar; üyeler salt okunur erişim alır.",
           "setupGuide": "Kurulum kılavuzu",
           "tenantId": "Kiracı Kimliği",
           "copy": "Kopyala",
@@ -6115,7 +6115,7 @@
           "confirmTurnOff": "Claude'dan oturum açma kapatılsın mı? Zaten oturum açmış üyeler erişimlerini en fazla bir saat daha korur.",
           "errors": {
             "invalid": "https://identity.anthropic.com/issuers/<issuer-id> biçiminde bir Claude yayınlayan URL'si girin.",
-            "inUse": "Başka bir World Monitor hesabı zaten bu yayınlayana güveniyor. Destek ekibiyle iletişim kurun.",
+            "inUse": "Başka bir ALTES Monitor hesabı zaten bu yayınlayana güveniyor. Destek ekibiyle iletişim kurun.",
             "limit": "Bu hesap zaten izin verilen en fazla 10 yayınlayana güveniyor. Lütfen önce birini kaldırın.",
             "failed": "Claude'dan oturum açma güncellenemedi. Lütfen tekrar deneyin.",
             "loadFailed": "Claude'dan oturum açma ayarları yüklenemedi."

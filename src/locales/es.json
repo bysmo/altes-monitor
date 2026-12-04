@@ -763,7 +763,7 @@
         "configured": "Configuraciones de escritorio configuradas",
         "needsKeys": "Configurar claves API para desbloquear funciones",
         "some": "Algunas funciones necesitan claves API",
-        "pro": "World Monitor Pro está activo"
+        "pro": "ALTES Monitor Pro está activo"
       },
       "summary": {
         "desktop": "Modo escritorio",
@@ -793,9 +793,9 @@
         "OLLAMA_API_URL": "p. ej. http://127.0.0.1:11434 (Ollama) o http://127.0.0.1:1234/v1 (LM Studio): endpoint compatible con OpenAI.",
         "OLLAMA_MODEL": "p. ej. llama3.1:8b: etiqueta del modelo que se usará para los resúmenes."
       },
-      "proCloud": "Las funciones sin una clave API local utilizan datos en la nube de World Monitor.",
-      "skipSetupPro": "Omite la configuración: inicia sesión con World Monitor Pro para usar datos en la nube en lugar de tus propias claves API.",
-      "getPro": "Obtén World Monitor Pro"
+      "proCloud": "Las funciones sin una clave API local utilizan datos en la nube de ALTES Monitor.",
+      "skipSetupPro": "Omite la configuración: inicia sesión con ALTES Monitor Pro para usar datos en la nube en lugar de tus propias claves API.",
+      "getPro": "Obtén ALTES Monitor Pro"
     },
     "countryIntel": {
       "identifying": "Identificando el país...",
@@ -903,7 +903,7 @@
           "description": "Pro funciona aquí una vez que inicies sesión desde la ventana principal. No se requiere clave."
         }
       },
-      "shellTitle": "Configuración de World Monitor",
+      "shellTitle": "Configuración de ALTES Monitor",
       "shellSearchPlaceholder": "Buscar configuración...",
       "shellCancel": "Cancelar",
       "shellSaveClose": "Guardar y cerrar",
@@ -1564,7 +1564,7 @@
       "info": "INFORMACIÓN"
     },
     "pizzint": {
-      "indexSource": "Índice: World Monitor",
+      "indexSource": "Índice: ALTES Monitor",
       "venueSource": "datos de locales:",
       "statusNormal": "NORMAL",
       "statusNoData": "SIN DATOS",
@@ -1572,7 +1572,7 @@
       "vsUsual": "frente a lo habitual",
       "title": "Índice de pizza del Pentágono",
       "tensionsTitle": "Tensiones geopolíticas",
-      "tensionsSource": "Tensiones: World Monitor a partir de eventos de GDELT",
+      "tensionsSource": "Tensiones: ALTES Monitor a partir de eventos de GDELT",
       "insufficientData": "Datos insuficientes",
       "evidenceStrikes": "Ataques reportados en 3 días ({{countries}}): {{value}}",
       "evidenceAirports": "Aeropuertos afectados: {{value}}",
@@ -2523,7 +2523,7 @@
       "infoTooltip": "<strong>Economic Calendar</strong> Publicaciones macroeconómicas programadas: índice de precios al consumidor, nóminas no agrícolas, producto interno bruto, índice de gestores de compras y decisiones de bancos centrales. Muestra pronóstico versus datos reales versus anterior. Eventos de alto impacto destacados. Fuente: proveedores de datos económicos."
     },
     "fsi": {
-      "infoTooltip": "<strong>Financial Stress Indicator</strong> Razón de World Monitor de crédito de alto rendimiento a Treasuries a largo plazo, ajustada por volatilidad de capital y el spread de alto rendimiento: (HYG / TLT) / (VIX × spread de alto rendimiento / 100). Este no es el Índice de Estrés Financiero de la Reserva Federal de Kansas City. Una lectura de 1,5 o superior es bajo estrés; por debajo de 0,3 es estrés alto.",
+      "infoTooltip": "<strong>Financial Stress Indicator</strong> Razón de ALTES Monitor de crédito de alto rendimiento a Treasuries a largo plazo, ajustada por volatilidad de capital y el spread de alto rendimiento: (HYG / TLT) / (VIX × spread de alto rendimiento / 100). Este no es el Índice de Estrés Financiero de la Reserva Federal de Kansas City. Una lectura de 1,5 o superior es bajo estrés; por debajo de 0,3 es estrés alto.",
       "title": "Indicador de Estrés Financiero",
       "usFsiValue": "Valor del Indicador de Estrés Financiero estadounidense",
       "asOf": "A fecha de {{date}}",
@@ -2938,7 +2938,7 @@
           }
         },
         "about": {
-          "heading": "Una última cosa: ¿para qué usarás World Monitor?",
+          "heading": "Una última cosa: ¿para qué usarás ALTES Monitor?",
           "body": "Tres preguntas rápidas nos ayudan a crear las herramientas adecuadas para ti. Puedes omitir las que quieras.",
           "confirmCta": "Guardar mis respuestas",
           "confirming": "Guardando…",
@@ -3365,7 +3365,7 @@
       "global": "Índice mensual mundial de la FAO"
     },
     "aboutYou": {
-      "title": "Ayúdanos a crear World Monitor para ti",
+      "title": "Ayúdanos a crear ALTES Monitor para ti",
       "ariaLabel": "Acerca de ti",
       "progress": "{{current}} de {{total}}",
       "skip": "Omitir",
@@ -3377,7 +3377,7 @@
       "thanks": "Gracias. Esto nos ayuda a decidir qué construir próximamente.",
       "questions": {
         "primaryUse": {
-          "label": "¿Para qué usas principalmente World Monitor?",
+          "label": "¿Para qué usas principalmente ALTES Monitor?",
           "options": {
             "news": "Noticias y eventos mundiales",
             "markets": "Mercados y trading",
@@ -3419,13 +3419,13 @@
           }
         },
         "alternative": {
-          "label": "¿Qué usarías si World Monitor no existiera?",
+          "label": "¿Qué usarías si ALTES Monitor no existiera?",
           "placeholder": "Opcional"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "¿Te gusta World Monitor?",
+      "title": "¿Te gusta ALTES Monitor?",
       "body": "Una estrella en GitHub ayuda a que otras personas lo encuentren.",
       "star": "Marcar con estrella en GitHub",
       "dismiss": "Descartar y no volver a preguntar"
@@ -3749,7 +3749,7 @@
         "copied": "Copiado.",
         "copyFailed": "La copia falló. Selecciona el texto para copiarlo."
       },
-      "firstSeenNote": "Esta es la fecha del indicador más antigua disponible en los feeds u observaciones de World Monitor; puede diferir de la fecha de la fuente listada."
+      "firstSeenNote": "Esta es la fecha del indicador más antigua disponible en los feeds u observaciones de ALTES Monitor; puede diferir de la fecha de la fuente listada."
     },
     "nuclear": {
       "types": {
@@ -4857,7 +4857,7 @@
     "selfHostKey": {
       "heading": "Clave de escritorio",
       "description": "Desbloquea Pro en este dashboard con tu propia clave de escritorio. Crea una en worldmonitor.app en Configuración → API Keys → Crear clave de escritorio.",
-      "relay": "La clave va al servidor de esta instalación, que reenvía tus solicitudes Pro a World Monitor. El uso cuenta hacia tu asignación de clave de escritorio, igual que en la aplicación de escritorio.",
+      "relay": "La clave va al servidor de esta instalación, que reenvía tus solicitudes Pro a ALTES Monitor. El uso cuenta hacia tu asignación de clave de escritorio, igual que en la aplicación de escritorio.",
       "trust": "Si otra persona ejecuta esta instalación, crea una clave de escritorio separada para ella. Puedes revocarla en worldmonitor.app en cualquier momento.",
       "inputLabel": "Clave de escritorio",
       "placeholder": "wm_…",
@@ -4873,7 +4873,7 @@
       "insecure": "Esta página no usa HTTPS, por lo que tu clave viajará sin encriptar por la red.",
       "insecureConfirm": "Esta página no usa HTTPS, por lo que tu clave viajará sin encriptar por la red. Envíala solo en una red en la que confíes.",
       "insecureConfirmButton": "Enviar clave",
-      "staleNote": "La última verificación no pudo alcanzar a World Monitor.",
+      "staleNote": "La última verificación no pudo alcanzar a ALTES Monitor.",
       "disabled": "El operador de esta instalación ha desactivado las claves de escritorio.",
       "state": {
         "none": "Sin clave",
@@ -4892,7 +4892,7 @@
         "not_desktop_key": "Esta es una clave de API. Usa una clave de escritorio en su lugar.",
         "over_cap": "La cuenta tiene más claves de escritorio de las que su plan permite. Revoca una en worldmonitor.app.",
         "lapsed": "El plan Pro de la cuenta no está activo.",
-        "unavailable": "No se pudo alcanzar a World Monitor para verificar esta clave. Intenta más tarde."
+        "unavailable": "No se pudo alcanzar a ALTES Monitor para verificar esta clave. Intenta más tarde."
       }
     }
   },
@@ -4903,10 +4903,10 @@
     "imageryEvidenceHere": "Pruebas de imágenes satelitales aquí"
   },
   "shell": {
-    "documentTitle": "World Monitor — Panel de Control de Inteligencia Global en Tiempo Real",
+    "documentTitle": "ALTES Monitor — Panel de Control de Inteligencia Global en Tiempo Real",
     "metaDescription": "Plataforma de inteligencia global en tiempo real. Destacada en WIRED. Utilizada por más de 2 millones de personas en 190 países. Conflictos, mercados, operaciones militares, inteligencia de fuentes abiertas en una sola vista.",
     "offlineTitle": "Estás sin conexión",
-    "offlineMessage": "World Monitor requiere una conexión a internet para datos de inteligencia en tiempo real.",
+    "offlineMessage": "ALTES Monitor requiere una conexión a internet para datos de inteligencia en tiempo real.",
     "offlineRetry": "Reintentar"
   },
   "widgets": {
@@ -4978,7 +4978,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Requiere una clave de licencia de World Monitor",
+    "lockedDesc": "Requiere una clave de licencia de ALTES Monitor",
     "signInToUnlock": "Inicia sesión para desbloquear funciones premium",
     "signIn": "Inicia Sesión para Desbloquear",
     "upgradeDesc": "Actualiza a Pro para acceso completo a análisis premium",
@@ -5435,9 +5435,9 @@
     "title": "Instalar aplicación",
     "share": "En Safari, toca Compartir (el cuadrado con una flecha hacia arriba). Quizá debas abrir primero el menú Más.",
     "add": "Elige Añadir a pantalla de inicio.",
-    "confirm": "Toca Añadir y abre World Monitor desde la pantalla de inicio.",
+    "confirm": "Toca Añadir y abre ALTES Monitor desde la pantalla de inicio.",
     "close": "Cerrar",
-    "alertsHint": "Instala World Monitor en tu pantalla de inicio para recibir alertas en este iPhone o iPad.",
+    "alertsHint": "Instala ALTES Monitor en tu pantalla de inicio para recibir alertas en este iPhone o iPad.",
     "how": "Cómo instalar"
   },
   "teamDashboards": {
@@ -6016,7 +6016,7 @@
       "map": "Proveedor, tema y globo",
       "ai": "Modelos, memoria y marcos",
       "video": "Calidad y reproducción automática",
-      "apiKeys": "Claves para la API de World Monitor",
+      "apiKeys": "Claves para la API de ALTES Monitor",
       "embeds": "Widgets para tu sitio",
       "aiAgents": "Clientes MCP conectados",
       "about": "Enlaces del sitio, términos y privacidad"
@@ -6062,7 +6062,7 @@
       },
       "deletion": {
         "heading": "Eliminar cuenta",
-        "desc": "Elimina permanentemente esta cuenta de World Monitor. Las suscripciones se cancelan inmediatamente sin reembolso del tiempo prepagado restante. Las claves API, las claves de incrustación y los tokens MCP dejan de funcionar. Los registros de facturación necesarios para contabilidad, disputas y solicitudes legales se conservan junto con los datos de contacto del cliente que contienen; dejan de identificar tu cuenta de inicio de sesión, aunque los registros de webhooks del proveedor de pagos escritos antes de la eliminación conservan los identificadores con los que se entregaron. Las preferencias del panel y los secretos de la app de escritorio guardados en el llavero de este dispositivo no se borran de forma remota.",
+        "desc": "Elimina permanentemente esta cuenta de ALTES Monitor. Las suscripciones se cancelan inmediatamente sin reembolso del tiempo prepagado restante. Las claves API, las claves de incrustación y los tokens MCP dejan de funcionar. Los registros de facturación necesarios para contabilidad, disputas y solicitudes legales se conservan junto con los datos de contacto del cliente que contienen; dejan de identificar tu cuenta de inicio de sesión, aunque los registros de webhooks del proveedor de pagos escritos antes de la eliminación conservan los identificadores con los que se entregaron. Las preferencias del panel y los secretos de la app de escritorio guardados en el llavero de este dispositivo no se borran de forma remota.",
         "dialogTitle": "¿Eliminar esta cuenta?",
         "dialogCopy": "Esto no se puede deshacer. Las suscripciones se cancelan, las claves dejan de funcionar inmediatamente, y los registros de facturación se conservan para contabilidad, disputas y solicitudes legales, incluidos los datos de contacto que llevan. Cierra sesión en otros dispositivos y borra los datos del sitio de este dispositivo después, ya que están fuera del alcance del servidor.",
         "phraseLabel": "Escribe {{phrase}} para confirmar",
@@ -6143,7 +6143,7 @@
           "statusOff": "Desactivado",
           "turnOn": "Activar",
           "turnOff": "Desactivar",
-          "description": "Con Enterprise Managed Auth, los miembros de tu organización de Claude conectan World Monitor en Claude sin un inicio de sesión aparte. Solo se admiten inicios de sesión emitidos por Claude; los miembros obtienen acceso de solo lectura.",
+          "description": "Con Enterprise Managed Auth, los miembros de tu organización de Claude conectan ALTES Monitor en Claude sin un inicio de sesión aparte. Solo se admiten inicios de sesión emitidos por Claude; los miembros obtienen acceso de solo lectura.",
           "setupGuide": "Guía de configuración",
           "tenantId": "ID de inquilino",
           "copy": "Copiar",
@@ -6159,7 +6159,7 @@
           "confirmTurnOff": "¿Desactivar el inicio de sesión desde Claude? Los miembros que ya iniciaron sesión conservan el acceso durante una hora como máximo.",
           "errors": {
             "invalid": "Introduce una URL de emisor de Claude en el formato https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Otra cuenta de World Monitor ya confía en este emisor. Contacta con soporte.",
+            "inUse": "Otra cuenta de ALTES Monitor ya confía en este emisor. Contacta con soporte.",
             "limit": "Esta cuenta ya confía en el máximo de 10 emisores. Elimina uno primero.",
             "failed": "No se pudo actualizar el inicio de sesión desde Claude. Inténtalo de nuevo.",
             "loadFailed": "No se pudieron cargar los ajustes de inicio de sesión desde Claude."

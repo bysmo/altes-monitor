@@ -1,9 +1,9 @@
 {
   "shell": {
-    "documentTitle": "World Monitor — Real-Time Global Intelligence Dashboard",
+    "documentTitle": "ALTES Monitor — Real-Time Global Intelligence Dashboard",
     "metaDescription": "Real-time global intelligence platform. Featured in WIRED. Used by 2M+ people across 190 countries. Conflicts, markets, military, open-source intelligence in one view.",
     "offlineTitle": "You're Offline",
-    "offlineMessage": "World Monitor requires an internet connection for real-time intelligence data.",
+    "offlineMessage": "ALTES Monitor requires an internet connection for real-time intelligence data.",
     "offlineRetry": "Retry"
   },
   "header": {
@@ -268,7 +268,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Requires a World Monitor license key",
+    "lockedDesc": "Requires a ALTES Monitor license key",
     "signInToUnlock": "Sign in to unlock premium features",
     "signIn": "Sign In to Unlock",
     "upgradeDesc": "Upgrade to Pro for full access to premium analytics",
@@ -854,9 +854,9 @@
         "setSecret": "Set secret",
         "staged": "Staged (save with OK)"
       },
-      "proCloud": "Features without a local API key use World Monitor cloud data.",
-      "skipSetupPro": "Skip the setup: sign in with World Monitor Pro to use cloud data instead of your own API keys.",
-      "getPro": "Get World Monitor Pro",
+      "proCloud": "Features without a local API key use ALTES Monitor cloud data.",
+      "skipSetupPro": "Skip the setup: sign in with ALTES Monitor Pro to use cloud data instead of your own API keys.",
+      "getPro": "Get ALTES Monitor Pro",
       "status": {
         "invalid": "Invalid",
         "looksInvalid": "Looks invalid",
@@ -884,7 +884,7 @@
       "shellCancel": "Cancel",
       "shellSaveClose": "Save & Close",
       "shellSearchPlaceholder": "Search settings...",
-      "shellTitle": "World Monitor Settings",
+      "shellTitle": "ALTES Monitor Settings",
       "sidecarError": "Could not reach sidecar to toggle verbose mode",
       "sidecarUnreachable": "Sidecar not reachable.",
       "table": {

@@ -757,7 +757,7 @@
         "configured": "Đã cấu hình cài đặt desktop",
         "needsKeys": "Cấu hình khóa API để mở khóa tính năng",
         "some": "Một số tính năng cần khóa API",
-        "pro": "World Monitor Pro đang hoạt động"
+        "pro": "ALTES Monitor Pro đang hoạt động"
       },
       "summary": {
         "desktop": "Chế độ desktop",
@@ -787,9 +787,9 @@
         "OLLAMA_API_URL": "Ví dụ: http://127.0.0.1:11434 (Ollama) hoặc http://127.0.0.1:1234/v1 (LM Studio) — endpoint tương thích OpenAI.",
         "OLLAMA_MODEL": "Ví dụ: llama3.1:8b — thẻ mô hình dùng để tóm tắt."
       },
-      "proCloud": "Các tính năng không có khóa API cục bộ sử dụng dữ liệu đám mây World Monitor.",
-      "skipSetupPro": "Bỏ qua thiết lập: đăng nhập bằng World Monitor Pro để sử dụng dữ liệu đám mây thay vì khóa API của riêng bạn.",
-      "getPro": "Nhận World Monitor Pro"
+      "proCloud": "Các tính năng không có khóa API cục bộ sử dụng dữ liệu đám mây ALTES Monitor.",
+      "skipSetupPro": "Bỏ qua thiết lập: đăng nhập bằng ALTES Monitor Pro để sử dụng dữ liệu đám mây thay vì khóa API của riêng bạn.",
+      "getPro": "Nhận ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "Đang xác thực khóa API...",
@@ -827,7 +827,7 @@
         "status": "Trạng thái",
         "duration": "Thời lượng"
       },
-      "shellTitle": "Cài đặt World Monitor",
+      "shellTitle": "Cài đặt ALTES Monitor",
       "shellSearchPlaceholder": "Tìm kiếm cài đặt...",
       "shellCancel": "Hủy",
       "shellSaveClose": "Lưu & Đóng",
@@ -1143,7 +1143,7 @@
       "storageUnavailable": "Phát lại không khả dụng vì trình duyệt này đang chặn lưu trữ trang web. Cho phép dữ liệu trang web cho trang này để bắt đầu lưu ảnh chụp nhanh."
     },
     "pizzint": {
-      "indexSource": "Chỉ số: World Monitor",
+      "indexSource": "Chỉ số: ALTES Monitor",
       "venueSource": "dữ liệu địa điểm:",
       "statusNormal": "BÌNH THƯỜNG",
       "statusNoData": "KHÔNG CÓ DỮ LIỆU",
@@ -1153,7 +1153,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Cập nhật {{timeAgo}}",
       "tensionsTitle": "Căng thẳng Địa chính trị",
-      "tensionsSource": "Căng thẳng: World Monitor tính từ các sự kiện GDELT",
+      "tensionsSource": "Căng thẳng: ALTES Monitor tính từ các sự kiện GDELT",
       "insufficientData": "Không đủ dữ liệu",
       "evidenceStrikes": "Các cuộc tấn công được báo cáo trong 3 ngày ({{countries}}): {{value}}",
       "evidenceAirports": "Sân bay bị gián đoạn: {{value}}",
@@ -2487,7 +2487,7 @@
       "infoTooltip": "<strong>Economic Calendar</strong> Phát hành kinh tế vĩ mô được lên lịch: chỉ số giá tiêu dùng, tính bảng lương ngoài nông nghiệp, tổng sản phẩm quốc nội, chỉ số quản lý mua hàng và quyết định ngân hàng trung ương. Hiển thị dự báo so với thực tế so với trước. Các sự kiện tác động cao được làm nổi bật. Nguồn: nhà cung cấp dữ liệu kinh tế."
     },
     "fsi": {
-      "infoTooltip": "<strong>Financial Stress Indicator</strong> Tỷ lệ World Monitor của tín dụng cao lợi nhuận so với Kho bạc dài hạn, được điều chỉnh theo biến động vốn chủ sở hữu và mức chênh lệch cao lợi nhuận: (HYG / TLT) / (VIX × Mức chênh lệch cao lợi nhuận / 100). Đây không phải là Chỉ số Căng thẳng Tài chính của Cục Dự trữ Kansas City. Giá trị 1,5 hoặc cao hơn là căng thẳng thấp; dưới 0,3 là căng thẳng cao.",
+      "infoTooltip": "<strong>Financial Stress Indicator</strong> Tỷ lệ ALTES Monitor của tín dụng cao lợi nhuận so với Kho bạc dài hạn, được điều chỉnh theo biến động vốn chủ sở hữu và mức chênh lệch cao lợi nhuận: (HYG / TLT) / (VIX × Mức chênh lệch cao lợi nhuận / 100). Đây không phải là Chỉ số Căng thẳng Tài chính của Cục Dự trữ Kansas City. Giá trị 1,5 hoặc cao hơn là căng thẳng thấp; dưới 0,3 là căng thẳng cao.",
       "title": "Chỉ Số Áp Lực Tài Chính",
       "usFsiValue": "Giá trị Chỉ số Căng thẳng Tài chính của Mỹ",
       "asOf": "Tính đến {{date}}",
@@ -2900,7 +2900,7 @@
           }
         },
         "about": {
-          "heading": "Một điều cuối cùng: bạn sẽ dùng World Monitor để làm gì?",
+          "heading": "Một điều cuối cùng: bạn sẽ dùng ALTES Monitor để làm gì?",
           "body": "Ba câu trả lời nhanh giúp chúng tôi xây dựng những công cụ phù hợp cho bạn. Bỏ qua những câu nào bạn muốn.",
           "confirmCta": "Lưu câu trả lời của tôi",
           "confirming": "Đang lưu…",
@@ -3307,7 +3307,7 @@
       "global": "Chỉ số tháng toàn cầu của FAO"
     },
     "aboutYou": {
-      "title": "Giúp chúng tôi xây dựng World Monitor phù hợp với bạn",
+      "title": "Giúp chúng tôi xây dựng ALTES Monitor phù hợp với bạn",
       "ariaLabel": "Về bạn",
       "progress": "{{current}} trên {{total}}",
       "skip": "Bỏ qua",
@@ -3319,7 +3319,7 @@
       "thanks": "Cảm ơn. Điều này giúp chúng tôi quyết định tiếp theo sẽ xây dựng gì.",
       "questions": {
         "primaryUse": {
-          "label": "Bạn chủ yếu sử dụng World Monitor để làm gì?",
+          "label": "Bạn chủ yếu sử dụng ALTES Monitor để làm gì?",
           "options": {
             "news": "Tin tức và sự kiện thế giới",
             "markets": "Thị trường và giao dịch",
@@ -3361,13 +3361,13 @@
           }
         },
         "alternative": {
-          "label": "Bạn sẽ sử dụng gì nếu World Monitor không tồn tại?",
+          "label": "Bạn sẽ sử dụng gì nếu ALTES Monitor không tồn tại?",
           "placeholder": "Tùy chọn"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Bạn có thích World Monitor?",
+      "title": "Bạn có thích ALTES Monitor?",
       "body": "Một sao trên GitHub giúp những người khác tìm thấy nó.",
       "star": "Sao trên GitHub",
       "dismiss": "Bỏ qua và không hỏi lại"
@@ -3700,7 +3700,7 @@
         "copied": "Đã sao chép.",
         "copyFailed": "Sao chép không thành công. Chọn văn bản để sao chép nó."
       },
-      "firstSeenNote": "Đây là ngày chỉ báo sớm nhất có sẵn trên các feed hoặc quan sát World Monitor; nó có thể khác với ngày của nguồn được liệt kê."
+      "firstSeenNote": "Đây là ngày chỉ báo sớm nhất có sẵn trên các feed hoặc quan sát ALTES Monitor; nó có thể khác với ngày của nguồn được liệt kê."
     },
     "nuclear": {
       "types": {
@@ -4797,7 +4797,7 @@
     "selfHostKey": {
       "heading": "Khóa máy tính để bàn",
       "description": "Mở khóa Pro trên dashboard này bằng khóa máy tính để bàn của riêng bạn. Tạo một khóa tại worldmonitor.app trong Cài đặt → Khóa API → Tạo khóa máy tính để bàn.",
-      "relay": "Khóa được gửi đến máy chủ của cài đặt này, sau đó chuyển tiếp yêu cầu Pro của bạn đến World Monitor. Lượng sử dụng được tính vào hạn mức khóa máy tính để bàn của tài khoản bạn, giống như ứng dụng máy tính để bàn.",
+      "relay": "Khóa được gửi đến máy chủ của cài đặt này, sau đó chuyển tiếp yêu cầu Pro của bạn đến ALTES Monitor. Lượng sử dụng được tính vào hạn mức khóa máy tính để bàn của tài khoản bạn, giống như ứng dụng máy tính để bàn.",
       "trust": "Nếu người khác điều hành cài đặt này, hãy tạo một khóa máy tính để bàn riêng cho nó. Bạn có thể thu hồi nó tại worldmonitor.app bất kỳ lúc nào.",
       "inputLabel": "Khóa máy tính để bàn",
       "placeholder": "wm_…",
@@ -4813,7 +4813,7 @@
       "insecure": "Trang này không sử dụng HTTPS, vì vậy khóa của bạn sẽ được truyền qua mạng mà không mã hóa.",
       "insecureConfirm": "Trang này không sử dụng HTTPS, vì vậy khóa của bạn sẽ được truyền qua mạng mà không mã hóa. Chỉ gửi nó trên mạng mà bạn tin tưởng.",
       "insecureConfirmButton": "Gửi khóa",
-      "staleNote": "Lần kiểm tra cuối cùng không thể kết nối đến World Monitor.",
+      "staleNote": "Lần kiểm tra cuối cùng không thể kết nối đến ALTES Monitor.",
       "disabled": "Người điều hành cài đặt này đã tắt khóa máy tính để bàn.",
       "state": {
         "none": "Không có khóa",
@@ -4832,7 +4832,7 @@
         "not_desktop_key": "Đây là khóa API. Hãy sử dụng khóa máy tính để bàn thay thế.",
         "over_cap": "Tài khoản có nhiều khóa máy tính để bàn hơn gói dịch vụ cho phép. Thu hồi một khóa tại worldmonitor.app.",
         "lapsed": "Gói Pro của tài khoản không hoạt động.",
-        "unavailable": "Không thể kết nối đến World Monitor để kiểm tra khóa này. Vui lòng thử lại sau."
+        "unavailable": "Không thể kết nối đến ALTES Monitor để kiểm tra khóa này. Vui lòng thử lại sau."
       }
     }
   },
@@ -4843,10 +4843,10 @@
     "imageryEvidenceHere": "Bằng chứng ảnh vệ tinh tại đây"
   },
   "shell": {
-    "documentTitle": "World Monitor — Bảng điều khiển tình báo toàn cầu theo thời gian thực",
+    "documentTitle": "ALTES Monitor — Bảng điều khiển tình báo toàn cầu theo thời gian thực",
     "metaDescription": "Nền tảng tình báo toàn cầu thời gian thực. Được đăng trên WIRED. Được sử dụng bởi hơn 2 triệu người trên 190 quốc gia. Xung đột, thị trường, quân sự, tình báo nguồn mở trong một giao diện.",
     "offlineTitle": "Bạn Đang Ngoài Kết Nối",
-    "offlineMessage": "World Monitor cần kết nối internet để cập nhật dữ liệu tình báo real-time.",
+    "offlineMessage": "ALTES Monitor cần kết nối internet để cập nhật dữ liệu tình báo real-time.",
     "offlineRetry": "Thử Lại"
   },
   "widgets": {
@@ -4918,7 +4918,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Yêu cầu khóa giấy phép World Monitor",
+    "lockedDesc": "Yêu cầu khóa giấy phép ALTES Monitor",
     "signInToUnlock": "Đăng nhập để mở khóa các tính năng cao cấp",
     "signIn": "Đăng nhập để mở khóa",
     "upgradeDesc": "Nâng cấp lên Pro để có quyền truy cập đầy đủ vào phân tích cao cấp",
@@ -5375,9 +5375,9 @@
     "title": "Cài đặt ứng dụng",
     "share": "Trong Safari, chạm vào Chia sẻ (hình vuông có mũi tên hướng lên). Bạn có thể cần mở menu Thêm trước.",
     "add": "Chọn Thêm vào Màn hình chính.",
-    "confirm": "Chạm vào Thêm, rồi mở World Monitor từ Màn hình chính.",
+    "confirm": "Chạm vào Thêm, rồi mở ALTES Monitor từ Màn hình chính.",
     "close": "Đóng",
-    "alertsHint": "Cài đặt World Monitor vào Màn hình chính để nhận cảnh báo trên iPhone hoặc iPad này.",
+    "alertsHint": "Cài đặt ALTES Monitor vào Màn hình chính để nhận cảnh báo trên iPhone hoặc iPad này.",
     "how": "Cách cài đặt"
   },
   "teamDashboards": {
@@ -5928,7 +5928,7 @@
       "map": "Nhà cung cấp, chủ đề và quả cầu",
       "ai": "Mô hình, bộ nhớ và khung",
       "video": "Chất lượng và tự động phát",
-      "apiKeys": "Khóa cho API World Monitor",
+      "apiKeys": "Khóa cho API ALTES Monitor",
       "embeds": "Widget cho trang web của bạn",
       "aiAgents": "Máy khách MCP được kết nối",
       "about": "Liên kết trang web, điều khoản và quyền riêng tư"
@@ -5974,7 +5974,7 @@
       },
       "deletion": {
         "heading": "Xóa tài khoản",
-        "desc": "Xóa vĩnh viễn tài khoản World Monitor này. Các gói đăng ký bị hủy ngay lập tức và không hoàn tiền cho thời gian còn lại đã trả trước. Khóa API, khóa nhúng và token MCP sẽ ngừng hoạt động. Hồ sơ thanh toán cần cho kế toán, tranh chấp và yêu cầu theo pháp luật được lưu giữ cùng thông tin liên hệ khách hàng có trong đó; các hồ sơ này không còn gắn với tài khoản đăng nhập của bạn, tuy nhiên nhật ký webhook của nhà cung cấp thanh toán được ghi trước khi xóa vẫn giữ các mã định danh đi kèm lúc được gửi. Tùy chọn dashboard và các bí mật lưu trong keychain của hệ điều hành máy tính trên thiết bị này sẽ không bị xóa từ xa.",
+        "desc": "Xóa vĩnh viễn tài khoản ALTES Monitor này. Các gói đăng ký bị hủy ngay lập tức và không hoàn tiền cho thời gian còn lại đã trả trước. Khóa API, khóa nhúng và token MCP sẽ ngừng hoạt động. Hồ sơ thanh toán cần cho kế toán, tranh chấp và yêu cầu theo pháp luật được lưu giữ cùng thông tin liên hệ khách hàng có trong đó; các hồ sơ này không còn gắn với tài khoản đăng nhập của bạn, tuy nhiên nhật ký webhook của nhà cung cấp thanh toán được ghi trước khi xóa vẫn giữ các mã định danh đi kèm lúc được gửi. Tùy chọn dashboard và các bí mật lưu trong keychain của hệ điều hành máy tính trên thiết bị này sẽ không bị xóa từ xa.",
         "dialogTitle": "Xóa tài khoản này?",
         "dialogCopy": "Không thể hoàn tác thao tác này. Các gói đăng ký bị hủy, khóa ngừng hoạt động ngay lập tức và hồ sơ thanh toán được lưu giữ cho kế toán, tranh chấp và yêu cầu theo pháp luật — bao gồm cả thông tin liên hệ có trong đó. Sau đó, hãy đăng xuất trên các thiết bị khác và xóa dữ liệu trang web trên thiết bị này — máy chủ không thể làm những việc đó.",
         "phraseLabel": "Nhập {{phrase}} để xác nhận",
@@ -6055,7 +6055,7 @@
           "statusOff": "Tắt",
           "turnOn": "Bật",
           "turnOff": "Tắt",
-          "description": "Với Enterprise Managed Auth, các thành viên của tổ chức Claude của bạn kết nối World Monitor trong Claude mà không cần đăng nhập riêng. Chỉ sử dụng đăng nhập do Claude cấp; các thành viên có quyền truy cập chỉ đọc.",
+          "description": "Với Enterprise Managed Auth, các thành viên của tổ chức Claude của bạn kết nối ALTES Monitor trong Claude mà không cần đăng nhập riêng. Chỉ sử dụng đăng nhập do Claude cấp; các thành viên có quyền truy cập chỉ đọc.",
           "setupGuide": "Hướng dẫn thiết lập",
           "tenantId": "ID Tenant",
           "copy": "Sao chép",
@@ -6071,7 +6071,7 @@
           "confirmTurnOff": "Tắt đăng nhập từ Claude? Các thành viên đã đăng nhập sẽ giữ quyền truy cập tối đa một giờ.",
           "errors": {
             "invalid": "Nhập URL nhà phát hành Claude dưới dạng https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Tài khoản World Monitor khác đã tin tưởng nhà phát hành này. Liên hệ hỗ trợ.",
+            "inUse": "Tài khoản ALTES Monitor khác đã tin tưởng nhà phát hành này. Liên hệ hỗ trợ.",
             "limit": "Tài khoản này đã tin tưởng tối đa 10 nhà phát hành. Hãy xóa một cái trước.",
             "failed": "Không thể cập nhật đăng nhập từ Claude. Hãy thử lại.",
             "loadFailed": "Không thể tải cài đặt đăng nhập từ Claude."

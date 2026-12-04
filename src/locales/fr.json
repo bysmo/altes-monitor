@@ -763,7 +763,7 @@
         "configured": "Paramètres de bureau configurés",
         "needsKeys": "Configurez les clés API pour débloquer les fonctionnalités",
         "some": "Certaines fonctionnalités nécessitent des clés API",
-        "pro": "World Monitor Pro est actif"
+        "pro": "ALTES Monitor Pro est actif"
       },
       "summary": {
         "desktop": "Mode Bureau",
@@ -793,9 +793,9 @@
         "OLLAMA_API_URL": "ex. http://127.0.0.1:11434 (Ollama) ou http://127.0.0.1:1234/v1 (LM Studio) — point de terminaison compatible OpenAI.",
         "OLLAMA_MODEL": "ex. llama3.1:8b — tag du modèle à utiliser pour la synthèse."
       },
-      "proCloud": "Les fonctionnalités sans clé API locale utilisent les données cloud de World Monitor.",
-      "skipSetupPro": "Ignorez la configuration : connectez-vous avec World Monitor Pro pour utiliser les données cloud au lieu de vos propres clés API.",
-      "getPro": "Obtenir World Monitor Pro"
+      "proCloud": "Les fonctionnalités sans clé API locale utilisent les données cloud de ALTES Monitor.",
+      "skipSetupPro": "Ignorez la configuration : connectez-vous avec ALTES Monitor Pro pour utiliser les données cloud au lieu de vos propres clés API.",
+      "getPro": "Obtenir ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "Validation des clés API...",
@@ -833,7 +833,7 @@
           "description": "Pro fonctionne ici une fois connecté depuis la fenêtre principale. Aucune clé requise."
         }
       },
-      "shellTitle": "Paramètres de World Monitor",
+      "shellTitle": "Paramètres de ALTES Monitor",
       "shellSearchPlaceholder": "Rechercher des paramètres...",
       "shellCancel": "Annuler",
       "shellSaveClose": "Enregistrer et fermer",
@@ -1096,7 +1096,7 @@
       "storageUnavailable": "La lecture est indisponible car ce navigateur bloque le stockage des données du site. Autorisez les données du site pour ce site pour commencer à enregistrer les instantanés."
     },
     "pizzint": {
-      "indexSource": "Indice : World Monitor",
+      "indexSource": "Indice : ALTES Monitor",
       "venueSource": "données des lieux :",
       "statusNormal": "NORMAL",
       "statusNoData": "AUCUNE DONNÉE",
@@ -1106,7 +1106,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "{{timeAgo}} mis à jour",
       "tensionsTitle": "Tensions géopolitiques",
-      "tensionsSource": "Tensions : World Monitor à partir des événements GDELT",
+      "tensionsSource": "Tensions : ALTES Monitor à partir des événements GDELT",
       "insufficientData": "Données insuffisantes",
       "evidenceStrikes": "Frappes signalées en 3 jours ({{countries}}) : {{value}}",
       "evidenceAirports": "Aéroports perturbés : {{value}}",
@@ -2523,7 +2523,7 @@
       "infoTooltip": "<strong>Economic Calendar</strong> Publications macroéconomiques prévues : indice des prix à la consommation, emplois non agricoles, produit intérieur brut, indice des directeurs d'achat et décisions des banques centrales. Affiche la prévision par rapport au réalisé par rapport à la période précédente. Les événements à fort impact sont mis en évidence. Source : fournisseurs de données économiques."
     },
     "fsi": {
-      "infoTooltip": "<strong>Financial Stress Indicator</strong> Ratio World Monitor du crédit haut rendement aux obligations du Trésor américain à long terme, ajusté pour la volatilité des actions et le spread haut rendement : (HYG / TLT) / (VIX × Spread haut rendement / 100). Ce n'est pas l'indice de stress financier de la Réserve fédérale de Kansas City. Une lecture de 1,5 ou plus indique un faible stress ; en dessous de 0,3 indique un stress élevé.",
+      "infoTooltip": "<strong>Financial Stress Indicator</strong> Ratio ALTES Monitor du crédit haut rendement aux obligations du Trésor américain à long terme, ajusté pour la volatilité des actions et le spread haut rendement : (HYG / TLT) / (VIX × Spread haut rendement / 100). Ce n'est pas l'indice de stress financier de la Réserve fédérale de Kansas City. Une lecture de 1,5 ou plus indique un faible stress ; en dessous de 0,3 indique un stress élevé.",
       "title": "Indicateur de stress financier",
       "usFsiValue": "Valeur de l'indicateur de stress financier américain",
       "asOf": "Au {{date}}",
@@ -2938,7 +2938,7 @@
           }
         },
         "about": {
-          "heading": "Dernière chose : à quoi utiliserez-vous World Monitor ?",
+          "heading": "Dernière chose : à quoi utiliserez-vous ALTES Monitor ?",
           "body": "Trois questions rapides nous aident à développer les bons outils pour vous. Vous pouvez ignorer celles que vous souhaitez.",
           "confirmCta": "Enregistrer mes réponses",
           "confirming": "Enregistrement…",
@@ -3365,7 +3365,7 @@
       "global": "Indice mensuel mondial de la FAO"
     },
     "aboutYou": {
-      "title": "Aidez-nous à construire World Monitor pour vous",
+      "title": "Aidez-nous à construire ALTES Monitor pour vous",
       "ariaLabel": "À propos de vous",
       "progress": "{{current}} sur {{total}}",
       "skip": "Ignorer",
@@ -3377,7 +3377,7 @@
       "thanks": "Merci. Cela nous aide à décider ce que nous allons construire ensuite.",
       "questions": {
         "primaryUse": {
-          "label": "À quoi utilisez-vous principalement World Monitor ?",
+          "label": "À quoi utilisez-vous principalement ALTES Monitor ?",
           "options": {
             "news": "Actualités et événements mondiaux",
             "markets": "Marchés et trading",
@@ -3419,13 +3419,13 @@
           }
         },
         "alternative": {
-          "label": "Qu'utiliseriez-vous si World Monitor n'existait pas ?",
+          "label": "Qu'utiliseriez-vous si ALTES Monitor n'existait pas ?",
           "placeholder": "Optionnel"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "World Monitor vous plaît ?",
+      "title": "ALTES Monitor vous plaît ?",
       "body": "Une étoile sur GitHub aide les autres à le découvrir.",
       "star": "Ajouter une étoile sur GitHub",
       "dismiss": "Masquer et ne plus demander"
@@ -3749,7 +3749,7 @@
         "copied": "Copié.",
         "copyFailed": "Échec de la copie. Sélectionnez le texte pour le copier."
       },
-      "firstSeenNote": "Il s'agit de la date d'indicateur la plus ancienne disponible parmi les flux ou les observations de World Monitor ; elle peut différer de la date de la source listée."
+      "firstSeenNote": "Il s'agit de la date d'indicateur la plus ancienne disponible parmi les flux ou les observations de ALTES Monitor ; elle peut différer de la date de la source listée."
     },
     "nuclear": {
       "types": {
@@ -4857,7 +4857,7 @@
     "selfHostKey": {
       "heading": "Clé desktop",
       "description": "Déverrouillez Pro sur ce dashboard avec votre propre clé desktop. Créez-en une sur worldmonitor.app dans Paramètres → Clés API → Créer clé desktop.",
-      "relay": "La clé est envoyée au serveur de cette installation, qui transfère vos demandes Pro à World Monitor. L'utilisation compte pour votre quota de clés desktop, comme dans l'application desktop.",
+      "relay": "La clé est envoyée au serveur de cette installation, qui transfère vos demandes Pro à ALTES Monitor. L'utilisation compte pour votre quota de clés desktop, comme dans l'application desktop.",
       "trust": "Si quelqu'un d'autre exécute cette installation, créez une clé desktop distincte. Vous pouvez la révoquer sur worldmonitor.app à tout moment.",
       "inputLabel": "Clé desktop",
       "placeholder": "wm_…",
@@ -4873,7 +4873,7 @@
       "insecure": "Cette page n'utilise pas HTTPS, votre clé sera transmise en clair sur le réseau.",
       "insecureConfirm": "Cette page n'utilise pas HTTPS, votre clé sera transmise en clair sur le réseau. Envoyez-la uniquement sur un réseau de confiance.",
       "insecureConfirmButton": "Envoyer la clé",
-      "staleNote": "La dernière vérification n'a pas pu atteindre World Monitor.",
+      "staleNote": "La dernière vérification n'a pas pu atteindre ALTES Monitor.",
       "disabled": "L'opérateur de cette installation a désactivé les clés desktop.",
       "state": {
         "none": "Aucune clé",
@@ -4892,7 +4892,7 @@
         "not_desktop_key": "Ceci est une clé API. Utilisez une clé desktop à la place.",
         "over_cap": "Le compte a plus de clés desktop que son plan ne le permet. Révoquez-en une sur worldmonitor.app.",
         "lapsed": "Le plan Pro du compte n'est pas actif.",
-        "unavailable": "Impossible d'atteindre World Monitor pour vérifier cette clé. Réessayez plus tard."
+        "unavailable": "Impossible d'atteindre ALTES Monitor pour vérifier cette clé. Réessayez plus tard."
       }
     }
   },
@@ -4903,10 +4903,10 @@
     "imageryEvidenceHere": "Preuves d'imagerie ici"
   },
   "shell": {
-    "documentTitle": "World Monitor — Tableau de Bord de Renseignement Mondial en Temps Réel",
+    "documentTitle": "ALTES Monitor — Tableau de Bord de Renseignement Mondial en Temps Réel",
     "metaDescription": "Plateforme mondiale d'intelligence en temps réel. En vedette dans WIRED. Utilisée par 2M+ de personnes dans 190 pays. Conflits, marchés, militaire, renseignements d'origine ouverte en un seul écran.",
     "offlineTitle": "Vous êtes hors ligne",
-    "offlineMessage": "World Monitor nécessite une connexion Internet pour les données de renseignement en temps réel.",
+    "offlineMessage": "ALTES Monitor nécessite une connexion Internet pour les données de renseignement en temps réel.",
     "offlineRetry": "Réessayer"
   },
   "widgets": {
@@ -4978,7 +4978,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Nécessite une clé de licence World Monitor",
+    "lockedDesc": "Nécessite une clé de licence ALTES Monitor",
     "signInToUnlock": "Se connecter pour déverrouiller les fonctionnalités premium",
     "signIn": "Se connecter pour déverrouiller",
     "upgradeDesc": "Passer à Pro pour un accès complet à l'analytique premium",
@@ -5435,9 +5435,9 @@
     "title": "Installer l'application",
     "share": "Dans Safari, touchez Partager (le carré avec une flèche vers le haut). Vous devrez peut-être d'abord ouvrir le menu Plus.",
     "add": "Choisissez Sur l'écran d'accueil.",
-    "confirm": "Touchez Ajouter, puis ouvrez World Monitor depuis l'écran d'accueil.",
+    "confirm": "Touchez Ajouter, puis ouvrez ALTES Monitor depuis l'écran d'accueil.",
     "close": "Fermer",
-    "alertsHint": "Installez World Monitor sur votre écran d'accueil pour recevoir des alertes sur cet iPhone ou iPad.",
+    "alertsHint": "Installez ALTES Monitor sur votre écran d'accueil pour recevoir des alertes sur cet iPhone ou iPad.",
     "how": "Comment installer"
   },
   "teamDashboards": {
@@ -6016,7 +6016,7 @@
       "map": "Fournisseur, thème et globe",
       "ai": "Modèles, mémoire et frameworks",
       "video": "Qualité et lecture automatique",
-      "apiKeys": "Clés pour l'API World Monitor",
+      "apiKeys": "Clés pour l'API ALTES Monitor",
       "embeds": "Widgets pour votre site",
       "aiAgents": "Clients MCP connectés",
       "about": "Liens du site, conditions et confidentialité"
@@ -6062,7 +6062,7 @@
       },
       "deletion": {
         "heading": "Supprimer le compte",
-        "desc": "Supprimez définitivement ce compte World Monitor. Les abonnements sont annulés immédiatement, sans remboursement de la période prépayée restante. Les clés API, les clés d'intégration et les jetons MCP cessent de fonctionner. Les dossiers de facturation nécessaires à la comptabilité, aux litiges et aux demandes légales sont conservés avec les coordonnées du client qu'ils contiennent ; ils cessent d'identifier votre compte de connexion, mais les journaux webhook du prestataire de paiement écrits avant la suppression conservent les identifiants avec lesquels ils ont été transmis. Les préférences du tableau de bord et les secrets de l'application de bureau stockés dans le trousseau de cet appareil ne sont pas effacés à distance.",
+        "desc": "Supprimez définitivement ce compte ALTES Monitor. Les abonnements sont annulés immédiatement, sans remboursement de la période prépayée restante. Les clés API, les clés d'intégration et les jetons MCP cessent de fonctionner. Les dossiers de facturation nécessaires à la comptabilité, aux litiges et aux demandes légales sont conservés avec les coordonnées du client qu'ils contiennent ; ils cessent d'identifier votre compte de connexion, mais les journaux webhook du prestataire de paiement écrits avant la suppression conservent les identifiants avec lesquels ils ont été transmis. Les préférences du tableau de bord et les secrets de l'application de bureau stockés dans le trousseau de cet appareil ne sont pas effacés à distance.",
         "dialogTitle": "Supprimer ce compte ?",
         "dialogCopy": "Cette action ne peut pas être annulée. Les abonnements sont annulés, les clés cessent de fonctionner immédiatement, et les dossiers de facturation sont conservés pour la comptabilité, les litiges et les demandes légales -- y compris les coordonnées qu'ils contiennent. Déconnectez-vous sur les autres appareils et effacez les données du site sur cet appareil ensuite -- celles-ci sont hors de portée du serveur.",
         "phraseLabel": "Tapez {{phrase}} pour confirmer",
@@ -6143,7 +6143,7 @@
           "statusOff": "Désactivé",
           "turnOn": "Activer",
           "turnOff": "Désactiver",
-          "description": "Avec Enterprise Managed Auth, les membres de votre organisation Claude se connectent à World Monitor dans Claude sans connexion supplémentaire. Connexions émises par Claude uniquement ; les membres ont un accès en lecture seule.",
+          "description": "Avec Enterprise Managed Auth, les membres de votre organisation Claude se connectent à ALTES Monitor dans Claude sans connexion supplémentaire. Connexions émises par Claude uniquement ; les membres ont un accès en lecture seule.",
           "setupGuide": "Guide de configuration",
           "tenantId": "ID de locataire",
           "copy": "Copier",
@@ -6159,7 +6159,7 @@
           "confirmTurnOff": "Désactiver la connexion depuis Claude ? Les membres déjà connectés conservent l'accès jusqu'à une heure.",
           "errors": {
             "invalid": "Entrez une URL d'émetteur Claude au format https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Un autre compte World Monitor fait déjà confiance à cet émetteur. Contactez le support.",
+            "inUse": "Un autre compte ALTES Monitor fait déjà confiance à cet émetteur. Contactez le support.",
             "limit": "Ce compte fait déjà confiance au maximum de 10 émetteurs. Supprimez-en un d'abord.",
             "failed": "Impossible de mettre à jour la connexion depuis Claude. Réessayez.",
             "loadFailed": "Impossible de charger les paramètres de connexion depuis Claude."

@@ -763,7 +763,7 @@
         "configured": "Setări desktop configurate",
         "needsKeys": "Configurați cheile API pentru a debloca funcțiile",
         "some": "Unele funcții necesită chei API",
-        "pro": "World Monitor Pro este activ"
+        "pro": "ALTES Monitor Pro este activ"
       },
       "summary": {
         "desktop": "Modul desktop",
@@ -793,9 +793,9 @@
         "OLLAMA_API_URL": "de ex. http://127.0.0.1:11434 (Ollama) sau http://127.0.0.1:1234/v1 (LM Studio) — punct final compatibil cu OpenAI.",
         "OLLAMA_MODEL": "de ex. llama3.1:8b — etichetă model de utilizat pentru rezumat."
       },
-      "proCloud": "Funcțiile fără o cheie API locală utilizează datele cloud World Monitor.",
-      "skipSetupPro": "Omiteți configurarea: conectați-vă cu World Monitor Pro pentru a utiliza datele cloud în loc de propriile chei API.",
-      "getPro": "Obțineți World Monitor Pro"
+      "proCloud": "Funcțiile fără o cheie API locală utilizează datele cloud ALTES Monitor.",
+      "skipSetupPro": "Omiteți configurarea: conectați-vă cu ALTES Monitor Pro pentru a utiliza datele cloud în loc de propriile chei API.",
+      "getPro": "Obțineți ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "Se validează cheile API...",
@@ -833,7 +833,7 @@
         "status": "Stare",
         "duration": "Durata"
       },
-      "shellTitle": "Setări World Monitor",
+      "shellTitle": "Setări ALTES Monitor",
       "shellSearchPlaceholder": "Căutați setări...",
       "shellCancel": "Anulare",
       "shellSaveClose": "Salvare & Închidere",
@@ -1151,7 +1151,7 @@
       "storageUnavailable": "Redarea nu este disponibilă deoarece acest browser blochează stocarea datelor site-ului. Permiteți datele site-ului pentru acest site pentru a începe salvarea instantaneelor."
     },
     "pizzint": {
-      "indexSource": "Indice: World Monitor",
+      "indexSource": "Indice: ALTES Monitor",
       "venueSource": "date despre localuri:",
       "statusNormal": "NORMAL",
       "statusNoData": "FĂRĂ DATE",
@@ -1161,7 +1161,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Actualizat {{timeAgo}}",
       "tensionsTitle": "Tensiuni geopolitice",
-      "tensionsSource": "Tensiuni: World Monitor pe baza evenimentelor GDELT",
+      "tensionsSource": "Tensiuni: ALTES Monitor pe baza evenimentelor GDELT",
       "insufficientData": "Date insuficiente",
       "evidenceStrikes": "Atacuri raportate în 3 zile ({{countries}}): {{value}}",
       "evidenceAirports": "Aeroporturi afectate: {{value}}",
@@ -2523,7 +2523,7 @@
       "infoTooltip": "<strong>Economic Calendar</strong> Lansări macroeconomice programate: indicele prețurilor de consum, salarii nefarmiere, produsul intern brut, indicele managerilor de achiziții și decizii ale băncilor centrale. Arată prognoză versus actual versus anterior. Evenimente cu impact ridicat sunt evidențiate. Sursă: furnizori de date economice."
     },
     "fsi": {
-      "infoTooltip": "<strong>Financial Stress Indicator</strong> Raport World Monitor dintre creditele cu randament ridicat și obligațiuni pe termen lung, ajustat pentru volatilitatea acțiunilor și spread-ul randamentului ridicat: (HYG / TLT) / (VIX × spread randament ridicat / 100). Aceasta nu este Indicele de Stres Financiar al Bancii Federale din Kansas City. O citire de 1,5 sau mai mare indică stres redus; sub 0,3 indică stres ridicat.",
+      "infoTooltip": "<strong>Financial Stress Indicator</strong> Raport ALTES Monitor dintre creditele cu randament ridicat și obligațiuni pe termen lung, ajustat pentru volatilitatea acțiunilor și spread-ul randamentului ridicat: (HYG / TLT) / (VIX × spread randament ridicat / 100). Aceasta nu este Indicele de Stres Financiar al Bancii Federale din Kansas City. O citire de 1,5 sau mai mare indică stres redus; sub 0,3 indică stres ridicat.",
       "title": "Indicatorul de Stres Financiar",
       "usFsiValue": "Valoarea indicatorului de stres financiar al SUA",
       "asOf": "la {{date}}",
@@ -2938,7 +2938,7 @@
           }
         },
         "about": {
-          "heading": "Ultimul lucru: pentru ce vei folosi World Monitor?",
+          "heading": "Ultimul lucru: pentru ce vei folosi ALTES Monitor?",
           "body": "Trei răspunsuri rapide ne ajută să construim instrumentele potrivite pentru tine. Poți sări peste orice dintre ele.",
           "confirmCta": "Salvează răspunsurile",
           "confirming": "Se salvează…",
@@ -3365,7 +3365,7 @@
       "global": "Indicele lunar global FAO"
     },
     "aboutYou": {
-      "title": "Ajută-ne să construim World Monitor pentru tine",
+      "title": "Ajută-ne să construim ALTES Monitor pentru tine",
       "ariaLabel": "Despre tine",
       "progress": "{{current}} din {{total}}",
       "skip": "Omite",
@@ -3377,7 +3377,7 @@
       "thanks": "Mulțumim. Asta ne ajută să decidem ce să construim în continuare.",
       "questions": {
         "primaryUse": {
-          "label": "Pentru ce folosești în principal World Monitor?",
+          "label": "Pentru ce folosești în principal ALTES Monitor?",
           "options": {
             "news": "Știri și evenimente mondiale",
             "markets": "Piețe și tranzacționare",
@@ -3419,13 +3419,13 @@
           }
         },
         "alternative": {
-          "label": "Ce ai folosi dacă World Monitor nu ar exista?",
+          "label": "Ce ai folosi dacă ALTES Monitor nu ar exista?",
           "placeholder": "Opțional"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Îți place World Monitor?",
+      "title": "Îți place ALTES Monitor?",
       "body": "O stea pe GitHub ajută alte persoane să o găsească.",
       "star": "Adaugă stea pe GitHub",
       "dismiss": "Închide și nu mai întreba"
@@ -3758,7 +3758,7 @@
         "copied": "Copiat.",
         "copyFailed": "Copierea a eșuat. Selectați textul pentru a-l copia."
       },
-      "firstSeenNote": "Aceasta este cea mai veche dată indicator disponibilă din feed-uri sau observații World Monitor; poate diferi de data sursei listate."
+      "firstSeenNote": "Aceasta este cea mai veche dată indicator disponibilă din feed-uri sau observații ALTES Monitor; poate diferi de data sursei listate."
     },
     "nuclear": {
       "types": {
@@ -4857,7 +4857,7 @@
     "selfHostKey": {
       "heading": "Cheie desktop",
       "description": "Deblochează Pro pe acest dashboard cu cheia desktop proprie. Creează una pe worldmonitor.app în Settings → API Keys → Create desktop key.",
-      "relay": "Cheia merge la serverul acestei instalări, care transmite cererile Pro către World Monitor. Utilizarea se numără în limita de cheie desktop a contului tău, la fel ca aplicația desktop.",
+      "relay": "Cheia merge la serverul acestei instalări, care transmite cererile Pro către ALTES Monitor. Utilizarea se numără în limita de cheie desktop a contului tău, la fel ca aplicația desktop.",
       "trust": "Dacă altcineva rulează această instalare, creează o cheie desktop separată pentru ea. O poți revocare pe worldmonitor.app oricând.",
       "inputLabel": "Cheie desktop",
       "placeholder": "wm_…",
@@ -4873,7 +4873,7 @@
       "insecure": "Această pagină nu folosește HTTPS, deci cheia va fi transmisă neencriptată prin rețea.",
       "insecureConfirm": "Această pagină nu folosește HTTPS, deci cheia va fi transmisă neencriptată prin rețea. Trimite-o doar într-o rețea în care ai încredere.",
       "insecureConfirmButton": "Trimite cheia",
-      "staleNote": "Ultima verificare nu a putut atinge World Monitor.",
+      "staleNote": "Ultima verificare nu a putut atinge ALTES Monitor.",
       "disabled": "Operatorul acestei instalări a dezactivat cheile desktop.",
       "state": {
         "none": "Fără cheie",
@@ -4892,7 +4892,7 @@
         "not_desktop_key": "Aceasta este o cheie API. Folosește o cheie desktop în schimb.",
         "over_cap": "Contul are mai multe chei desktop decât permite planul. Revocă una pe worldmonitor.app.",
         "lapsed": "Planul Pro al contului nu este activ.",
-        "unavailable": "Nu s-a putut atinge World Monitor pentru a verifica această cheie. Încearcă mai târziu."
+        "unavailable": "Nu s-a putut atinge ALTES Monitor pentru a verifica această cheie. Încearcă mai târziu."
       }
     }
   },
@@ -4903,10 +4903,10 @@
     "imageryEvidenceHere": "Dovezi din imagini satelitare aici"
   },
   "shell": {
-    "documentTitle": "World Monitor — Tabloul de Bord al Inteligenței Globale în Timp Real",
+    "documentTitle": "ALTES Monitor — Tabloul de Bord al Inteligenței Globale în Timp Real",
     "metaDescription": "Platformă globală de informații în timp real. Prezentată în WIRED. Utilizată de 2M+ persoane în 190 de țări. Conflicte, piețe, domeniu militar, informații din surse deschise — toate într-o singură vedere.",
     "offlineTitle": "Sunteți Offline",
-    "offlineMessage": "World Monitor necesită o conexiune la internet pentru date de informații în timp real.",
+    "offlineMessage": "ALTES Monitor necesită o conexiune la internet pentru date de informații în timp real.",
     "offlineRetry": "Încercați din nou"
   },
   "widgets": {
@@ -4978,7 +4978,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Necesită o cheie de licență World Monitor",
+    "lockedDesc": "Necesită o cheie de licență ALTES Monitor",
     "signInToUnlock": "Conectați-vă pentru a debloca funcțiile premium",
     "signIn": "Conectați-vă pentru a debloca",
     "upgradeDesc": "Upgrade la Pro pentru acces deplin la analitica premium",
@@ -5435,9 +5435,9 @@
     "title": "Instalează aplicația",
     "share": "În Safari, atinge Partajare (pătratul cu o săgeată în sus). Poate fi necesar să deschizi mai întâi meniul Mai multe.",
     "add": "Alege Adăugați pe ecranul principal.",
-    "confirm": "Atinge Adăugați, apoi deschide World Monitor de pe ecranul principal.",
+    "confirm": "Atinge Adăugați, apoi deschide ALTES Monitor de pe ecranul principal.",
     "close": "Închide",
-    "alertsHint": "Instalează World Monitor pe ecranul principal pentru a primi alerte pe acest iPhone sau iPad.",
+    "alertsHint": "Instalează ALTES Monitor pe ecranul principal pentru a primi alerte pe acest iPhone sau iPad.",
     "how": "Cum se instalează"
   },
   "teamDashboards": {
@@ -6016,7 +6016,7 @@
       "map": "Furnizor, temă și glob",
       "ai": "Modele, memorie și framework-uri",
       "video": "Calitate și redare automată",
-      "apiKeys": "Chei pentru API-ul World Monitor",
+      "apiKeys": "Chei pentru API-ul ALTES Monitor",
       "embeds": "Widget-uri pentru site-ul dvs.",
       "aiAgents": "Clienți MCP conectați",
       "about": "Legături site, termeni și confidențialitate"
@@ -6062,7 +6062,7 @@
       },
       "deletion": {
         "heading": "Ștergere cont",
-        "desc": "Ștergeți permanent acest cont World Monitor. Abonamentele se anulează imediat, fără rambursarea timpului preplătit rămas. Cheile API, cheile de încorporare și tokenurile MCP nu mai funcționează. Înregistrările de facturare necesare pentru contabilitate, litigii și solicitări legale sunt păstrate împreună cu datele de contact ale clientului pe care le conțin; acestea nu mai identifică contul dvs. de conectare, deși jurnalele webhook ale furnizorului de plăți scrise înainte de ștergere păstrează identificatorii cu care au fost livrate. Preferințele tabloului de bord și secretele aplicației desktop din depozitul de chei al sistemului (keychain) de pe acest dispozitiv nu sunt șterse de la distanță.",
+        "desc": "Ștergeți permanent acest cont ALTES Monitor. Abonamentele se anulează imediat, fără rambursarea timpului preplătit rămas. Cheile API, cheile de încorporare și tokenurile MCP nu mai funcționează. Înregistrările de facturare necesare pentru contabilitate, litigii și solicitări legale sunt păstrate împreună cu datele de contact ale clientului pe care le conțin; acestea nu mai identifică contul dvs. de conectare, deși jurnalele webhook ale furnizorului de plăți scrise înainte de ștergere păstrează identificatorii cu care au fost livrate. Preferințele tabloului de bord și secretele aplicației desktop din depozitul de chei al sistemului (keychain) de pe acest dispozitiv nu sunt șterse de la distanță.",
         "dialogTitle": "Ștergeți acest cont?",
         "dialogCopy": "Acțiunea nu poate fi anulată. Abonamentele se anulează, cheile nu mai funcționează imediat, iar înregistrările de facturare sunt păstrate pentru contabilitate, litigii și solicitări legale -- inclusiv datele de contact pe care le conțin. Apoi deconectați-vă pe alte dispozitive și ștergeți datele site-ului de pe acest dispozitiv -- acestea sunt în afara controlului serverului.",
         "phraseLabel": "Tastați {{phrase}} pentru a confirma",
@@ -6143,7 +6143,7 @@
           "statusOff": "Dezactivat",
           "turnOn": "Activează",
           "turnOff": "Dezactivează",
-          "description": "Cu Enterprise Managed Auth, membrii organizației tale Claude conectează World Monitor în Claude fără o conectare separată. Doar conectări emise de Claude; membrii primesc acces doar pentru citire.",
+          "description": "Cu Enterprise Managed Auth, membrii organizației tale Claude conectează ALTES Monitor în Claude fără o conectare separată. Doar conectări emise de Claude; membrii primesc acces doar pentru citire.",
           "setupGuide": "Ghid de configurare",
           "tenantId": "ID Tenant",
           "copy": "Copiază",
@@ -6159,7 +6159,7 @@
           "confirmTurnOff": "Dezactivezi conectarea din Claude? Membrii deja conectați își păstrează accesul timp de până la o oră.",
           "errors": {
             "invalid": "Introdu un URL de emitent Claude în formatul https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Un alt cont World Monitor are deja încredere în acest emitent. Contactează asistența.",
+            "inUse": "Un alt cont ALTES Monitor are deja încredere în acest emitent. Contactează asistența.",
             "limit": "Acest cont are deja încredere în numărul maxim de 10 emitenți. Elimină mai întâi unul.",
             "failed": "Nu s-a putut actualiza conectarea din Claude. Încearcă din nou.",
             "loadFailed": "Nu s-au putut încărca setările de conectare din Claude."

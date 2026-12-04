@@ -1,0 +1,99 @@
+/* ============================================================
+   ALTES Monitor — charte ALTES (bleu #3B66BB, jaune #F2D21B)
+   Fichier non « layered » : il passe devant @layer base (main.css),
+   donc chaque thème (sombre / clair) est redéfini explicitement ici.
+   ============================================================ */
+:root {
+  --altes-blue: #3b66bb;
+  --altes-blue-light: #6f93db;
+  --altes-yellow: #f2d21b;
+  --altes-navy: #0b1530;
+
+  --bg: #070d1f;
+  --bg-secondary: #0b1430;
+  --surface: #0e1836;
+  --surface-hover: #142247;
+  --surface-active: #1a2b5a;
+  --border: #1f2f5c;
+  --border-strong: #34508f;
+  --border-subtle: #13204a;
+  --panel-bg: #0c1633;
+  --panel-border: #1f2f5c;
+  --input-bg: #0b1430;
+  --scrollbar-thumb: #24396e;
+  --scrollbar-thumb-hover: #3b66bb;
+  --accent: var(--altes-yellow);
+
+  --map-bg: #050b1c;
+  --map-grid: #10214a;
+  --map-country: #0d1a3d;
+  --map-stroke: #2c4c8f;
+}
+
+[data-theme="light"] {
+  --bg: #f4f7fd;
+  --bg-secondary: #eaf0fb;
+  --surface: #ffffff;
+  --surface-hover: #eef3fc;
+  --surface-active: #e1e9f9;
+  --border: #cfdbf2;
+  --border-strong: #9fb6e2;
+  --border-subtle: #e4ebf8;
+  --panel-bg: #ffffff;
+  --panel-border: #cfdbf2;
+  --input-bg: #ffffff;
+  --scrollbar-thumb: #b9cbec;
+  --scrollbar-thumb-hover: #3b66bb;
+  --accent: var(--altes-blue);
+
+  --map-bg: #e9f0fb;
+  --map-grid: #c3d3ef;
+  --map-country: #f7f3df;
+  --map-stroke: #9fb6e2;
+}
+
+/* En-tête : logo ALTES + nom */
+.header {
+  border-bottom: 2px solid var(--altes-blue);
+}
+.logo,
+.logo-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+}
+.altes-logo-img {
+  width: calc(20px * var(--wm-panel-effective-scale, 1));
+  height: calc(20px * var(--wm-panel-effective-scale, 1));
+  object-fit: contain;
+}
+.altes-logo-word {
+  color: var(--altes-blue-light);
+}
+[data-theme="light"] .altes-logo-word {
+  color: var(--altes-blue);
+}
+
+/* Onglet de variante actif aux couleurs ALTES */
+.variant-option.active,
+.variant-option[data-variant].active {
+  color: var(--altes-yellow);
+  background: rgba(59, 102, 187, 0.25);
+  box-shadow: inset 0 -2px 0 var(--altes-yellow);
+}
+[data-theme="light"] .variant-option.active,
+[data-theme="light"] .variant-option[data-variant].active {
+  color: var(--altes-blue);
+  background: rgba(59, 102, 187, 0.12);
+  box-shadow: inset 0 -2px 0 var(--altes-blue);
+}
+.variant-option.active .variant-icon {
+  filter: grayscale(0%) drop-shadow(0 0 4px var(--altes-yellow));
+}
+
+/* Pied de page : attribution AGPL */
+.altes-attribution a {
+  color: inherit;
+  text-decoration: underline;
+}

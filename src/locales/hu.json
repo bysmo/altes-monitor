@@ -829,7 +829,7 @@
         "configured": "Asztali beállítások konfigurálva",
         "needsKeys": "Konfiguráld az API-kulcsokat a funkciók feloldásához",
         "some": "Néhány funkció API-kulcsokat igényel",
-        "pro": "A World Monitor Pro aktív"
+        "pro": "A ALTES Monitor Pro aktív"
       },
       "summary": {
         "desktop": "Asztali mód",
@@ -859,12 +859,12 @@
         "OLLAMA_API_URL": "pl. http://127.0.0.1:11434 (Ollama) vagy http://127.0.0.1:1234/v1 (LM Studio) — OpenAI-kompatibilis végpont.",
         "OLLAMA_MODEL": "pl. llama3.1:8b — összegzéshez használandó modelltag."
       },
-      "proCloud": "Az API-kulcs nélküli funkciók a World Monitor felhőadatait használják.",
-      "skipSetupPro": "Hagyja ki a beállítást: jelentkezzen be a World Monitor Pro segítségével a felhőadatok használatához a saját API-kulcsok helyett.",
-      "getPro": "World Monitor Pro beszerzése"
+      "proCloud": "Az API-kulcs nélküli funkciók a ALTES Monitor felhőadatait használják.",
+      "skipSetupPro": "Hagyja ki a beállítást: jelentkezzen be a ALTES Monitor Pro segítségével a felhőadatok használatához a saját API-kulcsok helyett.",
+      "getPro": "ALTES Monitor Pro beszerzése"
     },
     "settingsWindow": {
-      "shellTitle": "World Monitor beállítások",
+      "shellTitle": "ALTES Monitor beállítások",
       "shellSearchPlaceholder": "Beállítások keresése...",
       "shellCancel": "Mégse",
       "shellSaveClose": "Mentés és bezárás",
@@ -1297,7 +1297,7 @@
       "storageUnavailable": "A lejátszás nem érhető el, mert a böngésző letiltja a webhelyadatok tárolását. Engedélyezze a webhelyadatokat ennél a webhelynél a pillanatképek mentéséhez."
     },
     "pizzint": {
-      "indexSource": "Index: World Monitor",
+      "indexSource": "Index: ALTES Monitor",
       "venueSource": "helyadatok:",
       "statusNormal": "NORMÁL",
       "statusNoData": "NINCS ADAT",
@@ -1307,7 +1307,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Frissítve: {{timeAgo}}",
       "tensionsTitle": "Geopolitikai feszültségek",
-      "tensionsSource": "Feszültségek: World Monitor a GDELT eseményei alapján",
+      "tensionsSource": "Feszültségek: ALTES Monitor a GDELT eseményei alapján",
       "insufficientData": "Nincs elegendő adat",
       "evidenceStrikes": "Jelentett csapások 3 nap alatt ({{countries}}): {{value}}",
       "evidenceAirports": "Zavart repülőterek: {{value}}",
@@ -2988,7 +2988,7 @@
           }
         },
         "about": {
-          "heading": "Utolsó dolog: mire fogod használni a World Monitor-t?",
+          "heading": "Utolsó dolog: mire fogod használni a ALTES Monitor-t?",
           "body": "Három rövid kérdés segít nekünk megépíteni az ideális eszközöket számodra. Kihagyhatod, amit szeretnél.",
           "confirmCta": "Válaszaim mentése",
           "confirming": "Mentés…",
@@ -3405,7 +3405,7 @@
       "global": "A FAO globális havi indexe"
     },
     "aboutYou": {
-      "title": "Segíts nekünk a World Monitort neked építeni",
+      "title": "Segíts nekünk a ALTES Monitort neked építeni",
       "ariaLabel": "Rólad",
       "progress": "{{current}} / {{total}}",
       "skip": "Kihagyás",
@@ -3417,7 +3417,7 @@
       "thanks": "Köszönjük. Ez segít dönteni, mit építsünk majd.",
       "questions": {
         "primaryUse": {
-          "label": "Mire használod elsősorban a World Monitor-t?",
+          "label": "Mire használod elsősorban a ALTES Monitor-t?",
           "options": {
             "news": "Hírek és világesemények",
             "markets": "Piacok és kereskedés",
@@ -3459,13 +3459,13 @@
           }
         },
         "alternative": {
-          "label": "Mit használnál, ha a World Monitor nem lenne?",
+          "label": "Mit használnál, ha a ALTES Monitor nem lenne?",
           "placeholder": "Opcionális"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Tetszik a World Monitor?",
+      "title": "Tetszik a ALTES Monitor?",
       "body": "A GitHub-on adott csillag segít másoknak megtalálni.",
       "star": "Csillagozás a GitHubon",
       "dismiss": "Bezárás és többé ne kérdezz rá"
@@ -3798,7 +3798,7 @@
         "copied": "Másolva.",
         "copyFailed": "A másolás sikertelen volt. Jelölje ki a szöveget a másoláshoz."
       },
-      "firstSeenNote": "Ez a legkorábbi elérhető indikátor dátum a feedek vagy World Monitor megfigyelések között; eltérhet a felsorolt forrás dátumától."
+      "firstSeenNote": "Ez a legkorábbi elérhető indikátor dátum a feedek vagy ALTES Monitor megfigyelések között; eltérhet a felsorolt forrás dátumától."
     },
     "nuclear": {
       "types": {
@@ -4901,7 +4901,7 @@
     "selfHostKey": {
       "heading": "Asztal kulcs",
       "description": "Oldja fel a Pro verzióját ezen az irányítópulton az Ön saját asztal kulcsával. Hozzon létre egyet a worldmonitor.app oldalon a Beállítások → API kulcsok → Asztal kulcs létrehozása menüpontban.",
-      "relay": "A kulcs erre a telepítésre szállító szerverhez kerül, amely továbbítja a Pro kéréseket a World Monitornak. A használat az Ön fiókjának asztal kulcs kvótájára számít, ugyanúgy, mint az asztali alkalmazás esetén.",
+      "relay": "A kulcs erre a telepítésre szállító szerverhez kerül, amely továbbítja a Pro kéréseket a ALTES Monitornak. A használat az Ön fiókjának asztal kulcs kvótájára számít, ugyanúgy, mint az asztali alkalmazás esetén.",
       "trust": "Ha valaki más üzemelteti ezt a telepítést, hozzon létre ehhez egy külön asztal kulcsot. Azt bármikor visszavonhatja a worldmonitor.app oldalon.",
       "inputLabel": "Asztal kulcs",
       "placeholder": "wm_…",
@@ -4917,7 +4917,7 @@
       "insecure": "Ez az oldal nem használ HTTPS-t, ezért a kulcs titkosítatlanul halad át a hálózaton.",
       "insecureConfirm": "Ez az oldal nem használ HTTPS-t, ezért a kulcs titkosítatlanul halad át a hálózaton. Csak megbízható hálózaton küldje el.",
       "insecureConfirmButton": "Kulcs küldése",
-      "staleNote": "Az utolsó ellenőrzés nem tudta elérni a World Monitort.",
+      "staleNote": "Az utolsó ellenőrzés nem tudta elérni a ALTES Monitort.",
       "disabled": "A telepítés üzemeltetője letiltotta az asztal kulcsokat.",
       "state": {
         "none": "Nincs kulcs",
@@ -4936,13 +4936,13 @@
         "not_desktop_key": "Ez egy API kulcs. Helyette asztal kulcsot használjon.",
         "over_cap": "A fiók több asztal kulccsal rendelkezik, mint amit a csomagja megenged. Vonjon vissza egyet a worldmonitor.app oldalon.",
         "lapsed": "A fiók Pro csomagja nem aktív.",
-        "unavailable": "Nem lehetett elérni a World Monitort a kulcs ellenőrzéséhez. Próbálja újra később."
+        "unavailable": "Nem lehetett elérni a ALTES Monitort a kulcs ellenőrzéséhez. Próbálja újra később."
       }
     }
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "World Monitor licenckulcs szükséges",
+    "lockedDesc": "ALTES Monitor licenckulcs szükséges",
     "signInToUnlock": "Jelentkezzen be a prémium funkciók feloldásához",
     "signIn": "Jelentkezzen be a feloldáshoz",
     "upgradeDesc": "Frissítsen Pro verzióra a teljes hozzáféréshez a prémium elemzésekhez",
@@ -5405,9 +5405,9 @@
     "title": "Alkalmazás telepítése",
     "share": "A Safariban koppintson a Megosztás ikonra (négyzet felfelé mutató nyíllal). Előfordulhat, hogy előbb a Továbbiak menüt kell megnyitnia.",
     "add": "Válassza a Főképernyőhöz adás lehetőséget.",
-    "confirm": "Koppintson a Hozzáadás gombra, majd nyissa meg a World Monitort a főképernyőről.",
+    "confirm": "Koppintson a Hozzáadás gombra, majd nyissa meg a ALTES Monitort a főképernyőről.",
     "close": "Bezárás",
-    "alertsHint": "Telepítse a World Monitort a főképernyőre, hogy értesítéseket kapjon ezen az iPhone-on vagy iPaden.",
+    "alertsHint": "Telepítse a ALTES Monitort a főképernyőre, hogy értesítéseket kapjon ezen az iPhone-on vagy iPaden.",
     "how": "Telepítési útmutató"
   },
   "teamDashboards": {
@@ -5972,7 +5972,7 @@
       "map": "Szolgáltató, téma és földgömb",
       "ai": "Modellek, memória és keretrendszerek",
       "video": "Minőség és automatikus lejátszás",
-      "apiKeys": "World Monitor API-kulcsok",
+      "apiKeys": "ALTES Monitor API-kulcsok",
       "embeds": "Widgetek saját webhelyhez",
       "aiAgents": "Csatlakoztatott MCP-kliensek",
       "about": "Webhely-hivatkozások, feltételek és adatvédelem"
@@ -6018,7 +6018,7 @@
       },
       "deletion": {
         "heading": "Fiók törlése",
-        "desc": "A World Monitor-fiók végleges törlése. Az előfizetések azonnal megszűnnek, a hátralévő előre kifizetett időszakért nincs visszatérítés. Az API-kulcsok, a beágyazási kulcsok és az MCP-tokenek nem működnek tovább. A számvitelhez, vitarendezéshez és jogszerű megkeresésekhez szükséges számlázási nyilvántartásokat megőrizzük a bennük szereplő ügyfél-kapcsolattartási adatokkal együtt; ezek a továbbiakban nem nevezik meg a bejelentkezési fiókját, a fizetési szolgáltató törlés előtt rögzített webhook-naplói azonban megtartják azokat az azonosítókat, amelyekkel kézbesítették őket. Az irányítópult-beállításokat és az asztali alkalmazás rendszerkulcstartójában (Keychain) tárolt titkokat ezen az eszközön nem töröljük távolról.",
+        "desc": "A ALTES Monitor-fiók végleges törlése. Az előfizetések azonnal megszűnnek, a hátralévő előre kifizetett időszakért nincs visszatérítés. Az API-kulcsok, a beágyazási kulcsok és az MCP-tokenek nem működnek tovább. A számvitelhez, vitarendezéshez és jogszerű megkeresésekhez szükséges számlázási nyilvántartásokat megőrizzük a bennük szereplő ügyfél-kapcsolattartási adatokkal együtt; ezek a továbbiakban nem nevezik meg a bejelentkezési fiókját, a fizetési szolgáltató törlés előtt rögzített webhook-naplói azonban megtartják azokat az azonosítókat, amelyekkel kézbesítették őket. Az irányítópult-beállításokat és az asztali alkalmazás rendszerkulcstartójában (Keychain) tárolt titkokat ezen az eszközön nem töröljük távolról.",
         "dialogTitle": "Törli ezt a fiókot?",
         "dialogCopy": "Ez a művelet nem vonható vissza. Az előfizetések megszűnnek, a kulcsok azonnal leállnak, a számlázási nyilvántartásokat pedig megőrizzük számviteli, vitarendezési és jogszerű megkeresési célokra – a bennük szereplő kapcsolattartási adatokkal együtt. Ezután jelentkezzen ki a többi eszközön, és törölje a webhelyadatokat ezen az eszközön – ezeket a szerver nem éri el.",
         "phraseLabel": "A megerősítéshez írja be: {{phrase}}",
@@ -6099,7 +6099,7 @@
           "statusOff": "Kikapcsolva",
           "turnOn": "Bekapcsolás",
           "turnOff": "Kikapcsolás",
-          "description": "Az Enterprise Managed Auth segítségével a Claude-szervezetének tagjai külön bejelentkezés nélkül csatlakoztathatják a World Monitort a Claude-ban. Csak a Claude által kibocsátott bejelentkezések érvényesek; a tagok csak olvasási hozzáférést kapnak.",
+          "description": "Az Enterprise Managed Auth segítségével a Claude-szervezetének tagjai külön bejelentkezés nélkül csatlakoztathatják a ALTES Monitort a Claude-ban. Csak a Claude által kibocsátott bejelentkezések érvényesek; a tagok csak olvasási hozzáférést kapnak.",
           "setupGuide": "Beállítási útmutató",
           "tenantId": "Bérlő azonosítója",
           "copy": "Másolás",
@@ -6115,7 +6115,7 @@
           "confirmTurnOff": "Kikapcsolja a Claude-ból való bejelentkezést? A már bejelentkezett tagok legfeljebb egy óráig megtartják a hozzáférésüket.",
           "errors": {
             "invalid": "Adjon meg egy Claude kibocsátó URL-t az alábbi formában: https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Egy másik World Monitor-fiók már megbízik ebben a kibocsátóban. Forduljon az ügyfélszolgálathoz.",
+            "inUse": "Egy másik ALTES Monitor-fiók már megbízik ebben a kibocsátóban. Forduljon az ügyfélszolgálathoz.",
             "limit": "Ez a fiók már a megengedett legfeljebb 10 kibocsátóban bízik meg. Előbb távolítson el egyet.",
             "failed": "Nem sikerült frissíteni a Claude-ból való bejelentkezést. Próbálja újra.",
             "loadFailed": "Nem sikerült betölteni a Claude-ból való bejelentkezés beállításait."

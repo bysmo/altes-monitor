@@ -1,0 +1,71 @@
+name: ALTES Monitor image
+
+# Builds the ALTES-branded app image (Dockerfile: nginx + Node API sidecar)
+# and publishes it to ghcr.io/bysmo/altes-monitor. The relay and the REST
+# proxy are unchanged, so the stack keeps pulling the upstream images for them.
+
+on:
+  push:
+    branches: [altes]
+  workflow_dispatch:
+
+concurrency:
+  group: altes-image
+  cancel-in-progress: false
+
+jobs:
+  image:
+    if: github.repository == 'bysmo/altes-monitor'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4
+
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build the image
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
+        with:
+          context: .
+          file: Dockerfile
+          push: false
+          load: true
+          provenance: false
+          sbom: false
+          platforms: linux/amd64
+          build-args: |
+            VITE_ANALYTICS_ENABLED=false
+          tags: altes-monitor:candidate
+          cache-from: type=gha,scope=altes-monitor
+          cache-to: type=gha,mode=max,scope=altes-monitor
+
+      - name: Smoke test
+        run: |
+          set -euo pipefail
+          docker run -d --name smoke -p 8080:8080 -e WM_SESSION_SECRET="$(openssl rand -hex 32)" altes-monitor:candidate
+          trap 'docker logs smoke 2>&1 | tail -40; docker rm -f smoke >/dev/null' EXIT
+          for _ in $(seq 1 45); do curl -fsS -o /dev/null http://127.0.0.1:8080/ && break; sleep 1; done
+          body="$(curl -fsS http://127.0.0.1:8080/)"
+          echo "$body" | grep -q "ALTES Monitor" || { echo "::error::branding missing from /"; exit 1; }
+          curl -fsS -o /dev/null http://127.0.0.1:8080/altes/altes-icon.png
+          echo "smoke OK"
+
+      - name: Push
+        run: |
+          set -euo pipefail
+          img=ghcr.io/bysmo/altes-monitor
+          sha=sha-${GITHUB_SHA::7}
+          docker tag altes-monitor:candidate $img:altes
+          docker tag altes-monitor:candidate $img:$sha
+          docker push $img:altes
+          docker push $img:$sha
+          echo "Published $img:altes and $img:$sha" >> "$GITHUB_STEP_SUMMARY"

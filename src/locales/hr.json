@@ -832,7 +832,7 @@
         "configured": "Desktop postavke konfigurisane",
         "needsKeys": "Konfiguriši API ključeve da otključaš funkcije",
         "some": "Neke funkcije trebaju API ključeve",
-        "pro": "World Monitor Pro je aktivan"
+        "pro": "ALTES Monitor Pro je aktivan"
       },
       "summary": {
         "desktop": "Desktop režim",
@@ -862,9 +862,9 @@
         "OLLAMA_API_URL": "npr. http://127.0.0.1:11434 (Ollama) ili http://127.0.0.1:1234/v1 (LM Studio) — OpenAI-kompatibilan endpoint.",
         "OLLAMA_MODEL": "npr. llama3.1:8b — tag modela za summarizaciju."
       },
-      "proCloud": "Značajke bez lokalnog API ključa koriste World Monitor cloud podatke.",
-      "skipSetupPro": "Preskoči postavu: prijavite se s World Monitor Pro za korištenje cloud podataka umjesto svojih API ključeva.",
-      "getPro": "Uzmi World Monitor Pro"
+      "proCloud": "Značajke bez lokalnog API ključa koriste ALTES Monitor cloud podatke.",
+      "skipSetupPro": "Preskoči postavu: prijavite se s ALTES Monitor Pro za korištenje cloud podataka umjesto svojih API ključeva.",
+      "getPro": "Uzmi ALTES Monitor Pro"
     },
     "settingsWindow": {
       "shellTitle": "Postavke Svjetskog monitoringa",
@@ -1305,7 +1305,7 @@
       "storageUnavailable": "Reprodukcija nije dostupna jer ovaj preglednik blokira pohranu podataka web-mjesta. Dopustite podatke za ovu stranicu kako biste počeli spremati snimke stanja."
     },
     "pizzint": {
-      "indexSource": "Indeks: World Monitor",
+      "indexSource": "Indeks: ALTES Monitor",
       "venueSource": "podaci o objektima:",
       "statusNormal": "NORMALNO",
       "statusNoData": "NEMA PODATAKA",
@@ -1315,7 +1315,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Ažurirano {{timeAgo}}",
       "tensionsTitle": "Geopolitička napetost",
-      "tensionsSource": "Napetosti: World Monitor na temelju događaja GDELT-a",
+      "tensionsSource": "Napetosti: ALTES Monitor na temelju događaja GDELT-a",
       "insufficientData": "Nedovoljno podataka",
       "evidenceStrikes": "Prijavljeni napadi u 3 dana ({{countries}}): {{value}}",
       "evidenceAirports": "Pogođene zračne luke: {{value}}",
@@ -2815,7 +2815,7 @@
       "infoTooltip": "<strong>Ekonomski kalendar</strong> Zakazana makroekonomska objavljivanja: indeks cijena potrošačkih dobara, plaće izvan poljoprivrede, bruto domaći proizvod, indeks upravitelja nabave i odluke centralnih banaka. Prikazuje prognozu u odnosu na stvarne vrijednosti u odnosu na prethodnje. Događaji visoke važnosti su istaknutí. Izvor: pružatelji ekonomskih podataka."
     },
     "fsi": {
-      "infoTooltip": "<strong>Indikator financijskog stresa</strong> World Monitor omjer visokorentabilnog kredita i dugoročnih trezorskih obveznica, prilagođen za volatilnost dionica i raspon visokorentabilnog kredita: (HYG / TLT) / (VIX × raspon visokorentabilnog kredita / 100). Ovo nije indeks financijskog stresa Kansas City Feda. Vrijednost od 1,5 ili viša označava nizak stress; ispod 0,3 je visok stress.",
+      "infoTooltip": "<strong>Indikator financijskog stresa</strong> ALTES Monitor omjer visokorentabilnog kredita i dugoročnih trezorskih obveznica, prilagođen za volatilnost dionica i raspon visokorentabilnog kredita: (HYG / TLT) / (VIX × raspon visokorentabilnog kredita / 100). Ovo nije indeks financijskog stresa Kansas City Feda. Vrijednost od 1,5 ili viša označava nizak stress; ispod 0,3 je visok stress.",
       "title": "Indikator financijskog stresa",
       "usFsiValue": "Vrijednost indeksa financijskog stresa SAD-a",
       "asOf": "na dan {{date}}",
@@ -3010,7 +3010,7 @@
           }
         },
         "about": {
-          "heading": "Još jedno: čemu ćete koristiti World Monitor?",
+          "heading": "Još jedno: čemu ćete koristiti ALTES Monitor?",
           "body": "Tri brza odgovora pomoći će nam da gradimo prave alate za vas. Preskočite sve koje želite.",
           "confirmCta": "Spremi moje odgovore",
           "confirming": "Spremanje…",
@@ -3437,7 +3437,7 @@
       "global": "Globalni mjesečni indeks FAO-a"
     },
     "aboutYou": {
-      "title": "Pomozite nam graditi World Monitor za vas",
+      "title": "Pomozite nam graditi ALTES Monitor za vas",
       "ariaLabel": "O vama",
       "progress": "{{current}} od {{total}}",
       "skip": "Preskoči",
@@ -3449,7 +3449,7 @@
       "thanks": "Hvala. Ovo nam pomaže odlučiti što dalje graditi.",
       "questions": {
         "primaryUse": {
-          "label": "Za što primarno koristite World Monitor?",
+          "label": "Za što primarno koristite ALTES Monitor?",
           "options": {
             "news": "Vijesti i svjetski eventi",
             "markets": "Tržišta i trgovanje",
@@ -3491,13 +3491,13 @@
           }
         },
         "alternative": {
-          "label": "Što biste koristili da World Monitor ne postoji?",
+          "label": "Što biste koristili da ALTES Monitor ne postoji?",
           "placeholder": "Opcionalno"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Vam se sviđa World Monitor?",
+      "title": "Vam se sviđa ALTES Monitor?",
       "body": "Zvijezda na GitHubu pomaže drugim ljudima da ga pronađu.",
       "star": "Daj zvijezdu na GitHubu",
       "dismiss": "Odbaci i ne pitaj ponovno"
@@ -3833,7 +3833,7 @@
         "copied": "Kopirano.",
         "copyFailed": "Kopiranje neuspješno. Odaberi tekst da ga kopiraš."
       },
-      "firstSeenNote": "Ovo je najraniji dostupan datum indikatora dostupan kroz feedove ili World Monitor promatranja; može se razlikovati od datuma navedenog izvora."
+      "firstSeenNote": "Ovo je najraniji dostupan datum indikatora dostupan kroz feedove ili ALTES Monitor promatranja; može se razlikovati od datuma navedenog izvora."
     },
     "nuclear": {
       "types": {
@@ -4941,7 +4941,7 @@
     "selfHostKey": {
       "heading": "Ključ za radnu površinu",
       "description": "Otključajte Pro na ovoj kontrolnoj ploči pomoću vlastitog ključa za radnu površinu. Kreirajte ga na worldmonitor.app u Settings → API Keys → Create desktop key.",
-      "relay": "Ključ ide na server ove instalacije, koji prosljeđuje vaše Pro zahtjeve servisu World Monitor. Korištenje se broji prema dopuštenom opsegu ključa vaše radne površine, kao i u aplikaciji za radnu površinu.",
+      "relay": "Ključ ide na server ove instalacije, koji prosljeđuje vaše Pro zahtjeve servisu ALTES Monitor. Korištenje se broji prema dopuštenom opsegu ključa vaše radne površine, kao i u aplikaciji za radnu površinu.",
       "trust": "Ako neko drugo upravlja ovom instalacijom, kreirajte joj zaseban ključ za radnu površinu. Možete ga opozvati na worldmonitor.app u bilo kojem trenutku.",
       "inputLabel": "Ključ za radnu površinu",
       "placeholder": "wm_…",
@@ -4957,7 +4957,7 @@
       "insecure": "Ova stranica ne koristi HTTPS, pa će ključ putovati mrežom nešifriran.",
       "insecureConfirm": "Ova stranica ne koristi HTTPS, pa će ključ putovati mrežom nešifriran. Pošaljite ga samo na mreži kojoj vjerujete.",
       "insecureConfirmButton": "Pošalji ključ",
-      "staleNote": "Zadnja provjera nije mogla dosegnuti World Monitor.",
+      "staleNote": "Zadnja provjera nije mogla dosegnuti ALTES Monitor.",
       "disabled": "Operator ove instalacije je isključio ključeve za radnu površinu.",
       "state": {
         "none": "Nema ključa",
@@ -4976,13 +4976,13 @@
         "not_desktop_key": "Ovo je API ključ. Umjesto toga koristite ključ za radnu površinu.",
         "over_cap": "Račun ima više ključeva za radnu površinu nego što plan dozvoljava. Opozvite jedan na worldmonitor.app.",
         "lapsed": "Plan Pro za ovaj račun nije aktivan.",
-        "unavailable": "Nije moguće dosegnuti World Monitor kako bi se provjerio ovaj ključ. Pokušajte ponovno kasnije."
+        "unavailable": "Nije moguće dosegnuti ALTES Monitor kako bi se provjerio ovaj ključ. Pokušajte ponovno kasnije."
       }
     }
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "Zahtijeva ključ World Monitor licence",
+    "lockedDesc": "Zahtijeva ključ ALTES Monitor licence",
     "signInToUnlock": "Prijavite se da biste otključali premium značajke",
     "signIn": "Prijavite se za Otključavanje",
     "upgradeDesc": "Nadogradite se na Pro za potpun pristup premium analitici",
@@ -5445,9 +5445,9 @@
     "title": "Instaliraj aplikaciju",
     "share": "U Safariju dodirnite Dijeli (kvadrat sa strelicom prema gore). Možda prvo trebate otvoriti izbornik Više.",
     "add": "Odaberite Dodaj na početni zaslon.",
-    "confirm": "Dodirnite Dodaj i otvorite World Monitor s početnog zaslona.",
+    "confirm": "Dodirnite Dodaj i otvorite ALTES Monitor s početnog zaslona.",
     "close": "Zatvori",
-    "alertsHint": "Instalirajte World Monitor na početni zaslon kako biste primali upozorenja na ovom iPhoneu ili iPadu.",
+    "alertsHint": "Instalirajte ALTES Monitor na početni zaslon kako biste primali upozorenja na ovom iPhoneu ili iPadu.",
     "how": "Kako instalirati"
   },
   "teamDashboards": {
@@ -6026,7 +6026,7 @@
       "map": "Davatelj, tema i globus",
       "ai": "Modeli, memorija i okviri",
       "video": "Kvaliteta i automatska reprodukcija",
-      "apiKeys": "Ključevi za World Monitor API",
+      "apiKeys": "Ključevi za ALTES Monitor API",
       "embeds": "Widgeti za vašu stranicu",
       "aiAgents": "Povezani MCP klijenti",
       "about": "Veze stranica, uvjeti korištenja i privatnost"
@@ -6072,7 +6072,7 @@
       },
       "deletion": {
         "heading": "Brisanje računa",
-        "desc": "Trajno izbrišite ovaj World Monitor račun. Pretplate se odmah otkazuju bez povrata novca za preostalo unaprijed plaćeno razdoblje. API ključevi, ključevi za ugrađivanje i MCP tokeni prestaju raditi. Zapisi o naplati potrebni za računovodstvo, sporove i zakonite zahtjeve čuvaju se zajedno s kontaktnim podacima kupca koje sadrže; u njima se više ne navodi vaš račun za prijavu, no zapisnici webhookova pružatelja usluge plaćanja zapisani prije brisanja zadržavaju identifikatore s kojima su isporučeni. Postavke nadzorne ploče i tajne desktop aplikacije u sustavskom privjesku ključeva (Keychain) na ovom uređaju ne brišu se na daljinu.",
+        "desc": "Trajno izbrišite ovaj ALTES Monitor račun. Pretplate se odmah otkazuju bez povrata novca za preostalo unaprijed plaćeno razdoblje. API ključevi, ključevi za ugrađivanje i MCP tokeni prestaju raditi. Zapisi o naplati potrebni za računovodstvo, sporove i zakonite zahtjeve čuvaju se zajedno s kontaktnim podacima kupca koje sadrže; u njima se više ne navodi vaš račun za prijavu, no zapisnici webhookova pružatelja usluge plaćanja zapisani prije brisanja zadržavaju identifikatore s kojima su isporučeni. Postavke nadzorne ploče i tajne desktop aplikacije u sustavskom privjesku ključeva (Keychain) na ovom uređaju ne brišu se na daljinu.",
         "dialogTitle": "Obrisati ovaj račun?",
         "dialogCopy": "Ovo se ne može poništiti. Pretplate se otkazuju, ključevi odmah prestaju raditi, a zapisi o naplati čuvaju se za računovodstvo, sporove i zakonite zahtjeve — uključujući kontaktne podatke koje sadrže. Nakon toga se odjavite na drugim uređajima i izbrišite podatke web-mjesta na ovom uređaju — poslužitelj do njih ne može doći.",
         "phraseLabel": "Upišite {{phrase}} za potvrdu",
@@ -6153,7 +6153,7 @@
           "statusOff": "Isključeno",
           "turnOn": "Uključi",
           "turnOff": "Isključi",
-          "description": "S Enterprise Managed Auth sustavom, članovi vaše Claude organizacije povezuju World Monitor u Claude-u bez zasebne prijave. Samo prijave izdane od Claude-a; članovi dobivaju pristup samo za čitanje.",
+          "description": "S Enterprise Managed Auth sustavom, članovi vaše Claude organizacije povezuju ALTES Monitor u Claude-u bez zasebne prijave. Samo prijave izdane od Claude-a; članovi dobivaju pristup samo za čitanje.",
           "setupGuide": "Vodič za postavljanje",
           "tenantId": "ID najmoprimca",
           "copy": "Kopiraj",
@@ -6169,7 +6169,7 @@
           "confirmTurnOff": "Isključiti prijavu iz Claude-a? Članovi koji su se već prijavili zadržavaju pristup do sat vremena.",
           "errors": {
             "invalid": "Unesite URL Claude-ovog izdavača u obliku https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Drugi World Monitor račun već vjeruje ovom izdavaču. Kontaktirajte podršku.",
+            "inUse": "Drugi ALTES Monitor račun već vjeruje ovom izdavaču. Kontaktirajte podršku.",
             "limit": "Ovaj račun već vjeruje najvećem dopuštenom broju od 10 izdavača. Prvo uklonite jednog.",
             "failed": "Nije bilo moguće ažurirati prijavu iz Claude-a. Pokušajte ponovno.",
             "loadFailed": "Nije bilo moguće učitati postavke prijave iz Claude-a."

@@ -1,9 +1,9 @@
 {
   "shell": {
-    "documentTitle": "World Monitor — Dashibodi ya Ujasusi ya Ulimwenguni ya Wakati Halisi",
+    "documentTitle": "ALTES Monitor — Dashibodi ya Ujasusi ya Ulimwenguni ya Wakati Halisi",
     "metaDescription": "Jukwaa la hekima halisi duniani kote. Linajulikana katika WIRED. Linalotumiwa na watu 2M+ katika nchi 190. Mizozo, soko, kijeshi, ujumbe halisi unaotoka kwa wenyeji katika mandhari moja.",
     "offlineTitle": "Uko Nje ya Mtandao",
-    "offlineMessage": "World Monitor inahitaji muunganisho wa intaneti kwa data ya wakati halisi ya kijasusi.",
+    "offlineMessage": "ALTES Monitor inahitaji muunganisho wa intaneti kwa data ya wakati halisi ya kijasusi.",
     "offlineRetry": "Jaribu tena"
   },
   "widgets": {
@@ -829,7 +829,7 @@
         "configured": "Mipangilio ya Eneo-kazi imesanidiwa",
         "needsKeys": "Sanidi vitufe vya API ili kufungua vipengele",
         "some": "Baadhi ya vipengele vinahitaji funguo za API",
-        "pro": "World Monitor Pro inatumika"
+        "pro": "ALTES Monitor Pro inatumika"
       },
       "summary": {
         "desktop": "Hali ya eneo-kazi",
@@ -859,9 +859,9 @@
         "OLLAMA_API_URL": "k.m. http://127.0.0.1:11434 (Ollama) au http://127.0.0.1:1234/v1 (LM Studio) - Mwisho unaoendana na OpenAI.",
         "OLLAMA_MODEL": "k.m. llama3.1:8b - lebo ya mfano ya kutumia kwa muhtasari."
       },
-      "proCloud": "Vipengele bila ufunguo wa API wa ndani hutumia data ya wingu la World Monitor.",
-      "skipSetupPro": "Ruka usanidi: ingia kwa World Monitor Pro ili kutumia data ya wingu badala ya ufunguo wako wa API.",
-      "getPro": "Pata World Monitor Pro"
+      "proCloud": "Vipengele bila ufunguo wa API wa ndani hutumia data ya wingu la ALTES Monitor.",
+      "skipSetupPro": "Ruka usanidi: ingia kwa ALTES Monitor Pro ili kutumia data ya wingu badala ya ufunguo wako wa API.",
+      "getPro": "Pata ALTES Monitor Pro"
     },
     "settingsWindow": {
       "shellTitle": "Mipangilio ya Ufuatiliaji Ulimwenguni",
@@ -1297,7 +1297,7 @@
       "storageUnavailable": "Uchezaji upya haupatikani kwa sababu kivinjari hiki kinazuia hifadhi ya tovuti. Ruhusu data ya tovuti kwa tovuti hii ili kuanza kuhifadhi picha za hali."
     },
     "pizzint": {
-      "indexSource": "Faharasa: World Monitor",
+      "indexSource": "Faharasa: ALTES Monitor",
       "venueSource": "data za maeneo:",
       "statusNormal": "KAWAIDA",
       "statusNoData": "HAKUNA DATA",
@@ -1307,7 +1307,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "Ilisasishwa {{timeAgo}}",
       "tensionsTitle": "Mvutano wa Kijiografia",
-      "tensionsSource": "Mivutano: World Monitor kwa kutumia matukio ya GDELT",
+      "tensionsSource": "Mivutano: ALTES Monitor kwa kutumia matukio ya GDELT",
       "insufficientData": "Data haitoshi",
       "evidenceStrikes": "Mashambulizi yaliyoripotiwa ndani ya siku 3 ({{countries}}): {{value}}",
       "evidenceAirports": "Viwanja vya ndege vilivyoathirika: {{value}}",
@@ -3241,7 +3241,7 @@
           }
         },
         "about": {
-          "heading": "Kitu kimoja tu: utatumia World Monitor kwa nini?",
+          "heading": "Kitu kimoja tu: utatumia ALTES Monitor kwa nini?",
           "body": "Majibu matatu ya haraka yatatusaidia kujenga zana sahihi kwako. Ruka yoyote unayotaka.",
           "confirmCta": "Hifadhi majibu yangu",
           "confirming": "Inakusubirisha…",
@@ -3405,7 +3405,7 @@
       "global": "Fahirisi ya mwezi ya FAO duniani"
     },
     "aboutYou": {
-      "title": "Tusaidie kujenga World Monitor kwa ajili yako",
+      "title": "Tusaidie kujenga ALTES Monitor kwa ajili yako",
       "ariaLabel": "Kuhusu wewe",
       "progress": "{{current}} ya {{total}}",
       "skip": "Ruka",
@@ -3417,7 +3417,7 @@
       "thanks": "Asante. Hii inasaidia sisi kuamua nini cha kujenga ijayo.",
       "questions": {
         "primaryUse": {
-          "label": "Kwa nini kwa kawaida unatumia World Monitor?",
+          "label": "Kwa nini kwa kawaida unatumia ALTES Monitor?",
           "options": {
             "news": "Habari na matukio ya dunia",
             "markets": "Soko na biashara",
@@ -3459,13 +3459,13 @@
           }
         },
         "alternative": {
-          "label": "Utakavyo tumia iwapo World Monitor haisogezwi?",
+          "label": "Utakavyo tumia iwapo ALTES Monitor haisogezwi?",
           "placeholder": "Sehemu inayochagua"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "Unafurahia World Monitor?",
+      "title": "Unafurahia ALTES Monitor?",
       "body": "Nyota kwenye GitHub inasaidia watu wengine kuipata.",
       "star": "Weka nyota kwenye GitHub",
       "dismiss": "Funga na usiulize tena"
@@ -3798,7 +3798,7 @@
         "copied": "Ilinakiliwa.",
         "copyFailed": "Kunakili kumefeli. Chagua maandishi ili kuynakili."
       },
-      "firstSeenNote": "Hii ni tarehe ya mapema zaidi inayopatikana ya kiashiria kutoka kwa milisho au uchunguzi wa World Monitor; inaweza kutofautiana na tarehe ya chanzo kilichoorodheshwa."
+      "firstSeenNote": "Hii ni tarehe ya mapema zaidi inayopatikana ya kiashiria kutoka kwa milisho au uchunguzi wa ALTES Monitor; inaweza kutofautiana na tarehe ya chanzo kilichoorodheshwa."
     },
     "nuclear": {
       "types": {
@@ -4901,7 +4901,7 @@
     "selfHostKey": {
       "heading": "Funguo ya Kompyuta",
       "description": "Fungua Pro kwenye dashboard hii kwa kutumia funguo yako ya kompyuta. Tengeneza funguo moja kwenye worldmonitor.app chini ya Settings → API Keys → Create desktop key.",
-      "relay": "Funguo inakwenda kwa seva ya uongozaji huu, ambayo inakamatia maombi yako ya Pro kwa World Monitor. Matumizi yanakokotwa kwa ujinga wa funguo ya kompyuta ya akaunti yako, sawa na programu ya kompyuta.",
+      "relay": "Funguo inakwenda kwa seva ya uongozaji huu, ambayo inakamatia maombi yako ya Pro kwa ALTES Monitor. Matumizi yanakokotwa kwa ujinga wa funguo ya kompyuta ya akaunti yako, sawa na programu ya kompyuta.",
       "trust": "Ikiwa mtu mwingine anatumia uongozaji huu, tengeneza funguo tofauti ya kompyuta kwake. Unaweza kuikataa kwenye worldmonitor.app wakati wowote.",
       "inputLabel": "Funguo ya Kompyuta",
       "placeholder": "wm_…",
@@ -4917,7 +4917,7 @@
       "insecure": "Ukurasa huu hautumii HTTPS, kwa hivyo funguo yako itakutembea mtandaoni bila simbuzishi.",
       "insecureConfirm": "Ukurasa huu hautumii HTTPS, kwa hivyo funguo yako itakutembea mtandaoni bila simbuzishi. Itume tu kwenye mtandao unayoamini.",
       "insecureConfirmButton": "Tuma funguo",
-      "staleNote": "Ukagundua uliotangulia hauwezi kufikia World Monitor.",
+      "staleNote": "Ukagundua uliotangulia hauwezi kufikia ALTES Monitor.",
       "disabled": "Mwendeshaji wa uongozaji huu amekamatia funguo za kompyuta.",
       "state": {
         "none": "Hakuna funguo",
@@ -4936,7 +4936,7 @@
         "not_desktop_key": "Hii ni funguo ya API. Tumia funguo ya kompyuta badala yake.",
         "over_cap": "Akaunti ina funguo za kompyuta zaidi kuliko mpango wake unavyoruhusu. Kataa moja kwenye worldmonitor.app.",
         "lapsed": "Mpango wa Pro wa akaunti sio kamili.",
-        "unavailable": "Haiwezi kufikia World Monitor ili kugundua funguo hii. Jaribu tena baadaye."
+        "unavailable": "Haiwezi kufikia ALTES Monitor ili kugundua funguo hii. Jaribu tena baadaye."
       }
     }
   },
@@ -5405,9 +5405,9 @@
     "title": "Sakinisha programu",
     "share": "Katika Safari, gusa Shiriki (mraba wenye mshale unaoelekea juu). Huenda ukahitaji kufungua menyu ya Zaidi kwanza.",
     "add": "Chagua Ongeza kwenye Skrini ya Mwanzo.",
-    "confirm": "Gusa Ongeza, kisha ufungue World Monitor kutoka kwenye Skrini ya Mwanzo.",
+    "confirm": "Gusa Ongeza, kisha ufungue ALTES Monitor kutoka kwenye Skrini ya Mwanzo.",
     "close": "Funga",
-    "alertsHint": "Sakinisha World Monitor kwenye Skrini ya Mwanzo ili kupata arifa kwenye iPhone au iPad hii.",
+    "alertsHint": "Sakinisha ALTES Monitor kwenye Skrini ya Mwanzo ili kupata arifa kwenye iPhone au iPad hii.",
     "how": "Jinsi ya kusakinisha"
   },
   "teamDashboards": {
@@ -5972,7 +5972,7 @@
       "map": "Mtoa huduma, mandhari na ulimwengu",
       "ai": "Mifumo, kumbukumbu na muundo",
       "video": "Ubora na kucheza kiotomatiki",
-      "apiKeys": "Funguo za API ya World Monitor",
+      "apiKeys": "Funguo za API ya ALTES Monitor",
       "embeds": "Vipengele vya kurasa yako mwenyewe",
       "aiAgents": "Wateja wa MCP waliounganishwa",
       "about": "Kiungo cha tovuti, masharti na faragha"
@@ -6018,7 +6018,7 @@
       },
       "deletion": {
         "heading": "Futa akaunti",
-        "desc": "Futa kabisa akaunti hii ya World Monitor. Usajili unaghairiwa mara moja bila kurejeshewa pesa za muda uliosalia uliolipiwa mapema. Funguo za API, funguo za kupachika na tokeni za MCP zinaacha kufanya kazi. Rekodi za malipo zinazohitajika kwa uhasibu, mizozo na maombi ya kisheria huhifadhiwa pamoja na maelezo ya mawasiliano ya mteja yaliyomo; hazitaitaja tena akaunti yako ya kuingia, ingawa kumbukumbu za webhook za mtoa huduma wa malipo zilizoandikwa kabla ya kufutwa huhifadhi vitambulisho zilivyowasilishwa navyo. Mapendeleo ya dashibodi na siri zilizo kwenye keychain ya kompyuta (hifadhi ya siri ya mfumo) kwenye kifaa hiki hazifutwi kwa mbali.",
+        "desc": "Futa kabisa akaunti hii ya ALTES Monitor. Usajili unaghairiwa mara moja bila kurejeshewa pesa za muda uliosalia uliolipiwa mapema. Funguo za API, funguo za kupachika na tokeni za MCP zinaacha kufanya kazi. Rekodi za malipo zinazohitajika kwa uhasibu, mizozo na maombi ya kisheria huhifadhiwa pamoja na maelezo ya mawasiliano ya mteja yaliyomo; hazitaitaja tena akaunti yako ya kuingia, ingawa kumbukumbu za webhook za mtoa huduma wa malipo zilizoandikwa kabla ya kufutwa huhifadhi vitambulisho zilivyowasilishwa navyo. Mapendeleo ya dashibodi na siri zilizo kwenye keychain ya kompyuta (hifadhi ya siri ya mfumo) kwenye kifaa hiki hazifutwi kwa mbali.",
         "dialogTitle": "Futa akaunti hii?",
         "dialogCopy": "Hatua hii haiwezi kutenduliwa. Usajili unaghairiwa, funguo zinaacha kufanya kazi mara moja, na rekodi za malipo huhifadhiwa kwa uhasibu, mizozo na maombi ya kisheria — pamoja na maelezo ya mawasiliano yaliyomo. Baadaye, toka kwenye vifaa vingine na ufute data ya tovuti kwenye kifaa hiki — hayo yako nje ya uwezo wa seva.",
         "phraseLabel": "Andika {{phrase}} kuthibitisha",
@@ -6099,7 +6099,7 @@
           "statusOff": "Imezimwa",
           "turnOn": "Washa",
           "turnOff": "Zima",
-          "description": "Kwa Enterprise Managed Auth, wanachama wa shirika lako la Claude huunganisha World Monitor ndani ya Claude bila kuingia kando. Kuingia kunakotolewa na Claude pekee; wanachama hupata ufikiaji wa kusoma tu.",
+          "description": "Kwa Enterprise Managed Auth, wanachama wa shirika lako la Claude huunganisha ALTES Monitor ndani ya Claude bila kuingia kando. Kuingia kunakotolewa na Claude pekee; wanachama hupata ufikiaji wa kusoma tu.",
           "setupGuide": "Mwongozo wa usanidi",
           "tenantId": "Kitambulisho cha mpangaji",
           "copy": "Nakili",
@@ -6115,7 +6115,7 @@
           "confirmTurnOff": "Uzime kuingia kupitia Claude? Wanachama ambao tayari wameingia wataendelea kuwa na ufikiaji kwa hadi saa moja.",
           "errors": {
             "invalid": "Weka URL ya mtoaji wa Claude katika muundo https://identity.anthropic.com/issuers/<issuer-id>.",
-            "inUse": "Akaunti nyingine ya World Monitor tayari inamwamini mtoaji huyu. Wasiliana na timu ya usaidizi.",
+            "inUse": "Akaunti nyingine ya ALTES Monitor tayari inamwamini mtoaji huyu. Wasiliana na timu ya usaidizi.",
             "limit": "Akaunti hii tayari inawaamini watoaji 10, ambayo ndiyo idadi ya juu zaidi. Ondoa mmoja kwanza.",
             "failed": "Imeshindwa kusasisha kuingia kupitia Claude. Jaribu tena.",
             "loadFailed": "Imeshindwa kupakia mipangilio ya kuingia kupitia Claude."

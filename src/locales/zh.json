@@ -757,7 +757,7 @@
         "configured": "桌面端设置已配置",
         "needsKeys": "配置API密钥以解锁功能",
         "some": "部分功能需要API密钥",
-        "pro": "World Monitor Pro 已激活"
+        "pro": "ALTES Monitor Pro 已激活"
       },
       "summary": {
         "desktop": "桌面模式",
@@ -787,9 +787,9 @@
         "OLLAMA_API_URL": "例如 http://127.0.0.1:11434 (Ollama) 或 http://127.0.0.1:1234/v1 (LM Studio) — OpenAI 兼容端点。",
         "OLLAMA_MODEL": "例如 llama3.1:8b — 用于摘要的模型标签。"
       },
-      "proCloud": "没有本地 API 密钥的功能使用 World Monitor 云数据。",
-      "skipSetupPro": "跳过设置：使用 World Monitor Pro 登录以使用云数据，而不是您自己的 API 密钥。",
-      "getPro": "获取 World Monitor Pro"
+      "proCloud": "没有本地 API 密钥的功能使用 ALTES Monitor 云数据。",
+      "skipSetupPro": "跳过设置：使用 ALTES Monitor Pro 登录以使用云数据，而不是您自己的 API 密钥。",
+      "getPro": "获取 ALTES Monitor Pro"
     },
     "settingsWindow": {
       "validating": "正在验证API密钥...",
@@ -827,7 +827,7 @@
         "status": "状态",
         "duration": "耗时"
       },
-      "shellTitle": "World Monitor 设置",
+      "shellTitle": "ALTES Monitor 设置",
       "shellSearchPlaceholder": "搜索设置...",
       "shellCancel": "取消",
       "shellSaveClose": "保存并关闭",
@@ -1143,7 +1143,7 @@
       "storageUnavailable": "回放功能不可用，因为浏览器正在阻止网站存储。请允许此网站的网站数据以开始保存快照。"
     },
     "pizzint": {
-      "indexSource": "指数：World Monitor",
+      "indexSource": "指数：ALTES Monitor",
       "venueSource": "场所数据：",
       "statusNormal": "正常",
       "statusNoData": "无数据",
@@ -1153,7 +1153,7 @@
       "defcon": "DEFCON {{level}}",
       "updated": "更新于{{timeAgo}}",
       "tensionsTitle": "地缘政治紧张局势",
-      "tensionsSource": "紧张局势：World Monitor 根据 GDELT 事件计算",
+      "tensionsSource": "紧张局势：ALTES Monitor 根据 GDELT 事件计算",
       "insufficientData": "数据不足",
       "evidenceStrikes": "3天内报告的打击（{{countries}}）：{{value}}",
       "evidenceAirports": "受影响机场：{{value}}",
@@ -2487,7 +2487,7 @@
       "infoTooltip": "<strong>经济日历</strong>定期宏观经济数据发布：消费者价格指数、非农就业人数、国内生产总值、采购经理指数和央行决议。显示预期值与实际值与前值。高影响事件突出显示。数据来源：经济数据供应商。"
     },
     "fsi": {
-      "infoTooltip": "<strong>金融压力指标</strong>World Monitor高收益债券与长期国债比率，根据股票波动率和高收益利差调整：（HYG / TLT）/（VIX × 高收益利差 / 100）。这不是堪萨斯城联储金融压力指数。1.5或更高的读数表示低压力；低于0.3表示高压力。",
+      "infoTooltip": "<strong>金融压力指标</strong>ALTES Monitor高收益债券与长期国债比率，根据股票波动率和高收益利差调整：（HYG / TLT）/（VIX × 高收益利差 / 100）。这不是堪萨斯城联储金融压力指数。1.5或更高的读数表示低压力；低于0.3表示高压力。",
       "title": "金融压力指标",
       "usFsiValue": "美国金融压力指标值",
       "asOf": "截至 {{date}}",
@@ -2900,7 +2900,7 @@
           }
         },
         "about": {
-          "heading": "最后一件事：您将使用 World Monitor 做什么？",
+          "heading": "最后一件事：您将使用 ALTES Monitor 做什么？",
           "body": "三个快速问题能帮助我们为你打造合适的工具。你可以跳过任何问题。",
           "confirmCta": "保存我的答案",
           "confirming": "保存中…",
@@ -3307,7 +3307,7 @@
       "global": "粮农组织全球月度指数"
     },
     "aboutYou": {
-      "title": "帮助我们为您打造 World Monitor",
+      "title": "帮助我们为您打造 ALTES Monitor",
       "ariaLabel": "关于您",
       "progress": "第 {{current}} / {{total}}",
       "skip": "跳过",
@@ -3319,7 +3319,7 @@
       "thanks": "感谢。这有助于我们决定下一步要开发什么。",
       "questions": {
         "primaryUse": {
-          "label": "您主要用 World Monitor 做什么？",
+          "label": "您主要用 ALTES Monitor 做什么？",
           "options": {
             "news": "新闻和世界事件",
             "markets": "市场和交易",
@@ -3361,13 +3361,13 @@
           }
         },
         "alternative": {
-          "label": "如果 World Monitor 不存在，您会使用什么？",
+          "label": "如果 ALTES Monitor 不存在，您会使用什么？",
           "placeholder": "可选"
         }
       }
     },
     "githubStarPrompt": {
-      "title": "喜欢 World Monitor 吗？",
+      "title": "喜欢 ALTES Monitor 吗？",
       "body": "在 GitHub 上标星可以帮助其他人发现它。",
       "star": "在 GitHub 上标星",
       "dismiss": "关闭，不再提示"
@@ -3700,7 +3700,7 @@
         "copied": "已复制。",
         "copyFailed": "复制失败。请选中文本后复制。"
       },
-      "firstSeenNote": "这是跨源和 World Monitor 观察中最早可用的指标日期；可能与列出的源的日期不同。"
+      "firstSeenNote": "这是跨源和 ALTES Monitor 观察中最早可用的指标日期；可能与列出的源的日期不同。"
     },
     "nuclear": {
       "types": {
@@ -4797,7 +4797,7 @@
     "selfHostKey": {
       "heading": "桌面密钥",
       "description": "使用您自己的桌面密钥在此 dashboard 上解锁 Pro。在 worldmonitor.app 的设置 → API 密钥 → 创建桌面密钥中创建一个。",
-      "relay": "该密钥发送到此部署的服务器，服务器将您的 Pro 请求转发到 World Monitor。使用情况计入您账户的桌面密钥额度，与桌面应用相同。",
+      "relay": "该密钥发送到此部署的服务器，服务器将您的 Pro 请求转发到 ALTES Monitor。使用情况计入您账户的桌面密钥额度，与桌面应用相同。",
       "trust": "如果其他人运行此部署，请为其创建单独的桌面密钥。您可以随时在 worldmonitor.app 撤销它。",
       "inputLabel": "桌面密钥",
       "placeholder": "wm_…",
@@ -4813,7 +4813,7 @@
       "insecure": "此页面未使用 HTTPS，您的密钥将以未加密方式通过网络传输。",
       "insecureConfirm": "此页面未使用 HTTPS，您的密钥将以未加密方式通过网络传输。仅在您信任的网络上发送。",
       "insecureConfirmButton": "发送密钥",
-      "staleNote": "最后一次检查无法连接到 World Monitor。",
+      "staleNote": "最后一次检查无法连接到 ALTES Monitor。",
       "disabled": "此部署的运营者已禁用桌面密钥。",
       "state": {
         "none": "无密钥",
@@ -4832,7 +4832,7 @@
         "not_desktop_key": "这是 API 密钥。请改用桌面密钥。",
         "over_cap": "账户的桌面密钥数量超过了其计划允许的数量。在 worldmonitor.app 上撤销一个。",
         "lapsed": "账户的 Pro 计划未激活。",
-        "unavailable": "无法连接到 World Monitor 来检查此密钥。请稍后重试。"
+        "unavailable": "无法连接到 ALTES Monitor 来检查此密钥。请稍后重试。"
       }
     }
   },
@@ -4843,10 +4843,10 @@
     "imageryEvidenceHere": "此处的影像证据"
   },
   "shell": {
-    "documentTitle": "World Monitor — 实时全球情报仪表板",
-    "metaDescription": "使用 World Monitor 实时仪表盘浏览全球态势，结合交互式地图与数据面板查看新闻、地缘政治、军事、金融、能源和基础设施信息。按所选产品视图探索相关图层、地区与事件，比较数据来源、观测时间和可用信号，跟踪变化并打开详情核查背景，为日常监测与研究提供可追溯的信息入口，同时关注来源覆盖及更新状态。",
+    "documentTitle": "ALTES Monitor — 实时全球情报仪表板",
+    "metaDescription": "使用 ALTES Monitor 实时仪表盘浏览全球态势，结合交互式地图与数据面板查看新闻、地缘政治、军事、金融、能源和基础设施信息。按所选产品视图探索相关图层、地区与事件，比较数据来源、观测时间和可用信号，跟踪变化并打开详情核查背景，为日常监测与研究提供可追溯的信息入口，同时关注来源覆盖及更新状态。",
     "offlineTitle": "您已离线",
-    "offlineMessage": "World Monitor 需要互联网连接来获取实时情报数据。",
+    "offlineMessage": "ALTES Monitor 需要互联网连接来获取实时情报数据。",
     "offlineRetry": "重试"
   },
   "widgets": {
@@ -4918,7 +4918,7 @@
   },
   "premium": {
     "pro": "PRO",
-    "lockedDesc": "需要 World Monitor 许可证密钥",
+    "lockedDesc": "需要 ALTES Monitor 许可证密钥",
     "signInToUnlock": "登录以解锁高级功能",
     "signIn": "登录以解锁",
     "upgradeDesc": "升级到 Pro 以获得完整的高级分析访问权限",
@@ -5375,9 +5375,9 @@
     "title": "安装应用",
     "share": "在 Safari 中轻点分享（带向上箭头的方框）。你可能需要先打开更多菜单。",
     "add": "选择添加到主屏幕。",
-    "confirm": "轻点添加，然后从主屏幕打开 World Monitor。",
+    "confirm": "轻点添加，然后从主屏幕打开 ALTES Monitor。",
     "close": "关闭",
-    "alertsHint": "将 World Monitor 安装到主屏幕，以便在此 iPhone 或 iPad 上接收提醒。",
+    "alertsHint": "将 ALTES Monitor 安装到主屏幕，以便在此 iPhone 或 iPad 上接收提醒。",
     "how": "如何安装"
   },
   "teamDashboards": {
@@ -5928,7 +5928,7 @@
       "map": "提供商、主题和地球仪",
       "ai": "模型、记忆和框架",
       "video": "质量和自动播放",
-      "apiKeys": "World Monitor API 密钥",
+      "apiKeys": "ALTES Monitor API 密钥",
       "embeds": "用于您网站的 widget",
       "aiAgents": "已连接的 MCP 客户端",
       "about": "网站链接、条款和隐私"
@@ -5974,7 +5974,7 @@
       },
       "deletion": {
         "heading": "删除账户",
-        "desc": "永久删除此 World Monitor 账户。订阅立即取消，剩余预付时长不予退款。API 密钥、嵌入密钥和 MCP 令牌将停止工作。会计、纠纷处理和依法请求所需的计费记录将连同其中的客户联系方式一并保留；这些记录将不再关联您的登录账户，但支付服务商在删除前写入的 webhook 日志仍保留投递时附带的标识符。此设备上的仪表板偏好设置和桌面密钥链（系统凭据存储）中的机密信息不会被远程清除。",
+        "desc": "永久删除此 ALTES Monitor 账户。订阅立即取消，剩余预付时长不予退款。API 密钥、嵌入密钥和 MCP 令牌将停止工作。会计、纠纷处理和依法请求所需的计费记录将连同其中的客户联系方式一并保留；这些记录将不再关联您的登录账户，但支付服务商在删除前写入的 webhook 日志仍保留投递时附带的标识符。此设备上的仪表板偏好设置和桌面密钥链（系统凭据存储）中的机密信息不会被远程清除。",
         "dialogTitle": "删除此账户?",
         "dialogCopy": "此操作无法撤销。订阅将取消，密钥立即停止工作，计费记录将为会计、纠纷处理和依法请求而保留——包括其中的联系方式。之后请在其他设备上登出，并清除此设备的网站数据——服务器无法代为执行这些操作。",
         "phraseLabel": "输入 {{phrase}} 以确认",
@@ -6055,7 +6055,7 @@
           "statusOff": "已禁用",
           "turnOn": "启用",
           "turnOff": "禁用",
-          "description": "借助 Enterprise Managed Auth，您的 Claude 组织成员无需单独登录即可在 Claude 中连接 World Monitor。仅支持 Claude 颁发的登录；成员获得只读访问权限。",
+          "description": "借助 Enterprise Managed Auth，您的 Claude 组织成员无需单独登录即可在 Claude 中连接 ALTES Monitor。仅支持 Claude 颁发的登录；成员获得只读访问权限。",
           "setupGuide": "设置指南",
           "tenantId": "租户 ID",
           "copy": "复制",
@@ -6071,7 +6071,7 @@
           "confirmTurnOff": "禁用从 Claude 登录？已登录的成员可保持访问权限长达一小时。",
           "errors": {
             "invalid": "请输入格式为 https://identity.anthropic.com/issuers/<issuer-id> 的 Claude 颁发者 URL。",
-            "inUse": "另一个 World Monitor 账户已信任此颁发者。请联系支持。",
+            "inUse": "另一个 ALTES Monitor 账户已信任此颁发者。请联系支持。",
             "limit": "此账户已信任最多 10 个颁发者。请先移除一个。",
             "failed": "无法更新“从 Claude 登录”设置。请重试。",
             "loadFailed": "无法加载“从 Claude 登录”设置。"
